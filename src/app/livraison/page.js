@@ -135,6 +135,11 @@ const faqs = [
       "Il n'y a pas de minimum de commande. Cependant, la livraison est offerte à partir de 40 € en zone 1, 80 € en zone 2 et 120 € en zone 3.",
   },
   {
+    question: "Livrez-vous les entreprises au-delà de 30 km ?",
+    answer:
+      "Oui. Pour les événements d'entreprise (buffets, pièces montées, plateaux XXL), nous livrons dans toute l'Île-de-France, sur devis. Indiquez-nous la date, le lieu et l'effectif depuis la page contact : nous vous répondons sous 48h.",
+  },
+  {
     question: "Livrez-vous les plateaux de fromages ?",
     answer:
       "Absolument ! Nos plateaux de fromages sont livrés prêts à déguster, dans des emballages spéciaux qui préservent la présentation et la fraîcheur.",
@@ -201,7 +206,9 @@ export default function Livraison() {
           <Reveal delay={300}>
             <p className="mt-4 mx-auto max-w-2xl text-base font-light leading-8 text-foreground/60">
               Nous livrons dans un rayon de 30 km autour de notre boutique.
-              Plus vous êtes proche, plus vite vous dégustez.
+              Plus vous êtes proche, plus vite vous dégustez. Entreprises :
+              nous livrons vos événements dans toute l&apos;Île-de-France,
+              sur devis.
             </p>
           </Reveal>
         </div>

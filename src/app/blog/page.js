@@ -65,7 +65,7 @@ export default function Blog() {
       <div className="mx-auto max-w-7xl px-6 py-20 lg:px-8 lg:py-28">
         <div className="flex flex-wrap items-center gap-3 text-[0.65rem] font-light tracking-[0.2em] uppercase text-foreground/40">
           <span>Rubriques :</span>
-          {categories.map((c) => (
+          {categories.filter((c) => articles.some((a) => a.category === c)).map((c) => (
             <a key={c} href={`#${c.toLowerCase().replace(/[^a-z]+/g, "-")}`} className="border border-gold-line px-3 py-1 hover:border-accent hover:text-accent transition-colors">
               {c}
             </a>

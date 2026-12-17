@@ -68,11 +68,15 @@ import fromagesFondusAuFourRecettes from "./articles/fromages-fondus-au-four-rec
 import metierFromagerAffineur from "./articles/metier-fromager-affineur"; // 2027-02-11
 import fromagesEtFruitsDeSaison from "./articles/fromages-et-fruits-de-saison"; // 2027-02-13
 
+// Articles B2B (entreprises & traiteur), programmés du 01/01/2027 au 31/03/2027.
+import entreprisesArticles from "./entreprises";
+
 export const categories = [
   "Autour de nous",
   "Nos fromages",
   "Conseils & dégustation",
   "Plateaux & événements",
+  "Entreprises & traiteur",
 ];
 
 function readingTime(markdown) {
@@ -148,6 +152,7 @@ const allArticles = [
   fromagesFondusAuFourRecettes,
   metierFromagerAffineur,
   fromagesEtFruitsDeSaison,
+  ...entreprisesArticles,
 ]
   .map((a) => ({ ...a, readingTime: readingTime(a.content) }))
   .sort((a, b) => (a.date < b.date ? 1 : -1));

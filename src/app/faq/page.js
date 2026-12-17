@@ -113,7 +113,7 @@ const categories = [
     questions: [
       {
         q: "Dans quelles zones livrez-vous ?",
-        a: "Nous livrons dans un rayon de 30 km autour de Pontault-Combault, couvrant toute l'Île-de-France : Roissy-en-Brie, Ozoir-la-Ferrière, Brie-Comte-Robert, Noisiel, Paris, Créteil, Melun et bien d'autres communes.",
+        a: "Nous livrons dans un rayon de 30 km autour de Pontault-Combault, couvrant toute l'Île-de-France : Roissy-en-Brie, Ozoir-la-Ferrière, Brie-Comte-Robert, Noisiel, Paris, Créteil, Melun et bien d'autres communes. Pour les entreprises et leurs événements, nous livrons dans toute l'Île-de-France, sur devis.",
       },
       {
         q: "Quels sont les frais de livraison ?",

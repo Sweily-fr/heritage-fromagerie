@@ -81,7 +81,7 @@ const occasions = [
   {
     title: "Entreprises",
     description:
-      "Séminaires, pots de départ, fêtes de fin d'année, inaugurations. Livraison sur site en Seine-et-Marne, Val-de-Marne et Est parisien, facture établie pour chaque commande.",
+      "Séminaires, pots de départ, fêtes de fin d'année, inaugurations. Livraison sur site dans toute l'Île-de-France sur devis, facture établie pour chaque commande.",
   },
   {
     title: "Associations & collectivités",
@@ -132,7 +132,7 @@ const faq = [
   },
   {
     q: "Livrez-vous sur le lieu de réception ?",
-    a: "Oui, dans un rayon d'environ 30 km autour de Pontault-Combault : Seine-et-Marne, Val-de-Marne, Est parisien. Nous installons la pièce montée sur place et reprenons le présentoir après l'événement.",
+    a: "Oui, dans un rayon d'environ 30 km autour de Pontault-Combault : Seine-et-Marne, Val-de-Marne, Est parisien. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis. Nous installons la pièce montée sur place et reprenons le présentoir après l'événement.",
   },
   {
     q: "Combien coûte une pièce montée de fromages ?",

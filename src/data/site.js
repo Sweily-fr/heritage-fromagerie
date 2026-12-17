@@ -21,6 +21,7 @@ export const contactSubjects = [
   { value: "plateau", label: "Plateau sur mesure" },
   { value: "livraison", label: "Livraison" },
   { value: "evenement", label: "Événement / Réception" },
+  { value: "entreprise", label: "Entreprise / Devis traiteur" },
   { value: "autre", label: "Autre demande" },
 ];
 
