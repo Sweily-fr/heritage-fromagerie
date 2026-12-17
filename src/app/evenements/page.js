@@ -132,7 +132,7 @@ const faq = [
   },
   {
     q: "Livrez-vous sur le lieu de réception ?",
-    a: "Oui, dans un rayon d'environ 30 km autour de Pontault-Combault : Seine-et-Marne, Val-de-Marne, Est parisien. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis. Nous installons la pièce montée sur place et reprenons le présentoir après l'événement.",
+    a: "Oui, dans un rayon d'environ 30 km autour de Pontault-Combault : Seine-et-Marne, Val-de-Marne, Est parisien. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis, y compris le samedi. Nous installons la pièce montée sur place et reprenons le présentoir après l'événement.",
   },
   {
     q: "Combien coûte une pièce montée de fromages ?",

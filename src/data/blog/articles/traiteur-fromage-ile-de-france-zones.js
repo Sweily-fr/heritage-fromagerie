@@ -11,6 +11,7 @@ const article = {
   about: ["Île-de-France", "Paris", "Seine-et-Marne", "Val-de-Marne", "Hauts-de-Seine", "Seine-Saint-Denis", "Essonne", "Yvelines", "Val-d'Oise"],
   faq: [
     { q: "Livrez-vous les entreprises partout en Île-de-France ?", a: "Oui, dans les huit départements franciliens, Paris compris. Pour les entreprises, la livraison est toujours chiffrée sur devis, selon l'adresse, l'horaire et l'installation demandée." },
+    { q: "Livrez-vous le samedi ?", a: "Oui, nous livrons aussi les événements d'entreprise le samedi. Précisez le créneau souhaité dans votre demande de devis." },
     { q: "Combien de temps à l'avance commander ?", a: "48 h pour un plateau, deux semaines pour un événement d'entreprise avec buffet ou pièce montée. Plus l'adresse est éloignée de notre boutique, plus il est utile de s'y prendre tôt." },
     { q: "Installez-vous le buffet sur place ?", a: "Oui pour le buffet et la pièce montée : nous livrons en caisses isothermes et installons à l'heure convenue. Le présentoir de la pièce montée est prêté et repris après l'événement." },
     { q: "Pourquoi la livraison n'a-t-elle pas de tarif fixe ?", a: "Parce qu'un plateau déposé à l'accueil et un buffet de 200 personnes installé dans une tour de bureaux ne demandent pas le même travail. Nous chiffrons chaque livraison selon votre situation réelle." },

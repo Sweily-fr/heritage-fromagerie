@@ -11,7 +11,7 @@ const article = {
   about: ["Seine-et-Marne", "Val-de-Marne", "Île-de-France", "Pontault-Combault"],
   faq: [
     { q: "Quel format pour une réception d'après-match ?", a: "Les plateaux XXL pour 10, 20 ou 40 personnes, livrés prêts à servir ou retirés en boutique, sont les plus pratiques. Pour la soirée annuelle des partenaires, une pièce montée ou un buffet marque davantage le coup." },
-    { q: "Livrez-vous les matchs le week-end ?", a: "Indiquez-nous le jour, l'heure et le lieu dans votre demande de devis : nous vous dirons ce qui est possible. Les plateaux XXL peuvent aussi être retirés en boutique." },
+    { q: "Livrez-vous les matchs le week-end ?", a: "Le samedi, oui : nous livrons les événements d'entreprise ce jour-là aussi. Pour un autre jour, indiquez-nous le jour, l'heure et le lieu dans votre demande de devis : nous vous dirons ce qui est possible. Les plateaux XXL peuvent aussi être retirés en boutique." },
     { q: "Une association sportive peut-elle obtenir une facture ?", a: "Oui, une facture est établie pour chaque commande, au nom du club ou de l'association." },
   ],
   content: `

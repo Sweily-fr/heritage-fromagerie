@@ -58,7 +58,7 @@ Pour un événement d'entreprise, prévoyez **deux semaines** entre la prise de 
 
 ## Livraison dans toute l'Île-de-France, sur devis
 
-Notre boutique est à Pontault-Combault. Nous travaillons naturellement beaucoup avec la Seine-et-Marne, le Val-de-Marne et l'Est parisien, mais nous livrons les entreprises **dans toute l'Île-de-France**. Les conditions dépendent de l'adresse, de l'horaire et du format : elles figurent dans le devis, sans surprise.
+Notre boutique est à Pontault-Combault. Nous travaillons naturellement beaucoup avec la Seine-et-Marne, le Val-de-Marne et l'Est parisien, mais nous livrons les entreprises **dans toute l'Île-de-France**. Nous livrons les événements d'entreprise **en semaine comme le samedi**. Les conditions dépendent de l'adresse, de l'horaire et du format : elles figurent dans le devis, sans surprise.
 
 Pour que la livraison se passe bien, indiquez-nous dès la demande :
 
