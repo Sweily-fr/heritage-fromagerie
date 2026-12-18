@@ -6,8 +6,8 @@ export const CONTACT_LIMITS = { name: 100, phone: 30, email: 254, message: 5000 
 
 const MIN_MESSAGE_LENGTH = 10;
 
-// Lettres (accents compris), espaces, apostrophes, tirets et points : « Jean-Luc O'Neil », « J. Dupont ».
-const NAME_PATTERN = /^\p{L}[\p{L}\p{M} '’.-]*$/u;
+// Lettres, chiffres, espaces et ponctuation courante d'un nom ou d'une société : « Jean-Luc O'Neil », « Marie Dupont (Acme & Co) ».
+const NAME_PATTERN = /^[\p{L}\p{N}][\p{L}\p{M}\p{N} '’.,&()/–-]*$/u;
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)*\.[^\s@.]{2,}$/;
 // Après retrait des séparateurs : 0612345678, +33612345678, 0033612345678 ou numéro étranger.
 const PHONE_PATTERN = /^(0[1-9]\d{8}|(\+|00)33[1-9]\d{8}|(\+|00)(?!33)[1-9]\d{8,14})$/;
@@ -28,7 +28,7 @@ function nameError(name) {
   if (name.length < 2) return "Votre nom doit contenir au moins 2 caractères.";
   if (name.length > CONTACT_LIMITS.name) return "Votre nom est trop long.";
   if (!NAME_PATTERN.test(name)) {
-    return "Votre nom ne peut contenir que des lettres, des espaces, des tirets et des apostrophes.";
+    return "Votre nom contient des caractères non acceptés.";
   }
   return null;
 }

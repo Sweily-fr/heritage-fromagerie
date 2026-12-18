@@ -83,8 +83,8 @@ export default function ContactForm() {
     <form action={formAction} onSubmit={handleSubmit} noValidate className="mt-10 space-y-8">
       {/* Piège à robots : invisible pour les visiteurs, voir sendContactMessage */}
       <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label htmlFor="website">Ne pas remplir ce champ</label>
-        <input type="text" id="website" name="website" tabIndex={-1} autoComplete="off" />
+        <label htmlFor="hp_check">Ne pas remplir ce champ</label>
+        <input type="text" id="hp_check" name="hp_check" tabIndex={-1} autoComplete="new-password" />
       </div>
 
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-2">

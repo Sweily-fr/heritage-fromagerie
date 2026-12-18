@@ -287,7 +287,7 @@ export default function Evenements() {
               <ul className="mt-8 grid grid-cols-2 gap-4 text-sm font-light text-foreground/70">
                 {["De 20 à 100 convives", "12 à 20 fromages", "Étiquettes de chaque fromage", "Installée sur place"].map((item) => (
                   <li key={item} className="flex items-start gap-3">
-                    <span className="mt-3 h-px w-4 shrink-0 bg-accent" />
+                    <span aria-hidden="true" className="shrink-0 text-accent">-</span>
                     {item}
                   </li>
                 ))}

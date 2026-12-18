@@ -127,7 +127,7 @@ export default function ArticleContent({ markdown }) {
             return (
               <ul key={key} className="mt-6 space-y-3 pl-6">
                 {block.items.map((item, j) => (
-                  <li key={j} className="relative text-base font-light leading-8 text-foreground/75 before:absolute before:-left-6 before:top-[0.9rem] before:h-px before:w-3 before:bg-accent">
+                  <li key={j} className="relative text-base font-light leading-8 text-foreground/75 before:absolute before:-left-5 before:top-0 before:content-['-'] before:text-accent">
                     {renderInline(item, `${key}-${j}`)}
                   </li>
                 ))}

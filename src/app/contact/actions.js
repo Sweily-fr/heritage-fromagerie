@@ -16,7 +16,7 @@ export async function sendContactMessage(_previousState, formData) {
   const values = readContactFields(formData);
 
   // Champ invisible rempli uniquement par les robots : on simule un succès sans rien envoyer.
-  if (formData.get("website")) return { status: "success" };
+  if (formData.get("hp_check")) return { status: "success" };
 
   const fieldErrors = validateContactFields(values);
   if (hasContactErrors(fieldErrors)) return { status: "error", fieldErrors, values };

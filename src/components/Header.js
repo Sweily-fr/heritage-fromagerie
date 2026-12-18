@@ -222,7 +222,7 @@ function MobileMenu({ open, onClose, onSearch }) {
                         onClick={onClose}
                         className="group inline-flex items-center gap-3 text-[0.7rem] font-light tracking-[0.2em] uppercase text-cream/55 transition-colors hover:text-accent"
                       >
-                        <span className="h-px w-3 bg-accent/40 transition-all group-hover:w-5 group-hover:bg-accent" />
+                        <span aria-hidden="true" className="text-accent/60 transition-colors group-hover:text-accent">-</span>
                         {child.name}
                       </Link>
                     </li>

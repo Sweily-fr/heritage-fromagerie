@@ -317,7 +317,7 @@ export default function TraiteurEntreprises() {
             <ul className="mt-8 grid grid-cols-1 gap-3 sm:grid-cols-2 text-sm font-light text-foreground/70">
               {occasions.map((o) => (
                 <li key={o} className="flex items-start gap-3">
-                  <span className="mt-3 h-px w-4 shrink-0 bg-accent" />
+                  <span aria-hidden="true" className="shrink-0 text-accent">-</span>
                   {o}
                 </li>
               ))}
@@ -338,7 +338,7 @@ export default function TraiteurEntreprises() {
             <ul className="mt-6 grid grid-cols-2 gap-3 text-sm font-light text-foreground/70">
               {zones.map((z) => (
                 <li key={z} className="flex items-start gap-3">
-                  <span className="mt-3 h-px w-4 shrink-0 bg-accent" />
+                  <span aria-hidden="true" className="shrink-0 text-accent">-</span>
                   {z}
                 </li>
               ))}
