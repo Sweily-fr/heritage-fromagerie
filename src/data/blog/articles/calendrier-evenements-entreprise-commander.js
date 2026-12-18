@@ -85,7 +85,7 @@ Cela arrive. Un client confirme sa venue, un départ en retraite est annoncé ta
 
 Pour que le devis arrive vite et juste, préparez : la date et l'horaire, le lieu et ses accès, l'effectif estimé, le format (afterwork, cocktail, buffet qui remplace le repas), le budget et les contraintes alimentaires connues. Notre article [bien briefer son traiteur](/blog/brief-traiteur-evenement-entreprise) propose un modèle.
 
-Une fois ces éléments réunis, écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour découvrir nos formules, voyez la page [événements](/evenements), et pour les petits effectifs, nos plateaux de fromages ; le [Comté Fruité](/fromages/comte-fruite) y figure presque toujours.
+Une fois ces éléments réunis, écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour découvrir nos formules, voyez la page [traiteur pour entreprises](/traiteur-entreprises), et pour les petits effectifs, nos plateaux de fromages ; le [Comté Fruité](/fromages/comte-fruite) y figure presque toujours.
 `,
 };
 

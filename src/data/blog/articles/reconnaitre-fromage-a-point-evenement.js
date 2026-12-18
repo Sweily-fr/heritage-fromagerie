@@ -88,7 +88,7 @@ C'est ce travail invisible qui fait qu'un buffet de 9 à 15 € par personne, à
 
 Contactez-nous dès que votre date est fixée, idéalement 15 jours avant. Indiquez-nous la date, le lieu, l'heure et la durée du service, l'effectif et le format : nous choisirons des fromages à point pour ce moment-là. Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis.
 
-Nos formules sont sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

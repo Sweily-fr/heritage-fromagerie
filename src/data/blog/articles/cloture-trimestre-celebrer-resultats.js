@@ -80,7 +80,7 @@ La fin de trimestre est une période chargée pour vous comme pour vos collègue
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 
-Retrouvez nos formats sur la page [événements](/evenements), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format, budget, et le découpage de vos secteurs si vous optez pour le buffet des territoires. Téléphone : **06 83 23 63 94**.
+Retrouvez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format, budget, et le découpage de vos secteurs si vous optez pour le buffet des territoires. Téléphone : **06 83 23 63 94**.
 `,
 };
 

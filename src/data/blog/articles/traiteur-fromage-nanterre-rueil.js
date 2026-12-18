@@ -75,7 +75,7 @@ Côté délais, prévoyez **au moins 15 jours** pour un événement d'entreprise
 
 ## Demander un devis pour Nanterre ou Rueil-Malmaison
 
-Découvrez nos formats sur la page [événements](/evenements) : pièce montée, buffet, plateaux XXL de 10, 20 ou 40 personnes. Pour votre demande, passez par la page [contact](/contact) en précisant la date, l'adresse du site, l'effectif, le format envisagé et votre budget, ainsi que les contraintes d'accès du bâtiment. Vous pouvez aussi nous joindre au **06 83 23 63 94**. Nous vous répondons avec une proposition adaptée à votre événement.
+Découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises) : pièce montée, buffet, plateaux XXL de 10, 20 ou 40 personnes. Pour votre demande, passez par la page [contact](/contact) en précisant la date, l'adresse du site, l'effectif, le format envisagé et votre budget, ainsi que les contraintes d'accès du bâtiment. Vous pouvez aussi nous joindre au **06 83 23 63 94**. Nous vous répondons avec une proposition adaptée à votre événement.
 `,
 };
 

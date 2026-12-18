@@ -73,7 +73,7 @@ Certains événements réunissent tout le monde : l'inauguration d'une nouvelle 
 
 Prévoyez **au moins 15 jours** pour un événement d'entreprise, **48 heures** pour un plateau seul. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures et une facture est établie pour chaque commande. Nous livrons les sites industriels et logistiques dans toute l'Île-de-France, sur devis : précisez l'accès (poste de garde, quai, consignes de sécurité) et le nom d'un contact.
 
-Pour une demande, indiquez le nombre de salariés par équipe, les horaires de pause, l'équipement froid, l'adresse du site et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont présentées sur la page [événements](/evenements).
+Pour une demande, indiquez le nombre de salariés par équipe, les horaires de pause, l'équipement froid, l'adresse du site et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

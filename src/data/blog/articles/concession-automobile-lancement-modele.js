@@ -80,7 +80,7 @@ Le jour J, nos fromagers montent les plateaux en boutique avec des fromages sort
 
 Indiquez-nous la date, l'adresse de la concession, la fréquentation attendue, les horaires d'ouverture et votre budget. À titre indicatif, comptez 9 à 15 € par personne selon la sélection et le format. Le devis est gratuit et vous recevez une proposition **sous 48 h**.
 
-Découvrez nos formules sur la page [événements](/evenements), puis écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Découvrez nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises), puis écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

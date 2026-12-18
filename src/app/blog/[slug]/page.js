@@ -5,7 +5,7 @@ import { getPublishedArticles, getArticle, getRelated, formatDate } from "@/data
 import ArticleContent from "@/components/ArticleContent";
 import ArticleCard from "@/components/ArticleCard";
 
-const siteUrl = "https://heritage-fromagerie.fr";
+import { siteUrl } from "@/data/site";
 
 // Régénérée toutes les heures. Un article programmé renvoie 404 jusqu'à sa
 // date, puis est généré à la première visite (dynamicParams actif par défaut).

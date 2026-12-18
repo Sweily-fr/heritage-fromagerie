@@ -82,7 +82,7 @@ Nous travaillons de la même façon avec les entreprises de Neuilly-Plaisance, d
 
 ## Demander votre devis
 
-Indiquez la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir à la boutique. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Indiquez la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir à la boutique. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

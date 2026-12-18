@@ -94,7 +94,7 @@ Pour transformer ces kilos en budget, notre article sur le [budget d'un buffet d
 
 ## Nous faisons le calcul pour vous
 
-Vous n'avez pas à arriver avec un poids précis. Donnez-nous la date, le lieu, l'effectif attendu, l'horaire et le format (apéritif, buffet, dînatoire, fin de repas), et nous dimensionnons la commande : plateaux XXL pour 10, 20 ou 40 personnes, buffet de fromages de 30 à 300 convives, ou pièce montée de 20 à 100 convives. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Vous n'avez pas à arriver avec un poids précis. Donnez-nous la date, le lieu, l'effectif attendu, l'horaire et le format (apéritif, buffet, dînatoire, fin de repas), et nous dimensionnons la commande : plateaux XXL pour 10, 20 ou 40 personnes, buffet de fromages de 30 à 300 convives, ou pièce montée de 20 à 100 convives. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit et vous recevez une proposition **sous 48 h**. Pour un événement d'entreprise, prévoyez de nous contacter au moins **15 jours** avant la date. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 

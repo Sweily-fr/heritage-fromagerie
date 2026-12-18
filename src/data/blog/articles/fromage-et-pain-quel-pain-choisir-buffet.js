@@ -81,7 +81,7 @@ Le beurre avec le fromage divise les amateurs, mais il a toute sa place sur un b
 
 ## Demander votre devis
 
-Nos buffets de fromages comprennent les pains, le beurre de baratte et les accompagnements ; nos plateaux sur mesure incluent pain, fruits secs et confitures. Pour une proposition, indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Découvrez nos formules sur la page [événements](/evenements).
+Nos buffets de fromages comprennent les pains, le beurre de baratte et les accompagnements ; nos plateaux sur mesure incluent pain, fruits secs et confitures. Pour une proposition, indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Découvrez nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

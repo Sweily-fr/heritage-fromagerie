@@ -83,7 +83,7 @@ Dans un salon de réception, les invités ne se servent pas toujours eux-mêmes.
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, avec une proposition **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** pour un événement d'entreprise.
 
-Découvrez nos formats sur la page [événements](/evenements), puis écrivez-nous depuis la page [contact](/contact) : date, adresse et nature du lieu, effectif, format souhaité et budget, ainsi que les conditions d'accès. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
+Découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis écrivez-nous depuis la page [contact](/contact) : date, adresse et nature du lieu, effectif, format souhaité et budget, ainsi que les conditions d'accès. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
 `,
 };
 

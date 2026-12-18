@@ -79,7 +79,7 @@ Pour les grands événements, nous pouvons proposer du personnel de service pour
 
 Pour un anniversaire d'entreprise, prévoyez **au moins 15 jours** de délai, davantage si vous souhaitez une sélection thématique. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures et une facture est établie pour chaque commande. Nous livrons dans toute l'Île-de-France, sur devis.
 
-Racontez-nous l'entreprise, son âge, ses origines, et indiquez la date, le lieu, l'effectif et votre budget via la page [contact](/contact), ou par téléphone au 06 83 23 63 94. Les formats sont présentés sur la page [événements](/evenements). Et si c'est un anniversaire personnel que vous préparez, voyez notre article [anniversaire : plateau, buffet ou pièce montée](/blog/anniversaire-plateau-fromages).
+Racontez-nous l'entreprise, son âge, ses origines, et indiquez la date, le lieu, l'effectif et votre budget via la page [contact](/contact), ou par téléphone au 06 83 23 63 94. Les formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises). Et si c'est un anniversaire personnel que vous préparez, voyez notre article [anniversaire : plateau, buffet ou pièce montée](/blog/anniversaire-plateau-fromages).
 `,
 };
 

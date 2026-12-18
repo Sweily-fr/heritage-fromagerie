@@ -73,7 +73,7 @@ Si vos bureaux sont un peu plus à l'ouest, voyez notre article sur les [événe
 
 ## Demander votre devis
 
-Retrouvez nos formats (pièce montée, buffet, plateaux XXL) sur la page [événements](/evenements). Pour une proposition et un devis gratuit sous 48 heures, écrivez-nous depuis la page [contact](/contact) en indiquant la date, l'adresse, l'effectif, le format et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
+Retrouvez nos formats (pièce montée, buffet, plateaux XXL) sur la page [traiteur pour entreprises](/traiteur-entreprises). Pour une proposition et un devis gratuit sous 48 heures, écrivez-nous depuis la page [contact](/contact) en indiquant la date, l'adresse, l'effectif, le format et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
 `,
 };
 

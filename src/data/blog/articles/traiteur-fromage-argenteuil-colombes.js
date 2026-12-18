@@ -76,7 +76,7 @@ Pour les communes voisines, voyez aussi nos articles sur [Nanterre et Rueil-Malm
 
 ## Demander votre devis
 
-Envoyez-nous la date, l'adresse exacte, l'effectif, le format, le créneau souhaité et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Le devis est gratuit et vous parvient sous 48 h, avec la proposition de sélection et le chiffrage de la livraison. Nos formules sont décrites sur la page [événements](/evenements).
+Envoyez-nous la date, l'adresse exacte, l'effectif, le format, le créneau souhaité et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Le devis est gratuit et vous parvient sous 48 h, avec la proposition de sélection et le chiffrage de la livraison. Nos formules sont décrites sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

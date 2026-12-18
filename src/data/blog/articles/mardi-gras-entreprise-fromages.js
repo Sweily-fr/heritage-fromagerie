@@ -80,7 +80,7 @@ Pour un plateau, comptez **48 heures** de délai. Pour une pause le mardi 9 fév
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une **facture** est établie pour chaque commande.
 
-Écrivez-nous via la page [contact](/contact) en précisant la date, l'heure de la pause, l'adresse, l'effectif et votre budget, ou appelez-nous au **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements).
+Écrivez-nous via la page [contact](/contact) en précisant la date, l'heure de la pause, l'adresse, l'effectif et votre budget, ou appelez-nous au **06 83 23 63 94**. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

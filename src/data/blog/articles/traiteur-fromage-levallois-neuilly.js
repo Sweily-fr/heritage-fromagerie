@@ -70,7 +70,7 @@ Pour une réception importante, vous ne voulez pas que vos équipes passent la s
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** de délai pour un événement d'entreprise.
 
-Pour une demande complète, précisez : la date et l'horaire, l'adresse et les conditions d'accès, l'effectif, le format (cocktail, buffet, pièce montée) et votre budget. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements), et notre article sur le [traiteur fromager pour les entreprises d'Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) détaille notre fonctionnement.
+Pour une demande complète, précisez : la date et l'horaire, l'adresse et les conditions d'accès, l'effectif, le format (cocktail, buffet, pièce montée) et votre budget. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises), et notre article sur le [traiteur fromager pour les entreprises d'Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) détaille notre fonctionnement.
 `,
 };
 

@@ -80,7 +80,7 @@ Comptez **48 heures** pour un plateau et **au moins 15 jours** pour un événeme
 
 ## Demander un devis
 
-Envoyez-nous la date, l'adresse, l'effectif, le format (pot, départ, assemblée, réception) et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Les formules sont détaillées sur la page [événements](/evenements).
+Envoyez-nous la date, l'adresse, l'effectif, le format (pot, départ, assemblée, réception) et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Les formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

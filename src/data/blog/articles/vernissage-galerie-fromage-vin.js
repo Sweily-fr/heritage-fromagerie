@@ -78,7 +78,7 @@ Si vous organisez plusieurs vernissages par an, parlons-en : nous pouvons garder
 
 ## Votre demande de devis
 
-Envoyez-nous la date et l'heure du vernissage, l'adresse du lieu et ses accès, le nombre de visiteurs attendus et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nous livrons dans toute l'Île-de-France, sur devis. Nos formules sont présentées sur la page [événements](/evenements).
+Envoyez-nous la date et l'heure du vernissage, l'adresse du lieu et ses accès, le nombre de visiteurs attendus et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nous livrons dans toute l'Île-de-France, sur devis. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

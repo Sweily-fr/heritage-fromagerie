@@ -93,7 +93,7 @@ Une facture est établie pour chaque commande, ce qui facilite le passage en not
 
 ## Envoyez-nous votre brief
 
-Copiez le modèle, remplissez ce que vous savez déjà, et envoyez-le depuis notre page [contact](/contact). Vous pouvez aussi nous appeler au **06 83 23 63 94**. Pour découvrir les formules avant d'écrire (plateaux XXL, buffet de 30 à 300 convives, pièce montée de 20 à 100 convives), consultez la page [événements](/evenements).
+Copiez le modèle, remplissez ce que vous savez déjà, et envoyez-le depuis notre page [contact](/contact). Vous pouvez aussi nous appeler au **06 83 23 63 94**. Pour découvrir les formules avant d'écrire (plateaux XXL, buffet de 30 à 300 convives, pièce montée de 20 à 100 convives), consultez la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

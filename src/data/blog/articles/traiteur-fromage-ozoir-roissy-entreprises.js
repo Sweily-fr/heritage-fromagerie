@@ -79,7 +79,7 @@ Pour les vœux et les cérémonies officielles, la pièce montée apporte la tou
 
 Comptez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. Le plus simple : passez nous voir en boutique, au 32 avenue Charles Rouxel à Pontault-Combault, ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi écrire depuis la page [contact](/contact) en précisant la date, le lieu, l'effectif, le format et votre budget. Proposition et devis sous 48 h.
 
-Si vous êtes déjà client à titre personnel, vous connaissez nos articles pour les habitants d'[Ozoir-la-Ferrière](/blog/fromagerie-ozoir-la-ferriere) et de [Roissy-en-Brie](/blog/fromagerie-roissy-en-brie). Tous nos formats pour les entreprises sont sur la page [événements](/evenements).
+Si vous êtes déjà client à titre personnel, vous connaissez nos articles pour les habitants d'[Ozoir-la-Ferrière](/blog/fromagerie-ozoir-la-ferriere) et de [Roissy-en-Brie](/blog/fromagerie-roissy-en-brie). Tous nos formats pour les entreprises sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

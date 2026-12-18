@@ -76,7 +76,7 @@ Dans une équipe de 30 ou 40 personnes, il y a presque toujours des végétarien
 
 ## Pour aller plus loin
 
-Une planche mixte convient très bien jusqu'à 40 ou 50 personnes. Au-delà, ou pour un événement plus solennel, un buffet de fromages complet ou une pièce montée prennent le relais : tous nos formats sont sur la page [événements](/evenements). À titre indicatif, comptez 9 à 15 € par personne pour la partie fromagère selon la sélection.
+Une planche mixte convient très bien jusqu'à 40 ou 50 personnes. Au-delà, ou pour un événement plus solennel, un buffet de fromages complet ou une pièce montée prennent le relais : tous nos formats sont sur la page [traiteur pour entreprises](/traiteur-entreprises). À titre indicatif, comptez 9 à 15 € par personne pour la partie fromagère selon la sélection.
 
 Pour votre devis, gratuit et envoyé sous 48 h, écrivez-nous sur la page [contact](/contact) ou appelez le **06 83 23 63 94**. Indiquez la date, le lieu, l'effectif, le format (afterwork, cocktail, repas) et votre souhait de charcuterie. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 `,

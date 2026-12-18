@@ -87,7 +87,7 @@ Un buffet italien se prépare comme nos autres buffets : nous composons les plat
 - **Devis gratuit** sous 48 heures, **facture** pour chaque commande.
 - Livraison des entreprises **dans toute l'Île-de-France, sur devis**.
 
-Décrivez-nous votre projet (date, lieu, effectif, format, budget) depuis la page [contact](/contact) ou au **06 83 23 63 94**. Nos autres formules sont présentées sur la page [événements](/evenements).
+Décrivez-nous votre projet (date, lieu, effectif, format, budget) depuis la page [contact](/contact) ou au **06 83 23 63 94**. Nos autres formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

@@ -76,7 +76,7 @@ Pour une pause d'après-midi, jus de fruits, eaux et café suffisent. Pour un af
 
 ## Demander votre devis
 
-Pour un plateau, un buffet ou un afterwork le 8 mars, indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, avec une réponse sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Toutes nos formules sont sur la page [événements](/evenements).
+Pour un plateau, un buffet ou un afterwork le 8 mars, indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, avec une réponse sous 48 h. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

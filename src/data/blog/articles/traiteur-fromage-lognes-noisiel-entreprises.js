@@ -40,7 +40,7 @@ Le tissu économique de Lognes et Noisiel est fait de PME, de sièges régionaux
 - **les vœux** d'une collectivité ou d'un établissement public ;
 - **l'accueil des nouveaux arrivants** dans une entreprise en croissance.
 
-Pour ces effectifs de 10 à 80 personnes, les formats les plus demandés sont les **plateaux XXL** (10, 20 ou 40 personnes) et la **pièce montée de fromages** (20 à 100 convives). Tous les formats sont présentés sur la page [événements](/evenements).
+Pour ces effectifs de 10 à 80 personnes, les formats les plus demandés sont les **plateaux XXL** (10, 20 ou 40 personnes) et la **pièce montée de fromages** (20 à 100 convives). Tous les formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Le campus voisin : étudiants, chercheurs, colloques
 

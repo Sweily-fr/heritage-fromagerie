@@ -58,7 +58,7 @@ Côté fromage, trois formats s'adaptent à ces situations :
 - la **pièce montée de fromages**, de 20 à 100 convives, pour un moment fort, à condition de la placer à l'intérieur ou sous un abri bien ombragé ;
 - les **plateaux XXL**, pour 10, 20 ou 40 personnes, posés et remplacés au fil de la soirée.
 
-Nos formats sont présentés sur la page [événements](/evenements).
+Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Chaleur et fromage : les règles à connaître
 

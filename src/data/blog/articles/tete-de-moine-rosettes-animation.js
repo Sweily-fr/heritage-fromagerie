@@ -76,7 +76,7 @@ Sur un buffet debout, ses rosettes se prennent avec les doigts, sans couteau ni 
 
 ## Intégrer la Tête de Moine à votre événement
 
-La Tête de Moine trouve sa place dans toutes nos formules : en rosettes sur les plateaux XXL, sur un étage de la pièce montée de fromages (20 à 100 convives), ou en point d'animation sur un buffet de fromages (30 à 300 convives). Toutes nos formules sont présentées sur la page [événements](/evenements).
+La Tête de Moine trouve sa place dans toutes nos formules : en rosettes sur les plateaux XXL, sur un étage de la pièce montée de fromages (20 à 100 convives), ou en point d'animation sur un buffet de fromages (30 à 300 convives). Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 Devis gratuit, proposition sous 48 h, au moins 15 jours de délai pour un événement d'entreprise, et livraison dans toute l'Île-de-France sur devis. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,

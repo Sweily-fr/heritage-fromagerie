@@ -71,7 +71,7 @@ Pour un petit café d'équipe improvisé le jour même, ou quand le fromage n'es
 
 Nos plateaux sur mesure couvrent de 4 à 25 personnes (L'Essentiel, Le Raffiné, Le Prestige), nos plateaux XXL 10, 20 ou 40 personnes, nos buffets de 30 à 300 convives. Comptez 48 heures pour un plateau et 15 jours pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis.
 
-Indiquez la date, le lieu, l'effectif, le format et votre budget sur la page [contact](/contact), ou appelez le 06 83 23 63 94. Toutes les formules sont détaillées sur la page [événements](/evenements).
+Indiquez la date, le lieu, l'effectif, le format et votre budget sur la page [contact](/contact), ou appelez le 06 83 23 63 94. Toutes les formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

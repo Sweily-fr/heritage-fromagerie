@@ -72,7 +72,7 @@ Pour un événement d'entreprise, prévoyez **au moins 15 jours** entre votre de
 
 ## Demander un devis
 
-Envoyez-nous la date, l'adresse, l'effectif, le format de l'événement (lancement, soirée clients, pot) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont détaillées sur la page [événements](/evenements), et la [pièce montée de fromages en entreprise](/blog/piece-montee-fromages-evenement-entreprise) fait l'objet d'un article dédié.
+Envoyez-nous la date, l'adresse, l'effectif, le format de l'événement (lancement, soirée clients, pot) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises), et la [pièce montée de fromages en entreprise](/blog/piece-montee-fromages-evenement-entreprise) fait l'objet d'un article dédié.
 `,
 };
 

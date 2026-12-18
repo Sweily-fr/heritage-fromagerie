@@ -84,7 +84,7 @@ Pour les grands événements, du personnel de service peut être prévu pour dre
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format, avec une **facture** pour chaque commande. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis.
 
-Découvrez nos formats sur la page [événements](/evenements), puis envoyez-nous votre demande depuis la page [contact](/contact) : date et heure, adresse du chantier, effectif, format, budget, et conditions sur place (barnum, électricité, accès). Téléphone : **06 83 23 63 94**.
+Découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis envoyez-nous votre demande depuis la page [contact](/contact) : date et heure, adresse du chantier, effectif, format, budget, et conditions sur place (barnum, électricité, accès). Téléphone : **06 83 23 63 94**.
 `,
 };
 

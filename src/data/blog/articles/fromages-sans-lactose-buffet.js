@@ -72,7 +72,7 @@ Si votre formulaire d'inscription mentionne une allergie, prévoyez d'autres bou
 
 Plus nous connaissons tôt les contraintes de vos invités, mieux nous composons la sélection. Indiquez-les dans votre demande : nombre de personnes concernées, nature de la contrainte (intolérance, allergie, lait cru, autres). Nous adaptons le choix des fromages et l'étiquetage en conséquence.
 
-Nos buffets de fromages s'adressent à 30 à 300 convives, nos pièces montées à 20 à 100 convives, et nos plateaux XXL à 10, 20 ou 40 personnes : toutes les formules sont sur la page [événements](/evenements). À titre indicatif, comptez 9 à 15 € par personne. Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis.
+Nos buffets de fromages s'adressent à 30 à 300 convives, nos pièces montées à 20 à 100 convives, et nos plateaux XXL à 10, 20 ou 40 personnes : toutes les formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises). À titre indicatif, comptez 9 à 15 € par personne. Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis.
 
 Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,

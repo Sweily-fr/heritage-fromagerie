@@ -98,7 +98,7 @@ Au-delà d'une centaine de convives, le réapprovisionnement devient un métier.
 
 ## Demander votre devis
 
-Indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nous vous répondons sous 48 h avec une proposition et un devis gratuit, qui précise ce que nous apportons. Découvrez aussi nos formules sur la page [événements](/evenements), et notre [Comté Fruité](/fromages/comte-fruite), pilier de la plupart de nos buffets.
+Indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nous vous répondons sous 48 h avec une proposition et un devis gratuit, qui précise ce que nous apportons. Découvrez aussi nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises), et notre [Comté Fruité](/fromages/comte-fruite), pilier de la plupart de nos buffets.
 `,
 };
 

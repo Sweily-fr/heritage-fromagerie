@@ -88,7 +88,7 @@ Côté matériel, prévoyez un couteau par famille, une planche par famille pour
 
 Si vous préférez vous concentrer sur vos invités, nos formats arrivent prêts : le **buffet de fromages** associe des meules et pièces entières pour le visuel à des fromages pré-coupés pour le service, avec couteaux et étiquettes fournis ; les **plateaux XXL** de 10, 20 ou 40 personnes sont livrés prêts à servir. Pour les grands événements, du personnel de service peut aussi être prévu pour dresser et réapprovisionner, à évoquer lors du devis.
 
-À titre indicatif, comptez **9 à 15 € par personne**. Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Découvrez nos formats sur la page [événements](/evenements), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
+À titre indicatif, comptez **9 à 15 € par personne**. Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
 `,
 };
 

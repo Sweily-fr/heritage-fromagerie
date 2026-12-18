@@ -72,7 +72,7 @@ Une société de production ou un cabinet qui organise plusieurs événements pa
 
 ## Demander votre devis
 
-Pour un événement d'entreprise, contactez-nous **au moins 15 jours** à l'avance, 48 h pour un plateau. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, le lieu, l'effectif, le format et votre budget. La livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne. Tous nos formats sont sur la page [événements](/evenements).
+Pour un événement d'entreprise, contactez-nous **au moins 15 jours** à l'avance, 48 h pour un plateau. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, le lieu, l'effectif, le format et votre budget. La livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne. Tous nos formats sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

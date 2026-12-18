@@ -81,7 +81,7 @@ Pour un modèle complet, prêt à copier, voyez notre article sur le [brief d'un
 
 ## Travaillons ensemble
 
-Si vous avez un projet en cours, ou si vous voulez simplement nous identifier comme fromager partenaire pour vos prochaines productions, contactez-nous. Nos formules sont présentées sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Si vous avez un projet en cours, ou si vous voulez simplement nous identifier comme fromager partenaire pour vos prochaines productions, contactez-nous. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

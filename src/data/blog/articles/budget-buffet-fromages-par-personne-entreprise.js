@@ -93,7 +93,7 @@ Pour un devis précis, envoyez-nous via la page [contact](/contact) :
 - le **format** (afterwork, buffet, cocktail dînatoire, pièce montée) ;
 - votre **budget** cible, même approximatif : il nous aide à proposer la meilleure sélection possible dans cette enveloppe.
 
-Vous pouvez aussi nous appeler au **06 83 23 63 94** ou passer en boutique à Pontault-Combault. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Vous pouvez aussi nous appeler au **06 83 23 63 94** ou passer en boutique à Pontault-Combault. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

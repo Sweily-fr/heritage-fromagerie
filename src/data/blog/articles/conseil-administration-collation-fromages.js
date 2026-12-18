@@ -80,7 +80,7 @@ Si votre salle n'a pas de réfrigérateur, prévenez-nous : nous calerons la liv
 
 Pour un plateau, un délai de **48 heures** suffit. Pour une séance avec des fromages précis ou plusieurs plateaux, prévenez-nous plus tôt. Indiquez-nous la date, l'adresse, l'effectif, l'horaire de la séance et des pauses, ainsi que le nom de la personne qui réceptionnera.
 
-Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Retrouvez nos formules sur les pages [plateaux de fromages](/plateaux-de-fromages) et [événements](/evenements), puis écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Retrouvez nos formules sur les pages [plateaux de fromages](/plateaux-de-fromages) et [traiteur pour entreprises](/traiteur-entreprises), puis écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

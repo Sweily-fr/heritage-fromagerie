@@ -79,7 +79,7 @@ Pour tirer les rois équitablement dans un grand service, coupez autant de parts
 
 ## Quel format commander ?
 
-Pour une équipe jusqu'à 25 personnes, un plateau sur mesure suffit : L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12, Le Prestige pour 15 à 25, avec pain, fruits secs et confitures inclus. Pour un service plus large, nos **plateaux XXL** de 10, 20 ou 40 personnes sont livrés prêts à servir. Et si la galette s'intègre à vos vœux de nouvelle année devant tout le personnel, un buffet ou une pièce montée prend le relais. Tous les formats sont présentés sur notre page [événements](/evenements) et sur la page [plateaux de fromages](/plateaux-de-fromages).
+Pour une équipe jusqu'à 25 personnes, un plateau sur mesure suffit : L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12, Le Prestige pour 15 à 25, avec pain, fruits secs et confitures inclus. Pour un service plus large, nos **plateaux XXL** de 10, 20 ou 40 personnes sont livrés prêts à servir. Et si la galette s'intègre à vos vœux de nouvelle année devant tout le personnel, un buffet ou une pièce montée prend le relais. Tous les formats sont présentés sur notre page [traiteur pour entreprises](/traiteur-entreprises) et sur la page [plateaux de fromages](/plateaux-de-fromages).
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une facture est établie pour chaque commande.
 

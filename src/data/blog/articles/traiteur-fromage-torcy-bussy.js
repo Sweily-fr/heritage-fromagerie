@@ -62,7 +62,7 @@ Le calcul dépend du moment : 50 à 60 g par personne en apéritif, 80 à 100 g 
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit et arrive **sous 48 h**. Une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** pour un événement, **48 h** pour un plateau.
 
-Pour votre demande, passez par la page [contact](/contact), appelez le **06 83 23 63 94** ou venez nous voir au 32 avenue Charles Rouxel à Pontault-Combault. Nos formules sont détaillées sur la page [événements](/evenements). Si vous organisez dans un autre secteur de la ville nouvelle, notre article sur les [buffets d'entreprise à Marne-la-Vallée](/blog/traiteur-fromage-marne-la-vallee-entreprises) complète celui-ci.
+Pour votre demande, passez par la page [contact](/contact), appelez le **06 83 23 63 94** ou venez nous voir au 32 avenue Charles Rouxel à Pontault-Combault. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises). Si vous organisez dans un autre secteur de la ville nouvelle, notre article sur les [buffets d'entreprise à Marne-la-Vallée](/blog/traiteur-fromage-marne-la-vallee-entreprises) complète celui-ci.
 `,
 };
 

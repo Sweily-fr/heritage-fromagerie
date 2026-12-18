@@ -80,7 +80,7 @@ Notre boutique est à Pontault-Combault. Nous livrons les entreprises de Paris 1
 
 Comptez **au moins 15 jours** pour un événement d'entreprise, **48 h** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande. Pour les grands événements, du personnel de service peut être prévu : parlez-en lors de votre demande.
 
-Écrivez-nous via la page [contact](/contact) avec la date, l'adresse et les conditions d'accès, l'effectif, le format et votre budget, ou appelez-nous au **06 83 23 63 94**. Tous nos formats sont sur la page [événements](/evenements).
+Écrivez-nous via la page [contact](/contact) avec la date, l'adresse et les conditions d'accès, l'effectif, le format et votre budget, ou appelez-nous au **06 83 23 63 94**. Tous nos formats sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

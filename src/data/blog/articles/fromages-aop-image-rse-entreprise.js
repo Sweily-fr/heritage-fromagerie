@@ -86,7 +86,7 @@ Nos étiquettes et la description fournie avec le devis vous donnent la matière
 
 ## Demander votre devis
 
-Pour une proposition adaptée à vos critères, indiquez-nous la date, le lieu, l'effectif, le format, votre budget et vos priorités (local, appellations, lait cru) via la page [contact](/contact), ou au **06 83 23 63 94**. Le devis est gratuit, envoyé sous 48 h, et une facture est établie pour chaque commande. Toutes nos formules sont sur la page [événements](/evenements). Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
+Pour une proposition adaptée à vos critères, indiquez-nous la date, le lieu, l'effectif, le format, votre budget et vos priorités (local, appellations, lait cru) via la page [contact](/contact), ou au **06 83 23 63 94**. Le devis est gratuit, envoyé sous 48 h, et une facture est établie pour chaque commande. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 `,
 };
 

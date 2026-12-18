@@ -71,7 +71,7 @@ Un buffet de mars ne se garnit pas comme un buffet de septembre. En hiver et au 
 
 Sur nos pièces montées, de 20 à 100 convives, les fruits frais et secs et le feuillage d'eucalyptus sont prévus dans la composition. Nos buffets, de 30 à 300 personnes, et nos plateaux XXL comprennent des accompagnements. Si vous avez une préférence de couleur, par exemple pour rappeler la charte graphique de votre entreprise, parlez-nous-en lors de votre demande : nous étudions chaque projet.
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande. Prévoyez 15 jours pour un événement d'entreprise. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats sur la page [événements](/evenements).
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande. Prévoyez 15 jours pour un événement d'entreprise. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

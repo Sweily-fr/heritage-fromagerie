@@ -24,7 +24,7 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
   title: {
     default: "L'Héritage - Fromagerie Artisanale à Pontault-Combault",
-    template: "%s | L'Héritage - Fromagerie Artisanale",
+    template: "%s | L'Héritage",
   },
   description:
     "L'Héritage, fromagerie artisanale à Pontault-Combault. Fromages affinés, crèmerie fermière, épicerie fine et plateaux sur mesure. Livraison en Île-de-France.",

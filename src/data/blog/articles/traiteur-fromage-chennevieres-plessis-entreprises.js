@@ -74,7 +74,7 @@ Si vous habitez aussi le secteur, nos articles sur la [fromagerie près de Chenn
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive **sous 48 h**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** pour un événement, 48 h pour un plateau.
 
-Passez nous voir au 32 avenue Charles Rouxel, appelez le **06 83 23 63 94** ou écrivez-nous via la page [contact](/contact) avec la date, le lieu, l'effectif, le format et votre budget. Tous nos formats sont détaillés sur la page [événements](/evenements).
+Passez nous voir au 32 avenue Charles Rouxel, appelez le **06 83 23 63 94** ou écrivez-nous via la page [contact](/contact) avec la date, le lieu, l'effectif, le format et votre budget. Tous nos formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

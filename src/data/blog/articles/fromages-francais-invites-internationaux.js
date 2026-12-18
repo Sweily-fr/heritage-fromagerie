@@ -82,7 +82,7 @@ Quelques points d'attention propres à ce type de réception :
 
 Pour un événement d'entreprise, prévoyez **au moins 15 jours** d'avance. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Nous livrons dans **toute l'Île-de-France, sur devis**, en caisses isothermes, avec installation à l'heure convenue. Une **facture** est établie pour chaque commande.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, lieu, nombre d'invités, pays d'origine si cela peut orienter la sélection, budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont détaillées sur la page [événements](/evenements).
+Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, lieu, nombre d'invités, pays d'origine si cela peut orienter la sélection, budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

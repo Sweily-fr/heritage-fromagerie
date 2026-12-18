@@ -63,7 +63,7 @@ Au-delà, ou si vous voulez un véritable effet visuel, d'autres formats devienn
 - le **buffet de fromages**, pour 30 à 300 convives, avec meules entières pour le décor et fromages pré-coupés pour le service ;
 - la **pièce montée de fromages**, pour 20 à 100 convives, installée sur place sur un présentoir en bois prêté et repris après l'événement.
 
-Tous ces formats sont présentés sur la page [événements](/evenements).
+Tous ces formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Plateaux XXL ou plateaux sur mesure ?
 

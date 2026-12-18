@@ -53,7 +53,7 @@ Nos repères pour ces occasions :
 - **Des quantités mesurées** : en apéritif, 50 à 60 g par personne. Pour 20 invités, environ 1 à 1,2 kg suffisent.
 - **Une présentation qui tient dans le temps** : les pâtes pressées et les chèvres affinés gardent leur tenue sur deux à trois heures. Les pâtes très coulantes, moins.
 
-Pour les réceptions plus importantes, de 30 personnes et plus, le **buffet de fromages** ou la **pièce montée** deviennent pertinents. Voir notre page [événements](/evenements).
+Pour les réceptions plus importantes, de 30 personnes et plus, le **buffet de fromages** ou la **pièce montée** deviennent pertinents. Voir notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Organiser la livraison dans l'Est parisien
 

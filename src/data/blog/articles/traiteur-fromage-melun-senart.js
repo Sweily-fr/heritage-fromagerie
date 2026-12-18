@@ -69,7 +69,7 @@ Nos livraisons se font en **caisses isothermes avec packs réfrigérants**. Pour
 - **20 à 100 convives** : la pièce montée de fromages, 3 à 5 étages, 12 à 20 fromages, présentoir en bois prêté.
 - **30 à 300 convives** : le buffet de fromages, avec meules entières pour le visuel et fromages pré-coupés pour le service.
 
-Repère de quantités : **50 à 60 g par personne** pour un pot ou un apéritif, **80 à 100 g** si le fromage est le pilier du buffet. Tous les formats sont présentés sur notre page [événements](/evenements).
+Repère de quantités : **50 à 60 g par personne** pour un pot ou un apéritif, **80 à 100 g** si le fromage est le pilier du buffet. Tous les formats sont présentés sur notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Demander un devis pour Melun ou Sénart
 

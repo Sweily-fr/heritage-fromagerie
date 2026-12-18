@@ -75,7 +75,7 @@ Pour les grands événements, du personnel de service peut dresser et réapprovi
 
 ## Demander votre devis
 
-Le plus simple : passez par la page [contact](/contact) ou appelez-nous au **06 83 23 63 94**. Donnez-nous la date, le lieu, l'effectif, le format envisagé et votre budget. Nous revenons vers vous sous 48 h avec une proposition. Toutes nos prestations sont détaillées sur la page [événements](/evenements), et si votre événement a lieu en Seine-et-Marne, notre guide [buffet de fromages pour soirée d'entreprise](/blog/buffet-fromages-soiree-entreprise-seine-et-marne) vous donne les quantités à prévoir.
+Le plus simple : passez par la page [contact](/contact) ou appelez-nous au **06 83 23 63 94**. Donnez-nous la date, le lieu, l'effectif, le format envisagé et votre budget. Nous revenons vers vous sous 48 h avec une proposition. Toutes nos prestations sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises), et si votre événement a lieu en Seine-et-Marne, notre guide [buffet de fromages pour soirée d'entreprise](/blog/buffet-fromages-soiree-entreprise-seine-et-marne) vous donne les quantités à prévoir.
 `,
 };
 

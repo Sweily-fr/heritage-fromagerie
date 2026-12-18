@@ -23,6 +23,7 @@ const navigation = [
     children: [
       // TEMPORAIRE (page en refonte) : { name: "Plateaux de fromages", href: "/plateaux-de-fromages" },
       { name: "Événements", href: "/evenements" },
+      { name: "Traiteur entreprises", href: "/traiteur-entreprises" },
       { name: "Livraison à domicile", href: "/livraison" },
     ],
   },

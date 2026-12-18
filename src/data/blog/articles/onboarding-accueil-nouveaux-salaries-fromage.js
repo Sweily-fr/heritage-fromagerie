@@ -73,7 +73,7 @@ Pour un plateau, comptez **48 heures** de délai. Nous préparons chaque command
 
 Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Une **facture** est établie pour chaque commande.
 
-Pour un devis gratuit sous 48 h, écrivez-nous via la page [contact](/contact) en indiquant la date, l'adresse, le nombre de personnes, le moment (petit-déjeuner, déjeuner, pot) et votre budget. Vous pouvez aussi appeler le **06 83 23 63 94**. Tous nos formats sont sur la page [événements](/evenements).
+Pour un devis gratuit sous 48 h, écrivez-nous via la page [contact](/contact) en indiquant la date, l'adresse, le nombre de personnes, le moment (petit-déjeuner, déjeuner, pot) et votre budget. Vous pouvez aussi appeler le **06 83 23 63 94**. Tous nos formats sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

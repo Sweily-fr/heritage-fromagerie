@@ -118,7 +118,7 @@ Deux à trois heures dans une salle tempérée. Au-delà, rangez ce qui reste au
 **Que faire des restes ?**
 Emballez chaque fromage séparément, mettez-le au réfrigérateur rapidement, et proposez-le aux équipes le lendemain. Notre article [éviter le gaspillage de fromage](/blog/eviter-gaspillage-buffet-entreprise) détaille la méthode.
 
-**Votre question n'est pas là ?** Appelez-nous au 06 83 23 63 94 ou écrivez-nous via la page [contact](/contact). Tous nos formats sont présentés sur la page [événements](/evenements).
+**Votre question n'est pas là ?** Appelez-nous au 06 83 23 63 94 ou écrivez-nous via la page [contact](/contact). Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

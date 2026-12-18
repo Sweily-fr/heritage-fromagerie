@@ -88,7 +88,7 @@ Pour un plateau, comptez **48 heures** à l'avance. Les plateaux XXL se retirent
 
 ## Commander pour votre pot
 
-Envoyez-nous la date, la nouvelle adresse, l'effectif et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit et une facture est établie pour chaque commande. Et quand viendra le temps de l'inauguration officielle, notre page [événements](/evenements) présente les formats plus ambitieux.
+Envoyez-nous la date, la nouvelle adresse, l'effectif et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit et une facture est établie pour chaque commande. Et quand viendra le temps de l'inauguration officielle, notre page [traiteur pour entreprises](/traiteur-entreprises) présente les formats plus ambitieux.
 `,
 };
 

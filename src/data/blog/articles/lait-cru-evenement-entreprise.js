@@ -79,7 +79,7 @@ Transmettez-nous ces informations au moment du devis : nous adaptons la sélecti
 
 ## Votre devis
 
-Pour votre prochain événement, précisez-nous la date, le lieu, l'effectif, le format, votre budget et les éventuelles contraintes (lait cru, allergies) via la page [contact](/contact) ou au **06 83 23 63 94**. Nous vous envoyons une proposition et un devis gratuit sous 48 heures. Nos formats sont présentés sur la page [événements](/evenements).
+Pour votre prochain événement, précisez-nous la date, le lieu, l'effectif, le format, votre budget et les éventuelles contraintes (lait cru, allergies) via la page [contact](/contact) ou au **06 83 23 63 94**. Nous vous envoyons une proposition et un devis gratuit sous 48 heures. Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

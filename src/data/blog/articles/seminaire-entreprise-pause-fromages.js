@@ -62,7 +62,7 @@ Le séminaire se termine. Certains repartent tout de suite, d'autres restent pou
 
 Pour un apéritif de clôture, comptez **50 à 60 g par personne**, en tenant compte de ceux qui partiront directement. Demandez une confirmation de présence au cocktail : sur 30 inscrits, si 22 restent, préparez pour 22.
 
-C'est aussi le moment idéal pour une **pièce montée de fromages**, à partir de 20 convives : plusieurs étages de fromages, fruits frais et secs, feuillage d'eucalyptus, étiquettes. Elle crée un vrai point de rassemblement et marque la fin de la journée. Elle est installée sur place et reprise après l'événement, avec son présentoir en bois prêté. Tous les détails sont sur notre page [événements](/evenements).
+C'est aussi le moment idéal pour une **pièce montée de fromages**, à partir de 20 convives : plusieurs étages de fromages, fruits frais et secs, feuillage d'eucalyptus, étiquettes. Elle crée un vrai point de rassemblement et marque la fin de la journée. Elle est installée sur place et reprise après l'événement, avec son présentoir en bois prêté. Tous les détails sont sur notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Récapitulatif pour 30 participants
 

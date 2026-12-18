@@ -73,7 +73,7 @@ Côté pain, prévoyez une baguette pour cinq à six personnes en apéritif.
 
 ## Demander votre devis
 
-Pour un plateau, contactez-nous 48 h à l'avance. Pour un événement d'entreprise, **au moins 15 jours**. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'adresse, l'effectif, le format et votre budget, et précisez si vous préférez le retrait en boutique ou la livraison. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. Tous nos formats sont présentés sur la page [événements](/evenements).
+Pour un plateau, contactez-nous 48 h à l'avance. Pour un événement d'entreprise, **au moins 15 jours**. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'adresse, l'effectif, le format et votre budget, et précisez si vous préférez le retrait en boutique ou la livraison. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

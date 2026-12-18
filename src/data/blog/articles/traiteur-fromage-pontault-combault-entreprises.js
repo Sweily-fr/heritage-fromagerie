@@ -69,7 +69,7 @@ Ils s'accompagnent de pâtes pressées, de chèvres et d'un brebis pour une sél
 
 C'est l'atout que n'a aucun traiteur éloigné : **vous pouvez venir nous voir**. Passez en boutique, goûtez les fromages, montrez-nous le plan de votre salle, parlez-nous de votre public. La proposition et le **devis gratuit** vous parviennent **sous 48 heures**. Prévoyez **au moins 15 jours** pour un événement d'entreprise. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format.
 
-Vous préférez écrire ? Indiquez la date, le lieu, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements), et nos plateaux sur la page [plateaux de fromages](/plateaux-de-fromages).
+Vous préférez écrire ? Indiquez la date, le lieu, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises), et nos plateaux sur la page [plateaux de fromages](/plateaux-de-fromages).
 `,
 };
 

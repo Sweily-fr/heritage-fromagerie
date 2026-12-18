@@ -76,7 +76,7 @@ Le processus est le même pour toutes les entreprises que nous servons :
 
 ## Votre événement à Saint-Ouen ou Clichy
 
-Prévoyez au moins **15 jours** pour un événement d'entreprise. Envoyez-nous la date, l'adresse, les conditions d'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Prévoyez au moins **15 jours** pour un événement d'entreprise. Envoyez-nous la date, l'adresse, les conditions d'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

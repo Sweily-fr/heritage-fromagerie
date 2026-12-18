@@ -64,7 +64,7 @@ Côté délais, prévoyez **au moins 15 jours** pour un événement d'entreprise
 
 ## Votre demande de devis
 
-Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Indiquez la date, le lieu exact (ville, parc d'activités ou hôtel), l'effectif, le format de l'événement et votre budget. Toutes nos formules sont présentées sur la page [événements](/evenements), et notre article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) les résume.
+Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Indiquez la date, le lieu exact (ville, parc d'activités ou hôtel), l'effectif, le format de l'événement et votre budget. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises), et notre article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) les résume.
 `,
 };
 

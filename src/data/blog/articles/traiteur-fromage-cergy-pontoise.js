@@ -54,7 +54,7 @@ Pour les événements de Cergy-Pontoise, le **buffet de fromages** est le format
 
 Pour une réception de 150 personnes en fin de journée où le fromage est l'un des piliers du buffet, comptez **80 à 100 g par personne**, soit 12 à 15 kg de fromage. Si un autre traiteur sert déjà des bouchées et que le fromage n'est qu'un complément, **50 à 60 g** suffisent : 7,5 à 9 kg.
 
-Pour une cérémonie officielle ou une remise de diplômes, la **pièce montée de fromages** peut compléter le buffet comme pièce centrale, pour 20 à 100 convives. Tous les formats sont présentés sur la page [événements](/evenements).
+Pour une cérémonie officielle ou une remise de diplômes, la **pièce montée de fromages** peut compléter le buffet comme pièce centrale, pour 20 à 100 convives. Tous les formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Ce que le lieu doit prévoir
 

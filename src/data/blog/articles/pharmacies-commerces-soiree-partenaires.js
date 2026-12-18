@@ -72,7 +72,7 @@ Pour une union commerciale, faire appel à un artisan indépendant n'est pas ano
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une **facture** est établie pour chaque commande, au nom de votre association ou de votre groupement. Prévoyez **48 heures** pour un plateau, et **au moins 15 jours** si vous préparez un événement plus important (soirée annuelle, inauguration d'un quartier rénové).
 
-Nous livrons les professionnels dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, horaire, lieu, effectif, retrait ou livraison, budget. Pour les grandes soirées, voyez aussi nos formules sur la page [événements](/evenements).
+Nous livrons les professionnels dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, horaire, lieu, effectif, retrait ou livraison, budget. Pour les grandes soirées, voyez aussi nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

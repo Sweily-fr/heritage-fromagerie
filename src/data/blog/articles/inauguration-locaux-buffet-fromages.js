@@ -92,7 +92,7 @@ Le budget indicatif se situe entre **9 et 15 € par personne** selon la sélect
 
 Pour une inauguration, comptez 15 jours d'anticipation, davantage si la date tombe en décembre ou en juin. Envoyez-nous la date, l'adresse des nouveaux locaux, le nombre d'invités attendus, le déroulé prévu et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande.
 
-Nous livrons dans toute l'Île-de-France, sur devis. Retrouvez nos formats sur la page [événements](/evenements) et écrivez-nous depuis la page [contact](/contact), ou appelez le 06 83 23 63 94.
+Nous livrons dans toute l'Île-de-France, sur devis. Retrouvez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises) et écrivez-nous depuis la page [contact](/contact), ou appelez le 06 83 23 63 94.
 `,
 };
 

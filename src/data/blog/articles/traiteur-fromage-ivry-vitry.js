@@ -55,7 +55,7 @@ Les immeubles de bureaux d'Ivry et de Vitry accueillent aussi des réceptions pl
 - **le buffet de fromages** pour 30 à 300 convives, avec meules entières pour le visuel et fromages pré-coupés pour le service ;
 - **les plateaux XXL** pour 10, 20 ou 40 personnes, livrés prêts à servir.
 
-En apéritif ou en afterwork, avec d'autres bouchées, comptez **50 à 60 g par personne**. Pour 120 personnes, cela représente 6 à 7,2 kg. Tous les formats sont présentés sur la page [événements](/evenements).
+En apéritif ou en afterwork, avec d'autres bouchées, comptez **50 à 60 g par personne**. Pour 120 personnes, cela représente 6 à 7,2 kg. Tous les formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## La logistique en bord de Seine
 

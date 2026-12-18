@@ -77,7 +77,7 @@ Nous livrons en caisses isothermes et installons le buffet à l'heure convenue. 
 
 Prévoyez **au moins 15 jours** pour un événement d'entreprise, **48 heures** pour un plateau. Les semaines de vœux de janvier et les fins d'année universitaire sont chargées : contactez-nous dès que la date est connue.
 
-Nos formats sont présentés sur la page [événements](/evenements). Pour une demande de devis, écrivez-nous depuis la page [contact](/contact) avec la date, l'adresse du site, l'effectif, le format souhaité et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Si vous êtes de passage dans le secteur, notre boutique de Pontault-Combault vous permet de découvrir nos fromages avant de choisir. Les habitants de communes voisines comme Sucy-en-Brie la connaissent déjà : voyez notre article sur la [fromagerie près de Sucy-en-Brie et Ormesson](/blog/fromagerie-sucy-en-brie-ormesson).
+Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises). Pour une demande de devis, écrivez-nous depuis la page [contact](/contact) avec la date, l'adresse du site, l'effectif, le format souhaité et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Si vous êtes de passage dans le secteur, notre boutique de Pontault-Combault vous permet de découvrir nos fromages avant de choisir. Les habitants de communes voisines comme Sucy-en-Brie la connaissent déjà : voyez notre article sur la [fromagerie près de Sucy-en-Brie et Ormesson](/blog/fromagerie-sucy-en-brie-ormesson).
 `,
 };
 

@@ -91,7 +91,7 @@ Une sélection resserrée aide aussi : un gros morceau de [Comté Fruité](/from
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Nous livrons les entreprises dans toute l'Île-de-France, **sur devis**.
 
-Indiquez-nous la date, le lieu, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

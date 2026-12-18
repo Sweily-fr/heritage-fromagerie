@@ -84,7 +84,7 @@ Selon votre effectif :
 - **20 à 100 convives** : la pièce montée de fromages, installée sur place puis reprise ;
 - **30 à 300 convives** : le buffet de fromages, avec meules entières et fromages pré-coupés.
 
-En cocktail d'affaires avec d'autres pièces, comptez **50 à 60 g par personne**. Pour 70 invités, 3,5 à 4,2 kg suffisent. Tous les formats sont détaillés sur la page [événements](/evenements).
+En cocktail d'affaires avec d'autres pièces, comptez **50 à 60 g par personne**. Pour 70 invités, 3,5 à 4,2 kg suffisent. Tous les formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Les communes voisines
 

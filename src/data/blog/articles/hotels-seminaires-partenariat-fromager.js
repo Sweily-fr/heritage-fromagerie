@@ -79,7 +79,7 @@ Nous vous ferons une proposition sur devis. Nous préférons nous engager sur ce
 
 ## Prendre contact
 
-Pour un premier échange, présentez-nous votre lieu, votre clientèle et vos besoins via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Vous pouvez aussi passer à la boutique pour goûter la sélection : notre [Brie de Meaux](/fromages/brie-de-meaux) et notre Comté Fruité sont souvent les premiers que nous faisons découvrir. L'ensemble de nos formules est sur la page [événements](/evenements).
+Pour un premier échange, présentez-nous votre lieu, votre clientèle et vos besoins via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Vous pouvez aussi passer à la boutique pour goûter la sélection : notre [Brie de Meaux](/fromages/brie-de-meaux) et notre Comté Fruité sont souvent les premiers que nous faisons découvrir. L'ensemble de nos formules est sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

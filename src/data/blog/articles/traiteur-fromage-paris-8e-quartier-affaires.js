@@ -89,7 +89,7 @@ Pour un événement d'entreprise, contactez-nous **au moins 15 jours** avant la 
 - l'effectif et le format (cocktail, buffet, petit comité) ;
 - votre budget et les éventuelles allergies connues.
 
-Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. Vous préférez en parler de vive voix ? Appelez-nous au 06 83 23 63 94. L'ensemble de nos formats est présenté sur la page [événements](/evenements).
+Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. Vous préférez en parler de vive voix ? Appelez-nous au 06 83 23 63 94. L'ensemble de nos formats est présenté sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

@@ -79,7 +79,7 @@ Pour que la logistique soit juste, voici les informations qui comptent :
 - l'accès : étage, ascenseur, badge, quai de livraison ;
 - le nom et le téléphone de la personne qui réceptionne.
 
-Avec ces éléments, nous établissons une proposition et un devis sous 48 h. Le devis est gratuit et une facture est établie pour chaque commande. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats (pièce montée, buffet, plateaux XXL) sur la page [événements](/evenements). Les modalités de livraison aux particuliers sont, elles, sur la page [livraison](/livraison).
+Avec ces éléments, nous établissons une proposition et un devis sous 48 h. Le devis est gratuit et une facture est établie pour chaque commande. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats (pièce montée, buffet, plateaux XXL) sur la page [traiteur pour entreprises](/traiteur-entreprises). Les modalités de livraison aux particuliers sont, elles, sur la page [livraison](/livraison).
 `,
 };
 

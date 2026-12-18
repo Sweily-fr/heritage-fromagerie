@@ -99,7 +99,7 @@ Dans ce cas, la quantité se calcule pour chaque temps, en restant dans la fourc
 
 ## Parlons de votre format
 
-Si vous hésitez encore, décrivez-nous simplement l'objectif de l'événement, l'effectif, le lieu et l'horaire : nous vous proposerons le format et la formule adaptés. La méthode pour nous transmettre ces informations est détaillée dans notre article sur le [brief d'un événement](/blog/brief-traiteur-evenement-entreprise), et toutes nos formules sont sur la page [événements](/evenements).
+Si vous hésitez encore, décrivez-nous simplement l'objectif de l'événement, l'effectif, le lieu et l'horaire : nous vous proposerons le format et la formule adaptés. La méthode pour nous transmettre ces informations est détaillée dans notre article sur le [brief d'un événement](/blog/brief-traiteur-evenement-entreprise), et toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,

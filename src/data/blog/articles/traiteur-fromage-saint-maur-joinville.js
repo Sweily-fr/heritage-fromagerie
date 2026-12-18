@@ -58,7 +58,7 @@ Saint-Maur compte de nombreux commerces de proximité, regroupés par quartier, 
 - **l'assemblée générale** d'un club, suivie d'un moment convivial ;
 - **la réception des partenaires** et sponsors d'une association sportive.
 
-Pour 30 personnes et plus, le **buffet de fromages** prend le relais, avec meules entières pour le visuel, fromages pré-coupés, pains, beurre de baratte et accompagnements. Pour marquer le coup, la **pièce montée de fromages** convient de 20 à 100 convives. Voir notre page [événements](/evenements).
+Pour 30 personnes et plus, le **buffet de fromages** prend le relais, avec meules entières pour le visuel, fromages pré-coupés, pains, beurre de baratte et accompagnements. Pour marquer le coup, la **pièce montée de fromages** convient de 20 à 100 convives. Voir notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 En apéritif, comptez **50 à 60 g par personne**. Pour 50 adhérents, 2,5 à 3 kg suffisent.
 

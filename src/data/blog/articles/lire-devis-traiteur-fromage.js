@@ -73,7 +73,7 @@ Exemple : pour 80 personnes en buffet apéritif, le devis A annonce 10 € par p
 
 ## Demander votre devis
 
-Envoyez-nous la date, le lieu, l'effectif, le format (plateaux, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Vous recevez une proposition détaillée et un devis gratuit sous 48 h. Nos formules sont décrites sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, l'effectif, le format (plateaux, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. Vous recevez une proposition détaillée et un devis gratuit sous 48 h. Nos formules sont décrites sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

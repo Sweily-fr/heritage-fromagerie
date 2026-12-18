@@ -92,7 +92,7 @@ Contactez-nous **au moins 15 jours** avant le salon, idéalement plus si l'évé
 - le nombre de visiteurs attendus et le format (bouchées d'appel, cocktail, les deux) ;
 - ce que permet le règlement et votre budget.
 
-La livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**. Vous recevez une proposition et un devis gratuit sous 48 h, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne pour un format cocktail. Toutes nos formules sont sur la page [événements](/evenements). Par téléphone : 06 83 23 63 94.
+La livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**. Vous recevez une proposition et un devis gratuit sous 48 h, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne pour un format cocktail. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Par téléphone : 06 83 23 63 94.
 `,
 };
 

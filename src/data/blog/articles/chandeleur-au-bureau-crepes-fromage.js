@@ -72,7 +72,7 @@ En fin d'après-midi, si la Chandeleur remplace le goûter, divisez par deux.
 
 ## Et si la Chandeleur devenait un vrai moment d'entreprise ?
 
-Certaines entreprises profitent de la Chandeleur pour réunir plusieurs équipes, accueillir des clients ou fêter un résultat. Dans ce cas, plutôt que des bols de garnitures, un **buffet de fromages** à côté du stand de crêpes permet à chacun de grignoter en attendant son tour. Nos formats et nos tarifs indicatifs, de 9 à 15 € par personne, sont présentés sur la page [événements](/evenements). Pour un événement de ce type, contactez-nous 15 jours à l'avance.
+Certaines entreprises profitent de la Chandeleur pour réunir plusieurs équipes, accueillir des clients ou fêter un résultat. Dans ce cas, plutôt que des bols de garnitures, un **buffet de fromages** à côté du stand de crêpes permet à chacun de grignoter en attendant son tour. Nos formats et nos tarifs indicatifs, de 9 à 15 € par personne, sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises). Pour un événement de ce type, contactez-nous 15 jours à l'avance.
 
 ## Commander vos garnitures
 

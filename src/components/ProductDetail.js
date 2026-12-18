@@ -2,8 +2,9 @@ import Link from "next/link";
 import ProductImage from "./ProductImage";
 import Reveal from "./Reveal";
 import ProductSuggestions from "./ProductSuggestions";
+import { productCountry } from "@/data/produits/seo";
 
-const siteUrl = "https://heritage-fromagerie.fr";
+import { siteUrl } from "@/data/site";
 
 export default function ProductDetail({ product, allProducts, backHref, backLabel }) {
   // L'épicerie fine regroupe aussi les vins et la charcuterie : les libellés
@@ -31,7 +32,7 @@ export default function ProductDetail({ product, allProducts, backHref, backLabe
     image: `${siteUrl}${product.image}`,
     url: productUrl,
     category: backLabel,
-    ...(product.origin && { countryOfOrigin: product.origin }),
+    ...(productCountry(product) && { countryOfOrigin: productCountry(product) }),
   };
 
   const breadcrumbJsonLd = {

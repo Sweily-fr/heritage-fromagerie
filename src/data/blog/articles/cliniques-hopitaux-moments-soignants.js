@@ -90,7 +90,7 @@ La livraison aux entreprises et établissements se fait dans toute l'Île-de-Fra
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Un plateau se commande **48 heures** à l'avance ; un événement plus large, **au moins 15 jours**. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande, que la dépense passe par la direction ou par le CSE.
 
-Précisez la date, l'établissement et l'entrée de livraison, le nombre de personnes par équipe, les horaires de relève et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur les pages [plateaux de fromages](/plateaux-de-fromages) et [événements](/evenements).
+Précisez la date, l'établissement et l'entrée de livraison, le nombre de personnes par équipe, les horaires de relève et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur les pages [plateaux de fromages](/plateaux-de-fromages) et [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

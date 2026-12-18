@@ -2,7 +2,7 @@
  * Coordonnées et identifiants publics de la boutique, partagés entre le schéma
  * LocalBusiness, les pages et le blog. À modifier ici uniquement.
  */
-export const siteUrl = "https://heritage-fromagerie.fr";
+export const siteUrl = "https://www.heritage-fromagerie.fr";
 
 export const business = {
   name: "L'Héritage - Fromagerie Artisanale",

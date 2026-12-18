@@ -91,7 +91,7 @@ Les proportions changent selon votre public : une équipe de connaisseurs aura d
 
 Nous composons chaque buffet selon votre public, votre format et votre budget (à titre indicatif, **9 à 15 € par personne**). Le **devis est gratuit**, avec une proposition **sous 48 heures**. Prévoyez **au moins 15 jours** avant votre événement. Livraison dans toute l'Île-de-France, sur devis.
 
-Indiquez-nous la date, le lieu, l'effectif, le format et le profil de vos invités depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu, l'effectif, le format et le profil de vos invités depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

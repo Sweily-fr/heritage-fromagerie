@@ -76,7 +76,7 @@ Un pot de départ se prépare en quelques semaines, souvent en toute discrétion
 
 ## Demander votre devis
 
-Pour préparer le pot de départ, envoyez-nous la date, le lieu, l'effectif, le format souhaité (plateau, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Toutes nos formules sont présentées sur la page [événements](/evenements). Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
+Pour préparer le pot de départ, envoyez-nous la date, le lieu, l'effectif, le format souhaité (plateau, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises). Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 `,
 };
 

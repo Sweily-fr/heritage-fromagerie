@@ -74,7 +74,7 @@ Les habitants de Champigny qui cherchent une fromagerie pour leurs propres repas
 
 ## Demander votre devis
 
-Envoyez-nous la date, le lieu, l'effectif, le format souhaité et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Vous recevez une proposition et un devis gratuit sous 48 h. Toutes nos formules sont sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, l'effectif, le format souhaité et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Vous recevez une proposition et un devis gratuit sous 48 h. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

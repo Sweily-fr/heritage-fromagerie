@@ -72,7 +72,7 @@ Côté délais : **48 heures** pour un plateau, **au moins 15 jours** pour un é
 
 ## Demander un devis
 
-Précisez la date, l'adresse et ses particularités d'accès, l'effectif, le format (vernissage, pot, soirée, assemblée) et votre budget sur la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont présentées sur la page [événements](/evenements), et l'ensemble de notre offre dans l'article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france).
+Précisez la date, l'adresse et ses particularités d'accès, l'effectif, le format (vernissage, pot, soirée, assemblée) et votre budget sur la page [contact](/contact), ou appelez le 06 83 23 63 94. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises), et l'ensemble de notre offre dans l'article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france).
 `,
 };
 

@@ -84,7 +84,7 @@ Les accompagnements de base (pain, fruits secs, confitures) sont déjà inclus d
 
 Pour préparer votre proposition, nous avons besoin de quelques informations : la **date** et l'heure du déjeuner, le **lieu** (adresse, étage, accès), l'**effectif**, ce qui sera servi à côté du fromage, les contraintes alimentaires et votre **budget**. La livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez-nous au **06 83 23 63 94**. Et si votre réunion devient un séminaire de plusieurs jours, la page [événements](/evenements) présente nos formats plus larges.
+Écrivez-nous depuis la page [contact](/contact) ou appelez-nous au **06 83 23 63 94**. Et si votre réunion devient un séminaire de plusieurs jours, la page [traiteur pour entreprises](/traiteur-entreprises) présente nos formats plus larges.
 `,
 };
 

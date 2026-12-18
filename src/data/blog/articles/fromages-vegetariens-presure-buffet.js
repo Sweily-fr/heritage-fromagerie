@@ -82,7 +82,7 @@ Un message simple, envoyé avec le programme de la journée, évite les malenten
 
 ## Votre demande de devis
 
-Pour composer votre buffet, envoyez-nous la date, le lieu, l'effectif, le format, votre budget et le nombre d'invités végétariens via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formules entreprises sont décrites sur la page [événements](/evenements). Le devis est gratuit et nous vous répondons sous 48 h.
+Pour composer votre buffet, envoyez-nous la date, le lieu, l'effectif, le format, votre budget et le nombre d'invités végétariens via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formules entreprises sont décrites sur la page [traiteur pour entreprises](/traiteur-entreprises). Le devis est gratuit et nous vous répondons sous 48 h.
 `,
 };
 

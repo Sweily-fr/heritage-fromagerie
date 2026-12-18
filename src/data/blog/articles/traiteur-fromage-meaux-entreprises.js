@@ -77,7 +77,7 @@ Les conditions de livraison sont établies **sur devis**.
 
 ## Votre demande de devis
 
-Prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Retrouvez nos formats sur la page [événements](/evenements), puis envoyez-nous votre demande via la page [contact](/contact) : date, lieu, effectif, format, budget. Vous recevrez une proposition et un devis gratuit sous 48 heures. Par téléphone : **06 83 23 63 94**.
+Prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Retrouvez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis envoyez-nous votre demande via la page [contact](/contact) : date, lieu, effectif, format, budget. Vous recevrez une proposition et un devis gratuit sous 48 heures. Par téléphone : **06 83 23 63 94**.
 `,
 };
 

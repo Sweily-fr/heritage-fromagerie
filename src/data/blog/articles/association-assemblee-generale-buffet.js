@@ -80,7 +80,7 @@ Nous livrons les entreprises et les associations dans toute l'Île-de-France, su
 
 ## Demander un devis pour votre AG
 
-Envoyez-nous la date, le lieu, le nombre de présents attendus, le format et votre budget depuis la page [contact](/contact), ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi passer nous voir en boutique pour en parler. Nos autres formats, du buffet à la pièce montée, sont présentés sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, le nombre de présents attendus, le format et votre budget depuis la page [contact](/contact), ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi passer nous voir en boutique pour en parler. Nos autres formats, du buffet à la pièce montée, sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

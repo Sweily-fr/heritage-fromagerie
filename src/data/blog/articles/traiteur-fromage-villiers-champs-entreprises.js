@@ -77,7 +77,7 @@ Pour les communes voisines de Marne-la-Vallée, notre article sur les [entrepris
 
 ## Contactez-nous
 
-Donnez-nous la date, le lieu (bâtiment et accès), l'effectif, l'horaire, le format et votre budget. Vous pouvez aussi passer nous voir en boutique, 32 avenue Charles Rouxel à Pontault-Combault. Nos formules sont sur la page [événements](/evenements) ; écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Donnez-nous la date, le lieu (bâtiment et accès), l'effectif, l'horaire, le format et votre budget. Vous pouvez aussi passer nous voir en boutique, 32 avenue Charles Rouxel à Pontault-Combault. Nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises) ; écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

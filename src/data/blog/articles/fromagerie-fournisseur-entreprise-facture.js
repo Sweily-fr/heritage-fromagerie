@@ -83,7 +83,7 @@ Une semaine avant, notre [checklist J-7](/blog/checklist-j-7-evenement-entrepris
 
 ## Faire votre première demande
 
-Envoyez-nous la date, le lieu, l'effectif, le format, le budget et les informations de facturation depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, l'effectif, le format, le budget et les informations de facturation depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

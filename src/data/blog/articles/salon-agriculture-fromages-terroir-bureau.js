@@ -72,7 +72,7 @@ Le Salon de l'agriculture tombe à une période où beaucoup d'entreprises ont l
 
 ## Demander votre buffet des terroirs
 
-Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Précisez la date, le lieu, l'effectif, le format, votre budget et le fait que vous souhaitez un tour de France des régions. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Tous nos formats sont détaillés sur la page [événements](/evenements).
+Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Précisez la date, le lieu, l'effectif, le format, votre budget et le fait que vous souhaitez un tour de France des régions. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Tous nos formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

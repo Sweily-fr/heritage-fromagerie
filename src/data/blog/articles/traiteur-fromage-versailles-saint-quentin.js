@@ -67,7 +67,7 @@ Comptez à titre indicatif **9 à 15 € par personne** selon la sélection et l
 
 Pour les grands événements, du **personnel de service** pour dresser et réapprovisionner peut être envisagé : à évoquer lors de la demande.
 
-Envoyez-nous la date, l'adresse et les conditions d'accès, l'effectif, le format et le budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont détaillés sur la page [événements](/evenements), et si votre événement est un séminaire, notre article sur [la pause fromagère en séminaire](/blog/seminaire-entreprise-pause-fromages) vous donnera des idées de déroulé.
+Envoyez-nous la date, l'adresse et les conditions d'accès, l'effectif, le format et le budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises), et si votre événement est un séminaire, notre article sur [la pause fromagère en séminaire](/blog/seminaire-entreprise-pause-fromages) vous donnera des idées de déroulé.
 `,
 };
 

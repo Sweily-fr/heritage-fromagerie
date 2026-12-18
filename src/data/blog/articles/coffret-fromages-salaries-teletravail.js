@@ -74,7 +74,7 @@ Pour des salariés qui habitent ou travaillent dans le secteur de Pontault-Comba
 
 Chaque équipe hybride est différente. Pour vous proposer une solution, nous avons besoin de connaître : l'effectif total, la répartition entre sur site et à distance, les adresses concernées, la date et l'heure du moment, et votre budget. À titre indicatif, nos prestations se situent entre **9 et 15 € par personne** selon la sélection et le format.
 
-Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Nous vous répondons sous 48 h avec une proposition et un devis gratuit. Nos zones et conditions de livraison sont sur la page [livraison](/livraison), et nos formules entreprises sur la page [événements](/evenements). Pour un plateau convivial, notre [Comté Fruité](/fromages/comte-fruite) est un point de départ qui met tout le monde d'accord.
+Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. Nous vous répondons sous 48 h avec une proposition et un devis gratuit. Nos zones et conditions de livraison sont sur la page [livraison](/livraison), et nos formules entreprises sur la page [traiteur pour entreprises](/traiteur-entreprises). Pour un plateau convivial, notre [Comté Fruité](/fromages/comte-fruite) est un point de départ qui met tout le monde d'accord.
 `,
 };
 

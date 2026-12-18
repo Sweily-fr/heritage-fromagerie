@@ -65,7 +65,7 @@ Les entreprises installées autour d'Évry organisent les mêmes événements qu
 - **Le fromage remplace le repas** : 150 à 200 g.
 - **Le pain** : une baguette pour cinq à six personnes en apéritif.
 
-Pour une équipe de 25 personnes, un plateau sur mesure **Le Prestige** (15 à 25 personnes) ou un **plateau XXL** pour 20 peut suffire. Tous les formats sont détaillés sur la page [événements](/evenements).
+Pour une équipe de 25 personnes, un plateau sur mesure **Le Prestige** (15 à 25 personnes) ou un **plateau XXL** pour 20 peut suffire. Tous les formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Une sélection pour un public exigeant
 

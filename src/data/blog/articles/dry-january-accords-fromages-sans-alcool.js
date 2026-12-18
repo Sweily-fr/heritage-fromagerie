@@ -74,7 +74,7 @@ Le Dry January ne concerne pas tout le monde. Rien n'empêche de prévoir une bo
 
 Nous préparons pour les entreprises des plateaux sur mesure (L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12, Le Prestige pour 15 à 25), des plateaux XXL pour 10, 20 ou 40 personnes, des buffets de 30 à 300 convives et des pièces montées de fromages. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit et vous recevez une proposition sous 48 heures, avec une facture pour chaque commande. Nous livrons dans toute l'Île-de-France, sur devis.
 
-Pour préparer votre demande, indiquez-nous la date, le lieu, l'effectif, le format (pot, vœux, réunion) et votre budget via la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Toutes nos formules sont présentées sur la page [événements](/evenements), et notre offre complète dans l'article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france).
+Pour préparer votre demande, indiquez-nous la date, le lieu, l'effectif, le format (pot, vœux, réunion) et votre budget via la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises), et notre offre complète dans l'article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france).
 `,
 };
 

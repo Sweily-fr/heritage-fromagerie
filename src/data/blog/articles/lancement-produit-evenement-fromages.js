@@ -84,7 +84,7 @@ Le jour même, nos fromagers montent la pièce montée en boutique avec des from
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** de délai pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, **sur devis**.
 
-Indiquez-nous la date, le lieu, l'effectif, le format de l'événement, l'univers de votre marque et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez nos formats sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu, l'effectif, le format de l'événement, l'univers de votre marque et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

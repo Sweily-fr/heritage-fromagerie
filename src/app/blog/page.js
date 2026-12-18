@@ -12,7 +12,7 @@ export const metadata = {
   openGraph: { url: "/blog" },
 };
 
-const siteUrl = "https://heritage-fromagerie.fr";
+import { siteUrl } from "@/data/site";
 
 // Régénérée toutes les heures : les articles programmés apparaissent le jour J.
 export const revalidate = 3600;

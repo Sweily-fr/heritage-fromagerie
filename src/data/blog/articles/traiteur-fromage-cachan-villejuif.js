@@ -83,7 +83,7 @@ Livrer un établissement de santé ou un campus demande un peu de préparation :
 
 ## Votre demande
 
-Indiquez-nous la date, le site, le bâtiment et l'accès, l'effectif, l'horaire (ou les horaires de relève), le format, votre budget et les contraintes du public (lait cru, allergies). Nos formules sont sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Indiquez-nous la date, le site, le bâtiment et l'accès, l'effectif, l'horaire (ou les horaires de relève), le format, votre budget et les contraintes du public (lait cru, allergies). Nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

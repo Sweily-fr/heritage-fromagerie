@@ -94,7 +94,7 @@ Pour un afterwork, ajoutez enfin quelques éléments croquants, qui complètent 
 
 Bonne nouvelle : avec nos formules, vous n'avez rien à calculer. Nos **plateaux sur mesure** (L'Essentiel, Le Raffiné, Le Prestige) incluent pain, fruits secs et confitures. Nos **plateaux XXL** de 10, 20 ou 40 personnes arrivent avec leurs accompagnements sucrés et salés. Nos **buffets** comprennent pains, beurre de baratte et accompagnements, ainsi que couteaux et étiquettes. La **pièce montée** est garnie de fruits frais et secs.
 
-À titre indicatif, comptez **9 à 15 € par personne**. Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Découvrez nos formats sur la page [événements](/evenements) et envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
+À titre indicatif, comptez **9 à 15 € par personne**. Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises) et envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
 `,
 };
 

@@ -78,7 +78,7 @@ Le chèvre a son vin naturel : **le blanc sec de Loire**. Un blanc vif à base d
 
 ## Demander votre devis pour un buffet de printemps
 
-Indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Précisez si vous souhaitez une sélection mettant le chèvre à l'honneur. Le devis est gratuit, sous 48 h, et nous livrons les entreprises dans toute l'Île-de-France, sur devis. Découvrez nos formules sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Précisez si vous souhaitez une sélection mettant le chèvre à l'honneur. Le devis est gratuit, sous 48 h, et nous livrons les entreprises dans toute l'Île-de-France, sur devis. Découvrez nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

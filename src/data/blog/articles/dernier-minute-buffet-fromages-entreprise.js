@@ -78,7 +78,7 @@ Dans l'urgence, mieux vaut faire simple et bon que compliqué et approximatif.
 
 Une urgence bien gérée, c'est bien. Ne plus en avoir, c'est mieux. Si votre entreprise organise régulièrement des pots, des vœux ou des réceptions, notez dès maintenant les dates connues de l'année et contactez-nous 15 jours avant chacune. Vous recevrez une proposition et un devis gratuit sous 48 h, et une facture pour chaque commande.
 
-Toutes nos formules pour les entreprises sont sur la page [événements](/evenements). Pour une demande sans urgence, le formulaire de la page [contact](/contact) est le plus pratique. Pour une urgence, le téléphone : **06 83 23 63 94**.
+Toutes nos formules pour les entreprises sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Pour une demande sans urgence, le formulaire de la page [contact](/contact) est le plus pratique. Pour une urgence, le téléphone : **06 83 23 63 94**.
 `,
 };
 

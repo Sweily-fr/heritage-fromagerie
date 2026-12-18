@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import epicerieFine from "@/data/produits/epicerie-fine";
 import allProduits from "@/data/produits";
 import ProductDetail from "@/components/ProductDetail";
+import { productMetaDescription } from "@/data/produits/seo";
 
 export async function generateStaticParams() {
   return epicerieFine.map((product) => ({ slug: product.slug }));
@@ -14,11 +15,11 @@ export async function generateMetadata({ params }) {
   const url = `/epicerie-fine/${slug}`;
   return {
     title: `${product.name} - ${product.tag}`,
-    description: product.description,
+    description: productMetaDescription(product),
     alternates: { canonical: url },
     openGraph: {
       title: `${product.name} - ${product.tag} | L'Héritage`,
-      description: product.description,
+      description: productMetaDescription(product),
       url,
       type: "website",
       images: [{ url: product.image, alt: product.name }],

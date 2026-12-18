@@ -85,7 +85,7 @@ Pour caler les volumes en fonction de votre effectif, voyez notre guide des [qua
 
 ## Préparer votre demande de devis
 
-Lorsque vous nous contactez, indiquez la date, le lieu, l'effectif, le format de l'événement, votre budget, et la synthèse des contraintes alimentaires. Nous vous adressons une proposition et un devis gratuit sous 48 h. Écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou découvrez nos formules sur la page [événements](/evenements).
+Lorsque vous nous contactez, indiquez la date, le lieu, l'effectif, le format de l'événement, votre budget, et la synthèse des contraintes alimentaires. Nous vous adressons une proposition et un devis gratuit sous 48 h. Écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou découvrez nos formules sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

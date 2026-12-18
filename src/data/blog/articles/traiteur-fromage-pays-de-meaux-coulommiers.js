@@ -77,7 +77,7 @@ Les fromages sont montés le jour J en boutique par nos fromagers, puis transpor
 
 ## Demander votre devis
 
-Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94 avec la date, le lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Tous nos formats sont présentés sur la page [événements](/evenements).
+Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94 avec la date, le lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

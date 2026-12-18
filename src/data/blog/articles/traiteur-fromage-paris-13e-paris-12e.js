@@ -66,7 +66,7 @@ La livraison se fait en caisses isothermes, avec installation à l'heure convenu
 
 ## Faire votre demande
 
-Passez par la page [contact](/contact) ou appelez le **06 83 23 63 94**. Précisez la date, l'adresse (avec les contraintes d'accès), l'effectif, le format de l'événement et votre budget. Nos formules sont détaillées sur la page [événements](/evenements), et notre article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) les résume en une page.
+Passez par la page [contact](/contact) ou appelez le **06 83 23 63 94**. Précisez la date, l'adresse (avec les contraintes d'accès), l'effectif, le format de l'événement et votre budget. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises), et notre article [traiteur fromager pour entreprises en Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) les résume en une page.
 `,
 };
 

@@ -64,7 +64,7 @@ Le choix dépend de l'effectif et de la configuration des lieux.
 
 **Le buffet de fromages** s'impose au-delà, de **30 à 300 convives**. Il demande une longue table, ce qui n'est pas toujours simple dans une enfilade de bureaux. Dans ce cas, on peut répartir le buffet sur deux ou trois îlots dans des pièces différentes, ce qui fluidifie la circulation.
 
-Pour les petites réunions, comité ou déjeuner de travail, un **plateau sur mesure** suffit : L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12. Tous les formats sont présentés sur la page [événements](/evenements).
+Pour les petites réunions, comité ou déjeuner de travail, un **plateau sur mesure** suffit : L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12. Tous les formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Exemple : réception de 60 invités à 18h30
 

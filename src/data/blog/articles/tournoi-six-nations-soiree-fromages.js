@@ -68,7 +68,7 @@ Le tournoi s'étale sur plusieurs semaines. Certaines équipes en profitent pour
 
 ## Demander votre devis
 
-Donnez-nous la date du match, le lieu, le nombre de supporters et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis, et le devis est gratuit sous 48 h. Nos autres formules sont présentées sur la page [événements](/evenements).
+Donnez-nous la date du match, le lieu, le nombre de supporters et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis, et le devis est gratuit sous 48 h. Nos autres formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

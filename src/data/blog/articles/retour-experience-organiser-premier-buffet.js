@@ -90,7 +90,7 @@ Et anticipez le calendrier : **au moins 15 jours** avant pour un événement d'e
 
 Pour un premier buffet, le plus simple est de confier la partie fromage à quelqu'un dont c'est le métier. Nous montons le buffet ou la pièce montée en boutique le jour J, avec des fromages sortis de cave à point, nous livrons en caisses isothermes et nous installons à l'heure convenue. Pour les grands événements, du personnel de service peut dresser et réapprovisionner : à évoquer dans la demande de devis.
 
-À titre indicatif, comptez **9 à 15 € par personne**. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats sur la page [événements](/evenements).
+À titre indicatif, comptez **9 à 15 € par personne**. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**, et découvrez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

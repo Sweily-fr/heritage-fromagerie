@@ -71,7 +71,7 @@ Côté quantités : 50 à 60 g par personne en apéritif, 80 à 100 g si le from
 
 ## Votre demande
 
-Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. En plus de la date, de l'effectif, du format et du budget, décrivez l'accès : rue, étage, ascenseur, contact sur place. Nos formules sont détaillées sur la page [événements](/evenements). Si vos équipes sont aussi installées côté Gare de Lyon ou Paris Rive Gauche, voyez notre article sur les [buffets d'entreprise à Paris 12e et 13e](/blog/traiteur-fromage-paris-13e-paris-12e).
+Écrivez-nous via la page [contact](/contact) ou appelez le **06 83 23 63 94**. En plus de la date, de l'effectif, du format et du budget, décrivez l'accès : rue, étage, ascenseur, contact sur place. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises). Si vos équipes sont aussi installées côté Gare de Lyon ou Paris Rive Gauche, voyez notre article sur les [buffets d'entreprise à Paris 12e et 13e](/blog/traiteur-fromage-paris-13e-paris-12e).
 `,
 };
 

@@ -69,7 +69,7 @@ Pour Brie-Comte-Robert et Servon, voisins immédiats, voyez aussi notre article 
 
 ## Demander votre devis
 
-Envoyez-nous la date, le lieu exact, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit et vous parvient sous 48 h. Toutes nos formules sont sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu exact, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit et vous parvient sous 48 h. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

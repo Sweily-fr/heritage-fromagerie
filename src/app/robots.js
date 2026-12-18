@@ -1,4 +1,4 @@
-const siteUrl = "https://heritage-fromagerie.fr";
+import { siteUrl } from "@/data/site";
 
 export default function robots() {
   return {
@@ -10,6 +10,5 @@ export default function robots() {
       },
     ],
     sitemap: `${siteUrl}/sitemap.xml`,
-    host: siteUrl,
   };
 }

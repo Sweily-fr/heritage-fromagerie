@@ -91,7 +91,7 @@ Le fromage s'accorde aussi très bien sans alcool : jus de pomme avec les pâtes
 
 Quel que soit le thème, les bases restent les mêmes : cinq à sept fromages pour un public large, douze à vingt sur une pièce montée ; 50 à 60 g par personne en format apéritif, 80 à 100 g si le fromage est un pilier du buffet. Les fromages sont choisis parmi ceux qui sont à point en cave au moment de votre événement, ce qui peut faire évoluer légèrement la sélection.
 
-Pour un thème, indiquez-le dès la demande de devis, avec la date, le lieu, l'effectif et votre budget. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94. Le devis est gratuit et vous parvient sous 48 h ; comptez 15 jours pour un événement d'entreprise. Nos formules sont présentées sur la page [événements](/evenements).
+Pour un thème, indiquez-le dès la demande de devis, avec la date, le lieu, l'effectif et votre budget. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94. Le devis est gratuit et vous parvient sous 48 h ; comptez 15 jours pour un événement d'entreprise. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

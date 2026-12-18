@@ -1,7 +1,7 @@
 import { fromages, cremerie, epicerieFine } from "@/data/produits";
 import { getPublishedArticles } from "@/data/blog";
 
-const siteUrl = "https://heritage-fromagerie.fr";
+import { siteUrl } from "@/data/site";
 
 // Régénéré toutes les heures : chaque article programmé y entre le jour de sa sortie.
 export const revalidate = 3600;
@@ -15,6 +15,7 @@ const staticRoutes = [
   { path: "/epicerie-fine", priority: 0.8, changeFrequency: "weekly" },
   // TEMPORAIRE (page en refonte) : { path: "/plateaux-de-fromages", priority: 0.8, changeFrequency: "monthly" },
   { path: "/evenements", priority: 0.8, changeFrequency: "monthly" },
+  { path: "/traiteur-entreprises", priority: 0.8, changeFrequency: "monthly" },
   { path: "/livraison", priority: 0.7, changeFrequency: "monthly" },
   { path: "/a-propos", priority: 0.6, changeFrequency: "yearly" },
   { path: "/faq", priority: 0.6, changeFrequency: "monthly" },

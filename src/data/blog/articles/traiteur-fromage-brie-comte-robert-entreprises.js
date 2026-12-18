@@ -75,7 +75,7 @@ Une **facture** est établie pour chaque commande, ce qui simplifie la comptabil
 
 ## Commander
 
-Prévoyez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir en boutique au 32 avenue Charles Rouxel. Indiquez la date, le lieu, l'effectif, le format et votre budget. Toutes nos formules sont sur la page [événements](/evenements).
+Prévoyez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir en boutique au 32 avenue Charles Rouxel. Indiquez la date, le lieu, l'effectif, le format et votre budget. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

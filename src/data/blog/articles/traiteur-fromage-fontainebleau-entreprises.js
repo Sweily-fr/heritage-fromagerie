@@ -73,7 +73,7 @@ Nos fromages voyagent en **caisses isothermes avec packs réfrigérants** et son
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. La livraison à Fontainebleau et alentour est chiffrée **sur devis**. Prévoyez **au moins 15 jours** d'avance pour un événement d'entreprise. Une **facture** est établie pour chaque commande.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** avec la date, le nom et l'adresse du lieu, l'effectif, le programme de la journée et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont détaillées sur la page [événements](/evenements).
+Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** avec la date, le nom et l'adresse du lieu, l'effectif, le programme de la journée et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

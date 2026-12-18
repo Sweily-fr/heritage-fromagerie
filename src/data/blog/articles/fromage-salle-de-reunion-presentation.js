@@ -90,7 +90,7 @@ Un couteau par famille de fromages, pas plus : un pour les pâtes molles, un pou
 
 Avec la pièce montée et le buffet de fromages, nos fromagers montent la présentation en boutique le jour J, la livrent en caisses isothermes et **l'installent sur place à l'heure convenue**. Pour les grands événements, du **personnel de service** peut dresser et réapprovisionner le buffet : parlez-en lors de la demande de devis.
 
-Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**. Retrouvez tous nos formats sur la page [événements](/evenements), puis écrivez-nous depuis la page [contact](/contact) avec la date, l'adresse, la configuration de la salle, l'effectif et votre budget. Devis gratuit sous 48 h, ou par téléphone au **06 83 23 63 94**.
+Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**. Retrouvez tous nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises), puis écrivez-nous depuis la page [contact](/contact) avec la date, l'adresse, la configuration de la salle, l'effectif et votre budget. Devis gratuit sous 48 h, ou par téléphone au **06 83 23 63 94**.
 `,
 };
 

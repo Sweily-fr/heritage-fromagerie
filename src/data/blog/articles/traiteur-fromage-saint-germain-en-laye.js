@@ -84,7 +84,7 @@ Nous livrons de la même manière Le Pecq, Le Vésinet, Chatou, Croissy-sur-Sein
 
 ## Demander votre devis
 
-Indiquez-nous la date, le lieu exact, l'heure d'installation souhaitée, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h, et une facture est établie pour chaque commande. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu exact, l'heure d'installation souhaitée, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, sous 48 h, et une facture est établie pour chaque commande. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

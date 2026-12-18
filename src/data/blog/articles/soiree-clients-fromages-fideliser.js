@@ -75,7 +75,7 @@ Une soirée clients réussie se prolonge. Quelques idées, à adapter à votre s
 
 Pour un événement d'entreprise, prévoyez **au moins 15 jours** d'avance. Nous vous envoyons une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne**, la partie haute correspondant à une sélection plus prestigieuse. Nous livrons dans **toute l'Île-de-France, sur devis**, en caisses isothermes, avec installation à l'heure convenue.
 
-Pour nous transmettre votre projet, utilisez la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, lieu, nombre d'invités, objectif de la soirée, budget. Nos formules sont détaillées sur la page [événements](/evenements).
+Pour nous transmettre votre projet, utilisez la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, lieu, nombre d'invités, objectif de la soirée, budget. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

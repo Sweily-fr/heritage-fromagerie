@@ -34,7 +34,7 @@ Chacune a sa tonalité. La réception clients appelle le prestige ; la prestatio
 
 Dans ce secteur, le visuel compte autant que le goût. C'est pourquoi nous recommandons souvent la **pièce montée de fromages** pour les réceptions clients : **3 à 5 étages**, **12 à 20 fromages** de toutes les familles, des fruits frais et secs, du feuillage d'eucalyptus et une étiquette pour chaque fromage. Elle convient de **20 à 100 convives**. Le **présentoir en bois est prêté**, nous l'installons et nous le reprenons après l'événement.
 
-Pour les effectifs plus importants, jusqu'à **300 convives**, le **buffet de fromages** associe des meules et pièces entières pour le visuel et des fromages pré-coupés pour un service fluide. Tous les détails sont sur notre page [événements](/evenements).
+Pour les effectifs plus importants, jusqu'à **300 convives**, le **buffet de fromages** associe des meules et pièces entières pour le visuel et des fromages pré-coupés pour un service fluide. Tous les détails sont sur notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Une sélection qui monte en gamme
 

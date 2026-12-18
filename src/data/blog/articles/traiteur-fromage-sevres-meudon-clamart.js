@@ -74,7 +74,7 @@ Plus vous nous donnez de détails (bâtiment, entrée, contact, monte-charge), p
 
 Pour les grands événements, du **personnel de service** pour dresser et réapprovisionner le buffet peut s'envisager : parlez-en lors de la demande.
 
-Indiquez-nous la date, l'adresse et l'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez tous nos formats sur la page [événements](/evenements).
+Indiquez-nous la date, l'adresse et l'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez tous nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

@@ -80,7 +80,7 @@ Certaines entreprises choisissent de marquer l'accord en dehors de la signature 
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le **devis est gratuit**, une **facture** est établie pour chaque commande. Vous pouvez retirer le plateau en boutique à Pontault-Combault, ou le faire livrer : la livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**.
 
-Indiquez-nous la date (même provisoire), le lieu, le nombre de personnes, le moment de la journée et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour un événement plus large autour du partenariat, voyez nos formats sur la page [événements](/evenements).
+Indiquez-nous la date (même provisoire), le lieu, le nombre de personnes, le moment de la journée et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour un événement plus large autour du partenariat, voyez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

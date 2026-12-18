@@ -91,7 +91,7 @@ Côté sélection, nous construisons généralement autour de quelques valeurs s
 
 ## Demander un devis pour votre CSE
 
-Envoyez-nous la date, le lieu, l'effectif, le format souhaité et votre budget depuis la page [contact](/contact), ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi passer en boutique à Pontault-Combault pour en parler de vive voix. Toutes nos formules sont détaillées sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, l'effectif, le format souhaité et votre budget depuis la page [contact](/contact), ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi passer en boutique à Pontault-Combault pour en parler de vive voix. Toutes nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

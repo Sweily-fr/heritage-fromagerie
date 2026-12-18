@@ -79,7 +79,7 @@ Le personnel de service est possible pour les grands événements. Il ne fait pa
 - le **standing** de l'événement et la tenue souhaitée ;
 - les **conditions du lieu** : accès, salle, réfrigérateur.
 
-Vous recevez une proposition et un **devis gratuit sous 48 h**. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Nos formats sont détaillés sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
+Vous recevez une proposition et un **devis gratuit sous 48 h**. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Nos formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises). Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
 `,
 };
 

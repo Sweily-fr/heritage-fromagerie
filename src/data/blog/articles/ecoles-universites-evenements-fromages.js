@@ -90,7 +90,7 @@ Nous livrons en caisses isothermes et installons à l'heure convenue. Les fromag
 
 ## Votre demande de devis
 
-Pour recevoir une proposition, indiquez la date, le lieu, l'effectif, le type de réception et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour une remise de diplômes en juin, prenez contact tôt : c'est une période très demandée. Nous livrons dans toute l'Île-de-France, sur devis. Toutes nos formules sont sur la page [événements](/evenements).
+Pour recevoir une proposition, indiquez la date, le lieu, l'effectif, le type de réception et votre budget via la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour une remise de diplômes en juin, prenez contact tôt : c'est une période très demandée. Nous livrons dans toute l'Île-de-France, sur devis. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

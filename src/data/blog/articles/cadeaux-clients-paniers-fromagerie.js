@@ -80,7 +80,7 @@ Pour d'autres idées par profil de destinataire, voyez notre article [idées cad
 
 ## Demander un devis
 
-Indiquez le nombre de paniers, la date de remise, le budget par panier, les éventuelles contraintes et le lieu de retrait ou de livraison via la page [contact](/contact), ou appelez le 06 83 23 63 94. Vous recevez une proposition sous 48 heures. Et si vous préparez aussi un événement pour ces mêmes clients, nos formules sont sur la page [événements](/evenements).
+Indiquez le nombre de paniers, la date de remise, le budget par panier, les éventuelles contraintes et le lieu de retrait ou de livraison via la page [contact](/contact), ou appelez le 06 83 23 63 94. Vous recevez une proposition sous 48 heures. Et si vous préparez aussi un événement pour ces mêmes clients, nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

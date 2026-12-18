@@ -72,7 +72,7 @@ Notre présentation générale de [l'offre traiteur fromager pour les entreprise
 
 ## Demander votre devis
 
-Indiquez-nous la date, l'adresse du site, l'effectif par équipe, les horaires, le format souhaité et votre budget depuis la page [contact](/contact), ou par téléphone au 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit, envoyé sous 48 h, et la livraison vers Rungis, Orly et leurs environs est chiffrée sur devis. Toutes nos formules sont sur la page [événements](/evenements).
+Indiquez-nous la date, l'adresse du site, l'effectif par équipe, les horaires, le format souhaité et votre budget depuis la page [contact](/contact), ou par téléphone au 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit, envoyé sous 48 h, et la livraison vers Rungis, Orly et leurs environs est chiffrée sur devis. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

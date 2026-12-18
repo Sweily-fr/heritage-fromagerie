@@ -37,7 +37,7 @@ C'est la règle d'or. Un buffet de fromages se tient **deux à trois heures** su
 - **vague 2** (début d'après-midi) : on retire les plateaux entamés, on les range au frais, on pose les suivants sortis une heure plus tôt ;
 - **vague 3** (fin d'après-midi) : dernier jeu, éventuellement complété par les restes encore présentables de la matinée.
 
-Pour cela, nos **plateaux XXL** (10, 20 ou 40 personnes) sont très pratiques : livrés prêts à servir, ils se remplacent d'un geste, sans toucher aux fromages. Plusieurs plateaux de 20 valent mieux qu'un seul grand buffet ouvert toute la journée. Tous nos formats sont présentés sur la page [événements](/evenements).
+Pour cela, nos **plateaux XXL** (10, 20 ou 40 personnes) sont très pratiques : livrés prêts à servir, ils se remplacent d'un geste, sans toucher aux fromages. Plusieurs plateaux de 20 valent mieux qu'un seul grand buffet ouvert toute la journée. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Le réfrigérateur, la vraie question
 

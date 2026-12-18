@@ -92,7 +92,7 @@ Nous ne vendons pas de bière. Nous nous occupons du poste fromage : sélection 
 
 Côté formats, nos **plateaux XXL** de 10, 20 ou 40 personnes conviennent bien à un afterwork, et le **buffet de fromages** prend le relais au-delà. À titre indicatif, comptez **9 à 15 € par personne**. Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement.
 
-Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Retrouvez nos formats sur la page [événements](/evenements) et demandez votre devis gratuit depuis la page [contact](/contact) en précisant la date, le lieu, l'effectif, le format et votre budget, ainsi que les styles de bière prévus : nous composerons la sélection en conséquence. Téléphone : **06 83 23 63 94**.
+Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Retrouvez nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises) et demandez votre devis gratuit depuis la page [contact](/contact) en précisant la date, le lieu, l'effectif, le format et votre budget, ainsi que les styles de bière prévus : nous composerons la sélection en conséquence. Téléphone : **06 83 23 63 94**.
 `,
 };
 

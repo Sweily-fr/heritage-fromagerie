@@ -86,7 +86,7 @@ L'alcool sur le lieu de travail est encadré par le Code du travail et souvent p
 
 Nos vins sont disponibles dans notre [épicerie fine](/epicerie-fine), à la boutique de Pontault-Combault. Si vous souhaitez qu'ils accompagnent votre commande, mentionnez-le lors de votre demande : nous étudions chaque demande.
 
-Pour le buffet de fromages, contactez-nous **au moins 15 jours** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94, en précisant la date, le lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un devis gratuit sous 48 h. À titre indicatif, comptez 9 à 15 € par personne pour le fromage. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Nos formats sont présentés sur la page [événements](/evenements).
+Pour le buffet de fromages, contactez-nous **au moins 15 jours** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94, en précisant la date, le lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un devis gratuit sous 48 h. À titre indicatif, comptez 9 à 15 € par personne pour le fromage. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

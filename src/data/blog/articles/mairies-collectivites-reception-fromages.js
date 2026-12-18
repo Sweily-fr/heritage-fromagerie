@@ -78,7 +78,7 @@ Le jour J, nos fromagers montent le buffet en boutique avec des fromages sortis 
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Nous livrons les collectivités dans **toute l'Île-de-France, sur devis**. Pour une réception, prévoyez **au moins 15 jours** d'avance au minimum.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : type de réception, date, lieu, effectif attendu, budget et contraintes administratives. Nos formules sont présentées sur la page [événements](/evenements).
+Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : type de réception, date, lieu, effectif attendu, budget et contraintes administratives. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

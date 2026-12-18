@@ -82,7 +82,7 @@ Nous vous dirons, au moment du devis, ce qui sera disponible à la date de votre
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 
-Retrouvez nos formats (pièce montée, buffet, plateaux XXL) sur la page [événements](/evenements), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Nous vous proposerons une sélection calée sur la saison, avec un devis gratuit sous 48 heures. Téléphone : **06 83 23 63 94**.
+Retrouvez nos formats (pièce montée, buffet, plateaux XXL) sur la page [traiteur pour entreprises](/traiteur-entreprises), puis envoyez votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Nous vous proposerons une sélection calée sur la saison, avec un devis gratuit sous 48 heures. Téléphone : **06 83 23 63 94**.
 `,
 };
 

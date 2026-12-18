@@ -79,7 +79,7 @@ Une soirée clients est le plus souvent un cocktail où d'autres bouchées sont 
 
 ## Demander votre devis
 
-Contactez-nous **au moins 15 jours** avant la réception via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, l'adresse de l'agence ou du lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Retrouvez tous nos formats sur la page [événements](/evenements).
+Contactez-nous **au moins 15 jours** avant la réception via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, l'adresse de l'agence ou du lieu, l'effectif, le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Retrouvez tous nos formats sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

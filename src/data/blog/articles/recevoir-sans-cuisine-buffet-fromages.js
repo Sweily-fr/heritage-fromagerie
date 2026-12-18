@@ -73,7 +73,7 @@ Autre avantage, souvent oublié : il n'y a presque rien à jeter ni à nettoyer.
 
 Selon votre effectif, choisissez un plateau sur mesure (4 à 25 personnes), un plateau XXL (10, 20 ou 40), un buffet (30 à 300) ou une pièce montée (20 à 100). À titre indicatif, comptez **9 à 15 € par personne**. Le devis est gratuit, la proposition arrive sous 48 heures et une facture est établie pour chaque commande. Délais : 48 heures pour un plateau, 15 jours pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
 
-Dans votre demande, précisez la date, le lieu, l'effectif, le format, votre budget et l'équipement disponible (réfrigérateur ou non). Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94. Les plateaux sont présentés sur la page [plateaux de fromages](/plateaux-de-fromages), les formats événementiels sur la page [événements](/evenements).
+Dans votre demande, précisez la date, le lieu, l'effectif, le format, votre budget et l'équipement disponible (réfrigérateur ou non). Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94. Les plateaux sont présentés sur la page [plateaux de fromages](/plateaux-de-fromages), les formats événementiels sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

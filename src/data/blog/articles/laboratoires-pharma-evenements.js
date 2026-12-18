@@ -77,7 +77,7 @@ Si le séminaire a lieu dans un hôtel ou un centre de conférences, nous nous c
 
 ## Votre demande
 
-Prévoyez **au moins 15 jours** pour un événement d'entreprise, **48 h** pour un plateau. Faites votre demande via la page [contact](/contact) ou au **06 83 23 63 94**, en précisant la date, le lieu, l'effectif, le format, le budget et vos contraintes internes. Nos formules sont détaillées sur la page [événements](/evenements).
+Prévoyez **au moins 15 jours** pour un événement d'entreprise, **48 h** pour un plateau. Faites votre demande via la page [contact](/contact) ou au **06 83 23 63 94**, en précisant la date, le lieu, l'effectif, le format, le budget et vos contraintes internes. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

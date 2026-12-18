@@ -82,7 +82,7 @@ Pour les vœux en particulier, notre article sur le [cocktail des vœux d'entrep
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection de fromages. Prévoyez **au moins 15 jours** d'avance pour un événement d'entreprise : c'est le temps qu'il faut pour choisir en cave des fromages qui seront à point le jour J. Nous livrons dans **toute l'Île-de-France, sur devis**.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** en précisant la date, le lieu, l'effectif, le type d'événement et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** en précisant la date, le lieu, l'effectif, le type d'événement et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

@@ -84,7 +84,7 @@ Ajoutez de la viande des Grisons, des pommes de terre froides en salade, des noi
 
 ## Préparer votre demande
 
-Dites-nous ce que vous avez sur place (four, prises, salle ventilée), l'effectif, la date, l'horaire et votre budget. Nous vous proposerons des fromages adaptés à ce que votre lieu permet. À titre indicatif, comptez **9 à 15 € par personne** pour un buffet. Les formats sont sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94. Devis gratuit sous 48 h, livraison aux entreprises dans toute l'Île-de-France sur devis.
+Dites-nous ce que vous avez sur place (four, prises, salle ventilée), l'effectif, la date, l'horaire et votre budget. Nous vous proposerons des fromages adaptés à ce que votre lieu permet. À titre indicatif, comptez **9 à 15 € par personne** pour un buffet. Les formats sont sur la page [traiteur pour entreprises](/traiteur-entreprises). Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94. Devis gratuit sous 48 h, livraison aux entreprises dans toute l'Île-de-France sur devis.
 `,
 };
 

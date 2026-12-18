@@ -75,7 +75,7 @@ Un buffet de fromages tient deux à trois heures en salle tempérée. Pour les g
 
 ## Demander votre devis
 
-Décrivez-nous votre événement, son public et le message que vous voulez porter, avec la date, le lieu, l'effectif et votre budget, depuis la page [contact](/contact), ou par téléphone au 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Décrivez-nous votre événement, son public et le message que vous voulez porter, avec la date, le lieu, l'effectif et votre budget, depuis la page [contact](/contact), ou par téléphone au 06 83 23 63 94. À titre indicatif, comptez 9 à 15 € par personne. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

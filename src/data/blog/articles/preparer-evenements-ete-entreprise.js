@@ -49,7 +49,7 @@ Pour vous aider à préparer votre demande, voici les correspondances les plus f
 - **Soirée clients de fin de saison** : la pièce montée, 3 à 5 étages, 12 à 20 fromages, qui fait office de décor.
 - **Pot de départ ou de fin de semestre** : plateaux XXL pour 10, 20 ou 40 personnes, livrés prêts à servir, ou plateaux sur mesure pour les plus petites équipes.
 
-Tous ces formats sont détaillés sur la page [événements](/evenements).
+Tous ces formats sont détaillés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Une sélection pensée pour la saison chaude
 

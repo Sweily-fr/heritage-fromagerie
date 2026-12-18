@@ -80,7 +80,7 @@ Si les locaux ne s'y prêtent pas, la raclette peut se tenir dans une salle poly
 
 Les fromages et la charcuterie se commandent **48 heures à l'avance** pour une petite équipe ; pour un repas d'entreprise plus important, prévoyez **au moins 15 jours**. Vous pouvez les retirer en boutique à Pontault-Combault, ou les faire livrer : la livraison aux entreprises se fait dans toute l'Île-de-France, **sur devis**. Le **devis est gratuit**, envoyé **sous 48 heures**, et une **facture** est établie pour chaque commande.
 
-Dites-nous la date, le lieu, le nombre de convives, les raclettes souhaitées et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour un format plus classique de buffet, voyez nos offres sur la page [événements](/evenements).
+Dites-nous la date, le lieu, le nombre de convives, les raclettes souhaitées et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Pour un format plus classique de buffet, voyez nos offres sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

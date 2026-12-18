@@ -83,7 +83,7 @@ Centres de congrès, amphithéâtres d'université, auditoriums de sièges socia
 
 ## Demander un devis
 
-Indiquez-nous la date, le lieu, le nombre de participants, l'horaire et la durée des pauses, ainsi que votre budget, via la page [contact](/contact) ou au **06 83 23 63 94**. Le devis est gratuit, la proposition vous parvient sous 48 heures. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne selon la sélection et le format. Prévoyez 15 jours d'anticipation pour un événement d'entreprise. Nos formules sont présentées sur la page [événements](/evenements).
+Indiquez-nous la date, le lieu, le nombre de participants, l'horaire et la durée des pauses, ainsi que votre budget, via la page [contact](/contact) ou au **06 83 23 63 94**. Le devis est gratuit, la proposition vous parvient sous 48 heures. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne selon la sélection et le format. Prévoyez 15 jours d'anticipation pour un événement d'entreprise. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

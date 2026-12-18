@@ -4,9 +4,9 @@ import Reveal from "@/components/Reveal";
 import { business, siteUrl } from "@/data/site";
 
 export const metadata = {
-  title: "Événements - Pièce montée de fromages, buffets & réceptions",
+  title: "Pièce montée de fromages, buffets & réceptions",
   description:
-    "Pièce montée de fromages, buffets et plateaux XXL pour vos mariages, anniversaires, baptêmes et événements d'entreprise. Fromagerie L'Héritage, Pontault-Combault (77), livraison en Île-de-France.",
+    "Pièce montée de fromages, buffets et plateaux XXL pour mariages, anniversaires et entreprises. L'Héritage, Pontault-Combault (77). Devis gratuit sous 48 h.",
   alternates: {
     canonical: "/evenements",
   },
@@ -388,7 +388,11 @@ export default function Evenements() {
 
         <Reveal delay={100}>
           <p className="mt-10 text-center text-sm font-light text-foreground/50 italic">
-            Pour les tablées de 4 à 25 personnes, voyez nos{" "}
+            Vous organisez un événement d&apos;entreprise ? Voyez notre page{" "}
+            <Link href="/traiteur-entreprises" className="text-accent underline decoration-accent/40 underline-offset-4">
+              traiteur pour entreprises
+            </Link>
+            . Pour les tablées de 4 à 25 personnes, voyez nos{" "}
             <Link href="/plateaux-de-fromages" className="text-accent underline decoration-accent/40 underline-offset-4">
               plateaux de fromages
             </Link>

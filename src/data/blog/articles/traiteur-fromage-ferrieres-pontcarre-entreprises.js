@@ -86,7 +86,7 @@ Notre boutique est à Pontault-Combault, et nos clients particuliers des environ
 
 Comptez **au moins 15 jours** pour un événement d'entreprise. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande.
 
-Écrivez-nous via la page [contact](/contact) avec la date, le nom et l'adresse du lieu, les conditions d'accès, l'effectif, les moments à couvrir et votre budget. Vous pouvez aussi appeler le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements).
+Écrivez-nous via la page [contact](/contact) avec la date, le nom et l'adresse du lieu, les conditions d'accès, l'effectif, les moments à couvrir et votre budget. Vous pouvez aussi appeler le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

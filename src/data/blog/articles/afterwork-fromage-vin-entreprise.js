@@ -87,7 +87,7 @@ Quelques détails qui font la différence :
 - **10, 20 ou 40 personnes** : les plateaux XXL, livrés prêts à servir, avec accompagnements sucrés et salés ;
 - **au-delà de 30 personnes** : un buffet de fromages, avec meules et pièces entières pour le visuel et fromages pré-coupés pour le service.
 
-Tous les formats sont présentés sur notre page [événements](/evenements).
+Tous les formats sont présentés sur notre page [traiteur pour entreprises](/traiteur-entreprises).
 
 ## Demander un devis
 

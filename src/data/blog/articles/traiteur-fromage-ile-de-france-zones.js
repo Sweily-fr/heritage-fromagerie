@@ -76,7 +76,7 @@ Toute notre offre aux entreprises est présentée dans notre article [traiteur f
 
 ## Demander votre devis
 
-Pour un chiffrage précis, envoyez-nous la date, l'adresse exacte, l'effectif, le format (plateaux, buffet, pièce montée), le créneau souhaité, les conditions d'accès et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne selon la sélection et le format ; la livraison est chiffrée sur devis. Toutes nos formules sont sur la page [événements](/evenements).
+Pour un chiffrage précis, envoyez-nous la date, l'adresse exacte, l'effectif, le format (plateaux, buffet, pièce montée), le créneau souhaité, les conditions d'accès et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne selon la sélection et le format ; la livraison est chiffrée sur devis. Toutes nos formules sont sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

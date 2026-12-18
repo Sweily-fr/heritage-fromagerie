@@ -83,7 +83,7 @@ Pour un très grand événement, du **personnel de service** pour dresser et ré
 
 ## Demander un devis pour La Défense
 
-Pour recevoir une proposition, envoyez-nous via la page [contact](/contact) : la date et l'heure, l'immeuble et l'accès livraison, l'effectif, le format souhaité (cocktail, déjeuner, afterwork) et votre budget indicatif. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [événements](/evenements). Le devis est gratuit, et nous vous répondons sous 48 h.
+Pour recevoir une proposition, envoyez-nous via la page [contact](/contact) : la date et l'heure, l'immeuble et l'accès livraison, l'effectif, le format souhaité (cocktail, déjeuner, afterwork) et votre budget indicatif. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises). Le devis est gratuit, et nous vous répondons sous 48 h.
 `,
 };
 

@@ -74,7 +74,7 @@ Gardez la proportion en tête : sur un buffet de cinq à sept fromages destiné 
 
 Lors de la demande de devis, dites-nous simplement si votre équipe compte des convives réticents, des allergies ou des contraintes alimentaires : nous adaptons la sélection. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Prévoyez **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**.
 
-Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont présentées sur la page [événements](/evenements).
+Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont présentées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 

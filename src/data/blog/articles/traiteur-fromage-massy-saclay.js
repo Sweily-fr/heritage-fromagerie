@@ -64,7 +64,7 @@ Côté calendrier, comptez **au moins 15 jours** pour un événement avec buffet
 
 ## Demander votre devis
 
-Envoyez-nous la date, le lieu, l'effectif, le moment (pause, déjeuner, cocktail) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne. Le devis est gratuit et vous parvient sous 48 h. Nos formules sont détaillées sur la page [événements](/evenements).
+Envoyez-nous la date, le lieu, l'effectif, le moment (pause, déjeuner, cocktail) et votre budget depuis la page [contact](/contact), ou appelez le 06 83 23 63 94. À titre indicatif, nos prestations se situent entre 9 et 15 € par personne. Le devis est gratuit et vous parvient sous 48 h. Nos formules sont détaillées sur la page [traiteur pour entreprises](/traiteur-entreprises).
 `,
 };
 
