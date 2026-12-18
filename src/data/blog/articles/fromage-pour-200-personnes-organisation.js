@@ -13,7 +13,7 @@ const article = {
     { q: "Combien de kilos de fromage pour 200 personnes ?", a: "10 à 12 kg pour un cocktail où le fromage accompagne d'autres bouchées, 16 à 20 kg s'il est le pilier du buffet, 30 kg et plus s'il remplace le repas." },
     { q: "Combien de points de service pour 200 invités ?", a: "Trois à quatre îlots identiques, d'environ 2 mètres chacun, évitent les files d'attente et répartissent les invités dans la salle." },
     { q: "Faut-il du personnel pour un buffet de 200 personnes ?", a: "C'est fortement conseillé pour réapprovisionner les îlots. Du personnel de service est possible pour les grands événements : évoquez-le dans votre demande de devis." },
-    { q: "Combien de temps à l'avance réserver ?", a: "Deux semaines au minimum pour un événement d'entreprise. Pour 200 personnes, contactez-nous dès que la date est fixée." },
+    { q: "Combien de temps à l'avance réserver ?", a: "Au moins 15 jours au minimum pour un événement d'entreprise. Pour 200 personnes, contactez-nous dès que la date est fixée." },
   ],
   content: `
 Deux cents invités, c'est le seuil où un buffet change de nature. Jusqu'à 80 ou 100 personnes, une grande table bien garnie suffit et tout le monde finit par se servir. À 200, la même table produit une file d'attente de vingt minutes, un buffet dévasté au bout d'une heure et des invités qui repartent sans avoir goûté le Comté.
@@ -82,7 +82,7 @@ Le matériel de coupe et les étiquettes sont fournis avec nos buffets.
 
 ## Budget, délai et devis
 
-À titre indicatif, nos prestations se situent entre **9 et 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition vous parvient sous 48 heures, et une **facture** est établie pour chaque commande. Comptez **deux semaines** d'anticipation pour un événement d'entreprise ; pour 200 personnes, réservez dès que la date est arrêtée. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
+À titre indicatif, nos prestations se situent entre **9 et 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition vous parvient sous 48 heures, et une **facture** est établie pour chaque commande. Comptez **au moins 15 jours** d'anticipation pour un événement d'entreprise ; pour 200 personnes, réservez dès que la date est arrêtée. Nous livrons les entreprises dans toute l'Île-de-France, sur devis.
 
 Envoyez-nous la date, le lieu, l'effectif, le format de soirée et votre budget depuis la page [contact](/contact), ou appelez-nous au **06 83 23 63 94**.
 `,

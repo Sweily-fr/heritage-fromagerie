@@ -91,7 +91,7 @@ Notre [checklist du matériel de buffet](/blog/materiel-buffet-fromages-checklis
 
 Une fois la liste passée en revue, envoyez-nous un message récapitulatif : effectif final, horaires, adresse et accès, contact, allergies. Nous vous confirmons en retour la sélection, l'heure de livraison et l'installation. Le jour J, nos fromagers montent les plateaux en boutique avec des fromages sortis de cave à point, comme le [Brie de Meaux](/fromages/brie-de-meaux) ou le [Comté Fruité](/fromages/comte-fruite), puis les livrent en caisses isothermes à l'heure convenue.
 
-Vous n'avez pas encore commandé ? Pour un événement d'entreprise, il faut compter **deux semaines** de délai. Le **devis est gratuit** et vous parvient **sous 48 heures**. Nous livrons les entreprises dans toute l'Île-de-France, **sur devis**. Écrivez-nous depuis la page [contact](/contact) ou consultez nos formats sur la page [événements](/evenements).
+Vous n'avez pas encore commandé ? Pour un événement d'entreprise, il faut compter **au moins 15 jours** de délai. Le **devis est gratuit** et vous parvient **sous 48 heures**. Nous livrons les entreprises dans toute l'Île-de-France, **sur devis**. Écrivez-nous depuis la page [contact](/contact) ou consultez nos formats sur la page [événements](/evenements).
 `,
 };
 

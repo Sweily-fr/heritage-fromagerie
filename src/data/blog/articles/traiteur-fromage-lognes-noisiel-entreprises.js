@@ -11,7 +11,7 @@ const article = {
   about: ["Lognes", "Noisiel", "Marne-la-Vallée", "Seine-et-Marne", "Pontault-Combault"],
   faq: [
     { q: "Peut-on retirer un plateau XXL à la boutique plutôt que de se faire livrer ?", a: "Oui, les plateaux XXL pour 10, 20 ou 40 personnes peuvent être retirés en boutique à Pontault-Combault ou livrés. La livraison aux entreprises se fait sur devis." },
-    { q: "Combien de temps à l'avance commander pour une entreprise de Lognes ou Noisiel ?", a: "48 heures pour un plateau, deux semaines pour un événement d'entreprise. La proximité ne change pas ces délais : ce sont ceux de la préparation en cave." },
+    { q: "Combien de temps à l'avance commander pour une entreprise de Lognes ou Noisiel ?", a: "48 heures pour un plateau, 15 jours pour un événement d'entreprise. La proximité ne change pas ces délais : ce sont ceux de la préparation en cave." },
     { q: "Peut-on venir choisir les fromages en boutique avant l'événement ?", a: "Oui, la boutique est ouverte au public. C'est souvent le moyen le plus simple de caler une sélection avec nos fromagers." },
   ],
   content: `
@@ -28,7 +28,7 @@ Quand le fromager est à côté, beaucoup de choses deviennent plus simples :
 - **La livraison est simple à organiser** : nous connaissons le secteur, ses parcs d'activités et ses accès. Elle se fait sur devis, en caisses isothermes, à l'heure convenue.
 - **Le dialogue est facile** en cas de changement d'effectif ou de dernière question. Un coup de fil au 06 83 23 63 94 suffit.
 
-En revanche, la proximité ne raccourcit pas le temps de préparation. Les délais restent de **48 heures pour un plateau** et de **deux semaines pour un événement**, parce que nous sélectionnons des fromages à point en cave et que nous montons tout le jour même.
+En revanche, la proximité ne raccourcit pas le temps de préparation. Les délais restent de **48 heures pour un plateau** et de **15 jours pour un événement**, parce que nous sélectionnons des fromages à point en cave et que nous montons tout le jour même.
 
 ## Les entreprises du secteur et leurs événements
 

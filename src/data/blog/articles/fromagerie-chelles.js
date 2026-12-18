@@ -67,7 +67,7 @@ Le tout se conserve sans difficulté une semaine si l'on respecte quelques règl
 
 ## Pour vos réceptions
 
-Anniversaires, communions, pots d'entreprise : nous composons des plateaux sur mesure, de quatre convives à plus de deux cents. Les formules vont de L'Essentiel (4 à 6 personnes) au Prestige (15 à 25 personnes), avec pain, fruits secs et confitures inclus. Comptez **48 heures** de délai pour un plateau, **une semaine** pour un grand événement. Les pièces montées de fromages et les buffets sont présentés sur notre page [événements](/evenements).
+Anniversaires, communions, pots d'entreprise : nous composons des plateaux sur mesure, de quatre convives à plus de deux cents. Les formules vont de L'Essentiel (4 à 6 personnes) au Prestige (15 à 25 personnes), avec pain, fruits secs et confitures inclus. Comptez **48 heures** de délai pour un plateau, **au moins 15 jours** pour un grand événement. Les pièces montées de fromages et les buffets sont présentés sur notre page [événements](/evenements).
 
 ## Un dimanche matin à Pontault-Combault
 

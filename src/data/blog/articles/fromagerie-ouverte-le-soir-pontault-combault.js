@@ -56,7 +56,7 @@ Pour les fromages de la semaine, privilégiez les pâtes pressées et les chèvr
 
 ## Recevoir en semaine : commandez, récupérez en rentrant
 
-Un anniversaire un mercredi, des amis qui débarquent un jeudi ? Vous n'êtes pas obligé de prendre une demi-journée. Commandez votre plateau **au moins 48h à l'avance** (une semaine pour un grand événement) via notre [formulaire de contact](/contact), et passez le récupérer en sortant du RER, avant 20h. Il sera prêt, étiqueté, avec pain, fruits secs et confitures.
+Un anniversaire un mercredi, des amis qui débarquent un jeudi ? Vous n'êtes pas obligé de prendre une demi-journée. Commandez votre plateau **au moins 48h à l'avance** (au moins 15 jours pour un grand événement) via notre [formulaire de contact](/contact), et passez le récupérer en sortant du RER, avant 20h. Il sera prêt, étiqueté, avec pain, fruits secs et confitures.
 
 Pour une commande de plus grande ampleur, un pot de départ ou un buffet d'équipe, voyez notre page [événements](/evenements).
 

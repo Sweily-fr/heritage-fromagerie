@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Quelle quantité de fromage par personne pour un cocktail d'entreprise ?", a: "50 à 60 g par personne pour un apéritif ou un afterwork où d'autres bouchées sont servies, 80 à 100 g si le fromage est l'un des piliers du buffet, 150 à 200 g s'il remplace le repas." },
     { q: "Combien coûte un buffet de fromages pour une entreprise ?", a: "À titre indicatif, comptez 9 à 15 € par personne selon la sélection et les accompagnements. Nous établissons un devis gratuit pour chaque événement." },
-    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour un plateau, une semaine pour un grand événement. En décembre, les demandes sont nombreuses : plus tôt vous nous contactez, mieux c'est." },
+    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour un plateau, au moins 15 jours pour un grand événement. En décembre, les demandes sont nombreuses : plus tôt vous nous contactez, mieux c'est." },
   ],
   content: `
 Le pot de fin d'année approche, et quelqu'un dans l'équipe a été désigné pour « s'occuper du buffet ». Si c'est vous, cet article est fait pour vous éviter les deux pièges classiques : trop de fromage qui finit à la poubelle, ou pas assez au bout d'une demi-heure.
@@ -85,7 +85,7 @@ Selon votre effectif, plusieurs options :
 
 ## Commander pour décembre
 
-Commandez **48 heures à l'avance** pour un plateau, **une semaine** pour un grand événement. En décembre, les demandes se concentrent sur les mêmes soirs : prenez contact dès que la date est fixée. Notre boutique est à Pontault-Combault, et nous livrons les entreprises du secteur selon leur adresse (voir nos [zones de livraison](/livraison)). Pour un devis, écrivez-nous depuis la page [contact](/contact) en précisant la date, l'effectif, le format de la soirée et le lieu.
+Commandez **48 heures à l'avance** pour un plateau, **au moins 15 jours** pour un grand événement. En décembre, les demandes se concentrent sur les mêmes soirs : prenez contact dès que la date est fixée. Notre boutique est à Pontault-Combault, et nous livrons les entreprises du secteur selon leur adresse (voir nos [zones de livraison](/livraison)). Pour un devis, écrivez-nous depuis la page [contact](/contact) en précisant la date, l'effectif, le format de la soirée et le lieu.
 `,
 };
 

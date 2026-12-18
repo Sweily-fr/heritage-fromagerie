@@ -78,7 +78,7 @@ Côté accompagnements, le Brie aime le pain de campagne, les noix, le raisin et
 
 ## Votre buffet avec les bries de Seine-et-Marne
 
-Nous sommes à Pontault-Combault, au cœur de la Brie, et nous livrons les entreprises de **toute la Seine-et-Marne et de l'Île-de-France, sur devis**. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, avec proposition **sous 48 heures** ; prévoyez **deux semaines** pour un événement d'entreprise.
+Nous sommes à Pontault-Combault, au cœur de la Brie, et nous livrons les entreprises de **toute la Seine-et-Marne et de l'Île-de-France, sur devis**. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, avec proposition **sous 48 heures** ; prévoyez **au moins 15 jours** pour un événement d'entreprise.
 
 Indiquez-nous la date, le lieu, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos buffets et pièces montées sont présentés sur la page [événements](/evenements), et si votre événement se tient dans le nord du département, voyez aussi notre article sur [le pays de Meaux et de Coulommiers](/blog/traiteur-fromage-pays-de-meaux-coulommiers).
 `,

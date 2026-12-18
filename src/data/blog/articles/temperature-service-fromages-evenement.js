@@ -77,7 +77,7 @@ Les fromages qui ont passé trois heures sur un buffet se conservent moins bien 
 
 Le jour J, nos fromagers montent votre buffet en boutique avec des fromages sortis de cave à point, puis nous livrons en caisses isothermes avec packs réfrigérants et installons à l'heure convenue. Dites-nous lors de la demande si la salle est chaude, exposée ou en extérieur : nous adaptons la sélection en conséquence.
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **deux semaines** pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Nos formules sont sur la page [événements](/evenements).
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Nos formules sont sur la page [événements](/evenements).
 `,
 };
 

@@ -78,7 +78,7 @@ Pour d'autres idées de rituels courts autour d'une réussite d'équipe, voyez n
 
 ## Réserver au bon moment
 
-Les dates de fin de saison sont souvent les mêmes d'un cabinet à l'autre, et les demandes se concentrent. Pour un événement d'entreprise, comptez **deux semaines** d'avance ; pour un simple plateau, **48 heures**. Le plus simple est de réserver dès que votre calendrier interne est arrêté.
+Les dates de fin de saison sont souvent les mêmes d'un cabinet à l'autre, et les demandes se concentrent. Pour un événement d'entreprise, comptez **au moins 15 jours** d'avance ; pour un simple plateau, **48 heures**. Le plus simple est de réserver dès que votre calendrier interne est arrêté.
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une **facture** est établie pour chaque commande. Nous livrons dans **toute l'Île-de-France, sur devis**, en caisses isothermes.
 

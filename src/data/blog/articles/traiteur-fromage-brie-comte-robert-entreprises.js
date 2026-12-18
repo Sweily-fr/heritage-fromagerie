@@ -11,7 +11,7 @@ const article = {
   about: ["Brie-Comte-Robert", "Servon", "Lésigny", "Seine-et-Marne"],
   faq: [
     { q: "Peut-on retirer la commande en boutique plutôt que se faire livrer ?", a: "Oui, les plateaux XXL peuvent être retirés à notre boutique de Pontault-Combault. Pour un buffet ou une pièce montée, nous livrons et installons, sur devis." },
-    { q: "Quel est le délai pour un pot d'entreprise ?", a: "48 heures pour un plateau, deux semaines pour un événement d'entreprise avec buffet ou pièce montée." },
+    { q: "Quel est le délai pour un pot d'entreprise ?", a: "48 heures pour un plateau, 15 jours pour un événement d'entreprise avec buffet ou pièce montée." },
     { q: "Proposez-vous des fromages de la Brie ?", a: "Oui : Brie de Meaux, Brie de Melun, Brie de Nangis, Coulommiers, entre autres. Ils sont tout indiqués pour une réception à Brie-Comte-Robert." },
   ],
   content: `
@@ -75,7 +75,7 @@ Une **facture** est établie pour chaque commande, ce qui simplifie la comptabil
 
 ## Commander
 
-Prévoyez **48 heures** pour un plateau et **deux semaines** pour un événement d'entreprise. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir en boutique au 32 avenue Charles Rouxel. Indiquez la date, le lieu, l'effectif, le format et votre budget. Toutes nos formules sont sur la page [événements](/evenements).
+Prévoyez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact), appelez le **06 83 23 63 94**, ou passez nous voir en boutique au 32 avenue Charles Rouxel. Indiquez la date, le lieu, l'effectif, le format et votre budget. Toutes nos formules sont sur la page [événements](/evenements).
 `,
 };
 

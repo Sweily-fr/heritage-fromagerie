@@ -71,7 +71,7 @@ C'est pratique pour un plateau de réception, une raclette pour dix, ou simpleme
 
 ## Plateaux, coffrets et événements
 
-Pour les fêtes de famille, les anniversaires ou les pots de fin d'année, nous préparons des plateaux sur mesure, à commander **48 heures à l'avance**, une semaine pour les grandes réceptions. Nous composons aussi des coffrets cadeaux en boutique, autour des fromages briards ou de vos préférences. Tous les détails sont sur notre page [services](/services).
+Pour les fêtes de famille, les anniversaires ou les pots de fin d'année, nous préparons des plateaux sur mesure, à commander **48 heures à l'avance**, au moins 15 jours pour les grandes réceptions. Nous composons aussi des coffrets cadeaux en boutique, autour des fromages briards ou de vos préférences. Tous les détails sont sur notre page [services](/services).
 
 Pour une commande ou une question, écrivez-nous via le [formulaire de contact](/contact), ou passez simplement au comptoir. De la forêt de Ferrières à notre vitrine, il n'y a que quelques kilomètres de Brie à traverser.
 `,

@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Quelle quantité de fromage prévoir avec une galette des rois au bureau ?", a: "Restez léger : autour de 50 g par personne suffit quand la galette est aussi au programme. Pour 30 collaborateurs, un kilo et demi de fromage fait l'affaire." },
     { q: "Quels fromages servir avec une galette des rois ?", a: "Des fromages qui font le lien avec le sucré : un triple-crème comme le Brillat-Savarin, un Comté fruité, un chèvre au miel. Évitez les croûtes lavées puissantes avant une part de frangipane." },
-    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour un plateau, deux semaines pour un événement d'entreprise plus important. La semaine de l'Épiphanie est chargée : réservez dès que la date est fixée." },
+    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour un plateau, 15 jours pour un événement d'entreprise plus important. La semaine de l'Épiphanie est chargée : réservez dès que la date est fixée." },
   ],
   content: `
 Début janvier, la question revient dans chaque service : « Qui s'occupe de la galette ? ». C'est souvent le premier moment collectif de l'année, celui où l'on se souhaite la bonne année entre deux réunions. Et c'est souvent un peu court : deux galettes posées sur une table, un couteau, et dix minutes plus tard tout le monde est retourné à son poste.
@@ -85,7 +85,7 @@ Pour une équipe jusqu'à 25 personnes, un plateau sur mesure suffit : L'Essenti
 
 ## Demander votre devis
 
-La semaine de l'Épiphanie, toutes les entreprises veulent leur galette les mêmes jours. Comptez **48 heures** pour un plateau, **deux semaines** pour un événement d'entreprise plus ambitieux. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, et vous pouvez aussi retirer votre commande à notre boutique de Pontault-Combault.
+La semaine de l'Épiphanie, toutes les entreprises veulent leur galette les mêmes jours. Comptez **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise plus ambitieux. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, et vous pouvez aussi retirer votre commande à notre boutique de Pontault-Combault.
 
 Pour recevoir une proposition et un devis gratuit sous 48 heures, écrivez-nous depuis la page [contact](/contact) en indiquant la date et l'heure de la pause, l'adresse, le nombre de participants, le format souhaité et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
 `,

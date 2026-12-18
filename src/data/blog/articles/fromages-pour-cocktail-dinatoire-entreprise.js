@@ -76,7 +76,7 @@ Ce fractionnement a un double intérêt : les fromages restent beaux (un buffet 
 
 ## Demander un devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délai : deux semaines pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis, en caisses isothermes avec installation à l'heure convenue.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délai : 15 jours pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis, en caisses isothermes avec installation à l'heure convenue.
 
 Précisez bien qu'il s'agit d'un **dînatoire**, avec la date, le lieu, l'effectif, la durée, ce que vous prévoyez à côté et votre budget, via la page [contact](/contact) ou au 06 83 23 63 94. Les formats sont présentés sur la page [événements](/evenements).
 `,

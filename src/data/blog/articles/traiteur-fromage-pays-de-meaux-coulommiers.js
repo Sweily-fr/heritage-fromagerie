@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Coulommiers et du Pays de Meaux ?", a: "Oui. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Indiquez-nous l'adresse et l'horaire souhaité lors de votre demande." },
     { q: "Pourquoi commander des bries à une fromagerie de Pontault-Combault quand on est dans la Brie ?", a: "Parce que nous sélectionnons les fromages et les sortons de cave à point pour le jour de l'événement, et que nous composons tout le buffet autour d'eux : bries, mais aussi pâtes pressées, chèvres, brebis et bleus." },
-    { q: "Quel délai pour un événement d'entreprise ?", a: "Deux semaines. Pour un site éloigné de la boutique, plus tôt est encore mieux. Proposition et devis gratuit sous 48 h." },
+    { q: "Quel délai pour un événement d'entreprise ?", a: "Au moins 15 jours. Pour un site éloigné de la boutique, plus tôt est encore mieux. Proposition et devis gratuit sous 48 h." },
   ],
   content: `
 Dans l'est de la Seine-et-Marne, on ne présente pas le brie. À Coulommiers, le fromage porte le nom de la ville. À Meaux, il en porte la réputation dans le monde entier. Organiser un buffet de fromages pour une entreprise du secteur, c'est donc jouer à domicile, avec un public qui sait reconnaître un brie à point d'un brie fatigué.
@@ -68,7 +68,7 @@ Côté pain, une baguette pour cinq à six personnes en apéritif.
 
 L'est de la Seine-et-Marne est plus éloigné de notre boutique que nos communes voisines comme [Gretz-Armainvilliers et Tournan-en-Brie](/blog/fromagerie-gretz-armainvilliers-tournan-en-brie). Ce n'est pas un obstacle, mais cela demande d'anticiper :
 
-- **contactez-nous tôt** : deux semaines est un minimum pour un événement d'entreprise, davantage si la date tombe en période chargée ;
+- **contactez-nous tôt** : 15 jours est un minimum pour un événement d'entreprise, davantage si la date tombe en période chargée ;
 - **précisez l'horaire d'installation** et la personne à contacter sur place ;
 - **indiquez le lieu exact** : salle des fêtes, salle polyvalente, site industriel, exploitation, et ses conditions d'accès ;
 - **dites-nous si un réfrigérateur est disponible** : sinon, nous livrons au plus près de l'événement.

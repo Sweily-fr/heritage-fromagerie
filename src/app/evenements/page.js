@@ -128,7 +128,7 @@ const faq = [
   },
   {
     q: "Quel délai pour commander ?",
-    a: "Deux semaines pour un anniversaire ou un événement d'entreprise, trois à quatre semaines pour un mariage, afin de réserver les pièces entières et d'organiser une dégustation.",
+    a: "Le devis doit être signé au moins 15 jours avant l'événement pour un anniversaire ou un événement d'entreprise. Pour un mariage, prévoyez trois à quatre semaines, afin de réserver les pièces entières et d'organiser une dégustation.",
   },
   {
     q: "Livrez-vous sur le lieu de réception ?",

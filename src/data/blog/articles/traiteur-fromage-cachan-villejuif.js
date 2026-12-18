@@ -75,7 +75,7 @@ Livrer un établissement de santé ou un campus demande un peu de préparation :
 
 ## Délais, budget et devis
 
-- **48 heures** pour un plateau, environ **deux semaines** pour un événement ;
+- **48 heures** pour un plateau, au moins **15 jours** pour un événement ;
 - à titre indicatif, **9 à 15 € par personne** selon la sélection et le format ;
 - **devis gratuit**, proposition **sous 48 h** ;
 - **facture** établie pour chaque commande, au nom de l'établissement, du service ou de l'entreprise ;

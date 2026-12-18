@@ -68,7 +68,7 @@ Autour de ces bries, on équilibre avec une pâte pressée, un chèvre et un ble
 
 ## Délais et devis
 
-Comptez **deux semaines** pour un événement d'entreprise et **48 heures** pour un plateau. Pour un séminaire dans un domaine au printemps, période très demandée, prenez contact dès que la date est réservée.
+Comptez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Pour un séminaire dans un domaine au printemps, période très demandée, prenez contact dès que la date est réservée.
 
 Envoyez-nous la date, le lieu (adresse de l'entreprise ou nom du domaine), l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Le devis est gratuit, la proposition arrive sous 48 heures, et une facture est établie pour chaque commande.
 `,

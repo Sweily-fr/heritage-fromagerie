@@ -78,7 +78,7 @@ Pour un afterwork plus orienté entreprise, notre article sur les [afterworks de
 
 ## Organiser votre première soirée
 
-Le plus simple est de commencer par une date test. Envoyez-nous votre demande via la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, adresse de l'espace, nombre d'inscrits attendus, thème souhaité, budget. Vous recevez une proposition et un devis gratuit sous 48 h. Comptez 48 h pour un plateau et deux semaines pour un événement plus important. Nous livrons dans toute l'Île-de-France, sur devis. Pour les formats plus ambitieux, buffet ou pièce montée, voyez la page [événements](/evenements).
+Le plus simple est de commencer par une date test. Envoyez-nous votre demande via la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, adresse de l'espace, nombre d'inscrits attendus, thème souhaité, budget. Vous recevez une proposition et un devis gratuit sous 48 h. Comptez 48 h pour un plateau et 15 jours pour un événement plus important. Nous livrons dans toute l'Île-de-France, sur devis. Pour les formats plus ambitieux, buffet ou pièce montée, voyez la page [événements](/evenements).
 `,
 };
 

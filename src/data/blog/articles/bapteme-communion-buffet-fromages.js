@@ -11,7 +11,7 @@ const article = {
   faq: [
     { q: "Combien de fromage prévoir pour un buffet de baptême ?", a: "Comptez 80 à 100 g par adulte si le fromage suit un plat, et 150 à 200 g s'il fait partie d'un buffet qui constitue le repas. Les enfants comptent pour moitié." },
     { q: "Quels fromages pour une communion avec beaucoup d'enfants ?", a: "Des pâtes pressées douces comme le Comté fruité ou la Tomme de Savoie, une croûte fleurie douce comme le Coulommiers, et une Mimolette. Ajoutez un chèvre et un bleu doux pour les adultes." },
-    { q: "Combien de temps à l'avance commander ?", a: "Une semaine pour un buffet ou une pièce montée de fromages destinés à une réception. 48 heures suffisent pour un plateau classique." },
+    { q: "Combien de temps à l'avance commander ?", a: "Au moins 15 jours pour un buffet ou une pièce montée de fromages destinés à une réception. 48 heures suffisent pour un plateau classique." },
   ],
   content: `
 Un baptême ou une communion réunit des gens qui ne se voient pas tous les jours : arrière-grands-parents, cousins, parrains, marraines, amis des parents, et une ribambelle d'enfants. Le repas qui suit la cérémonie doit donc plaire à tous, se servir facilement et laisser les hôtes profiter de la journée. Le fromage s'y prête très bien. Voici comment nous préparons ces réceptions avec les familles qui passent nous voir à Pontault-Combault.
@@ -86,7 +86,7 @@ Pour une grande réception, nous pouvons aussi fournir du personnel de service.
 
 Nous composons des plateaux sur mesure, accompagnements inclus (pain, fruits secs, confitures). Les formules de base : L'Essentiel pour 4 à 6 personnes, Le Raffiné pour 8 à 12, Le Prestige pour 15 à 25. Au-delà, tout se fait sur mesure. Pour les pièces montées et les buffets, nous établissons un **devis gratuit** ; l'ordre de grandeur se situe entre 9 et 15 € par personne selon la sélection.
 
-Côté délais, comptez **une semaine** pour une réception ; plus vous nous prévenez tôt, plus nous avons de latitude pour choisir les fromages au bon stade d'affinage. Tous les détails sont sur nos pages [événements](/evenements) et [services](/services).
+Côté délais, comptez **au moins 15 jours** pour une réception ; plus vous nous prévenez tôt, plus nous avons de latitude pour choisir les fromages au bon stade d'affinage. Tous les détails sont sur nos pages [événements](/evenements) et [services](/services).
 
 ## Organiser tout cela ensemble
 

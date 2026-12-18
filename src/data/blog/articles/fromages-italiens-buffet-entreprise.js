@@ -82,7 +82,7 @@ Un buffet italien appelle des vins frais et fruités. Si vous servez aussi des f
 
 Un buffet italien se prépare comme nos autres buffets : nous composons les plateaux en boutique le jour J, avec des fromages à point, puis nous livrons en caisses isothermes et installons à l'heure convenue. Les fromages frais voyagent avec le reste, au froid ; à l'arrivée, placez-les directement au réfrigérateur jusqu'au service.
 
-- **Deux semaines** à l'avance pour un événement d'entreprise ; **48 heures** pour un plateau.
+- **Au moins 15 jours** à l'avance pour un événement d'entreprise ; **48 heures** pour un plateau.
 - À titre indicatif, **9 à 15 € par personne** selon la sélection.
 - **Devis gratuit** sous 48 heures, **facture** pour chaque commande.
 - Livraison des entreprises **dans toute l'Île-de-France, sur devis**.

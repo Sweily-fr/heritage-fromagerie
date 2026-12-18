@@ -10,7 +10,7 @@ const article = {
   tags: ["calendrier", "délais de commande", "événement d'entreprise", "organisation", "buffet de fromages"],
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
-    { q: "Combien de temps à l'avance commander un buffet de fromages pour une entreprise ?", a: "Deux semaines pour un événement d'entreprise. Pour un simple plateau, 48 h suffisent. En décembre et en juin, contactez-nous dès que la date est fixée." },
+    { q: "Combien de temps à l'avance commander un buffet de fromages pour une entreprise ?", a: "Le devis doit être signé au moins 15 jours avant un événement d'entreprise. Pour un simple plateau, 48 h suffisent. En décembre et en juin, contactez-nous dès que la date est fixée." },
     { q: "Quelles sont les périodes les plus chargées ?", a: "Décembre, avec les pots et soirées de fin d'année, et juin, avec les afterworks et séminaires d'avant l'été. Janvier est aussi soutenu avec les vœux." },
     { q: "Peut-on modifier l'effectif après avoir validé le devis ?", a: "Signalez-nous tout changement le plus tôt possible : nous voyons ensemble ce qui peut encore être ajusté." },
   ],
@@ -24,7 +24,7 @@ Voici le calendrier type des événements d'entreprise, mois par mois, avec les 
 Commençons par la règle, valable toute l'année :
 
 - **48 heures** pour un plateau de fromages (plateaux sur mesure, plateaux XXL) ;
-- **deux semaines** pour un événement d'entreprise : buffet, pièce montée, cocktail dînatoire ;
+- **au moins 15 jours** pour un événement d'entreprise (buffet, pièce montée, cocktail dînatoire) : c'est le délai minimum entre la **signature du devis** et la date ;
 - **le devis** vous parvient sous 48 h après notre premier échange.
 
 Ces délais nous laissent le temps de choisir les fromages, de prévoir leur sortie de cave pour qu'ils soient à point le jour J. Ils vous laissent, à vous, le temps de faire valider le devis en interne, ce qui prend souvent plus longtemps qu'on ne le pense.
@@ -42,7 +42,7 @@ Notre article sur le [cocktail des vœux](/blog/cocktail-voeux-entreprise-fromag
 
 Après les vœux, le rythme se calme un peu. C'est la période des séminaires de lancement d'année, des conventions commerciales et des moments conviviaux liés au calendrier : Chandeleur, Mardi gras.
 
-- **Quand commander** : les deux semaines de base suffisent en général.
+- **Quand commander** : les 15 jours de base suffisent en général.
 - **Bon à savoir** : les vacances scolaires d'hiver d'Île-de-France vident un peu les bureaux. Vérifiez l'effectif réel avant de valider les quantités.
 
 ## Avril à juin : la haute saison du printemps
@@ -60,19 +60,19 @@ Peu d'événements d'entreprise, hormis quelques pots de départ en vacances. C'
 
 Séminaires de rentrée, accueil des nouveaux arrivants, salons professionnels, inaugurations. Le rythme reprend vite après la première quinzaine de septembre.
 
-- **Quand commander** : deux semaines avant, comme d'habitude, mais n'attendez pas la rentrée pour un événement prévu mi-septembre : beaucoup de décisions se prennent avant l'été.
+- **Quand commander** : 15 jours avant, comme d'habitude, mais n'attendez pas la rentrée pour un événement prévu mi-septembre : beaucoup de décisions se prennent avant l'été.
 
 ## Novembre et décembre : la période la plus chargée
 
 C'est le pic de l'année. Pots de fin d'année, soirées clients, arbres de Noël des CSE, repas de service, tout se concentre sur quatre semaines, et sur les mêmes soirs : les jeudis et vendredis de la première quinzaine de décembre.
 
-- **Quand commander** : dès que la date est fixée, idéalement en octobre ou début novembre. Les deux semaines de base sont un minimum, pas une recommandation, en décembre.
+- **Quand commander** : dès que la date est fixée, idéalement en octobre ou début novembre. Les 15 jours de base sont un minimum, pas une recommandation, en décembre.
 - **Conseil** : si votre date est flexible, la fin novembre ou le tout début de décembre sont souvent plus simples à organiser.
 
 **Le tableau récapitulatif**
 
 - **Plateau de fromages, toute l'année** : 48 h avant.
-- **Événement d'entreprise, période calme** : deux semaines avant.
+- **Événement d'entreprise, période calme** : 15 jours avant.
 - **Vœux de janvier** : avant les congés de fin d'année.
 - **Événement de juin** : trois à quatre semaines avant.
 - **Événement de décembre** : dès que la date est fixée, idéalement en octobre ou début novembre.

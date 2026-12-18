@@ -85,7 +85,7 @@ Pour les grands événements, du personnel de service peut dresser et réapprovi
 
 ## Demander votre devis
 
-Contactez-nous **deux semaines** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, le lieu, l'effectif, le format et votre budget, et dites-nous que vous souhaitez une touche truffée. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Nos formats sont présentés sur la page [événements](/evenements).
+Contactez-nous **au moins 15 jours** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, le lieu, l'effectif, le format et votre budget, et dites-nous que vous souhaitez une touche truffée. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une facture est établie pour chaque commande. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Nos formats sont présentés sur la page [événements](/evenements).
 `,
 };
 

@@ -60,7 +60,7 @@ La livraison se fait en caisses isothermes, avec installation à l'heure convenu
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, vous le recevez **sous 48 h**, et une **facture** est établie pour chaque commande.
 
-Côté délais, prévoyez **deux semaines** pour un événement d'entreprise et **48 h** pour un plateau. En janvier, période des vœux, beaucoup d'entreprises visent les mêmes dates : anticipez dès que la vôtre est fixée.
+Côté délais, prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 h** pour un plateau. En janvier, période des vœux, beaucoup d'entreprises visent les mêmes dates : anticipez dès que la vôtre est fixée.
 
 ## Votre demande de devis
 

@@ -11,7 +11,7 @@ const article = {
   faq: [
     { q: "Quelle quantité de fromage par personne pour le réveillon du 31 ?", a: "Après un repas de fête, 60 à 80 g par personne suffisent. Si le plateau remplace le plat principal, comptez 150 à 200 g avec du pain et une salade." },
     { q: "Comment faire un plateau du Nouvel An différent de celui de Noël ?", a: "Changez de fil conducteur : un tour d'Europe des fromages, un plateau de fromages de caractère pour les amateurs, ou un plateau léger servi autour de minuit. Évitez de reprendre les mêmes pièces qu'à Noël." },
-    { q: "Quand commander un plateau pour la Saint-Sylvestre ?", a: "Au moins 48 heures à l'avance pour un plateau sur mesure, une semaine pour une grande réception. En période de fêtes, plus tôt est toujours plus sûr." },
+    { q: "Quand commander un plateau pour la Saint-Sylvestre ?", a: "Au moins 48 heures à l'avance pour un plateau sur mesure, au moins 15 jours pour une grande réception. En période de fêtes, plus tôt est toujours plus sûr." },
   ],
   content: `
 Le 31 décembre arrive une semaine à peine après Noël. Les invités ont encore en mémoire le Brie truffé, le Mont d'Or et le Brillat-Savarin du réveillon précédent. Reprendre le même plateau serait dommage : la Saint-Sylvestre se prête à autre chose, avec une soirée plus longue, plus festive, souvent entre amis plutôt qu'en famille. Voici trois façons de faire différent, telles que nous les proposons au comptoir.
@@ -73,7 +73,7 @@ Côté sucré, changez aussi par rapport à Noël : si vous avez servi de la con
 
 ## Commander son plateau du 31
 
-Un plateau sur mesure se commande **au moins 48 heures à l'avance**, et **une semaine** pour une grande réception. En période de fêtes, réservez tôt : certaines pièces, comme les fromages truffés, existent en quantité limitée. Nos formules vont de L'Essentiel (4 à 6 personnes) au Prestige (15 à 25), avec pain, fruits secs et confitures inclus.
+Un plateau sur mesure se commande **au moins 48 heures à l'avance**, et **au moins 15 jours** pour une grande réception. En période de fêtes, réservez tôt : certaines pièces, comme les fromages truffés, existent en quantité limitée. Nos formules vont de L'Essentiel (4 à 6 personnes) au Prestige (15 à 25), avec pain, fruits secs et confitures inclus.
 
 Passez nous voir à la boutique de Pontault-Combault, 32 avenue Charles Rouxel, ou écrivez-nous via le [formulaire de contact](/contact) en précisant le nombre de convives, l'idée qui vous tente et les fromages déjà servis à Noël. Nous pouvons aussi vous [livrer](/livraison) en emballage isotherme, selon votre adresse et les créneaux disponibles.
 

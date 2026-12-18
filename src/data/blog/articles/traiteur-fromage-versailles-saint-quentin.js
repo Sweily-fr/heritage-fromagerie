@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises des Yvelines ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour Versailles et Saint-Quentin-en-Yvelines, nous chiffrons la livraison selon l'adresse, l'horaire et le format." },
     { q: "Peut-on avoir un buffet de fromages pour un séminaire de 150 personnes ?", a: "Oui, notre buffet de fromages s'adresse à 30 à 300 convives. Nous adaptons le nombre de points de service et la sélection à votre programme." },
-    { q: "Quel délai pour un événement d'entreprise ?", a: "Deux semaines. Pour un lieu éloigné de notre boutique, plus tôt vous nous contactez, plus l'organisation est simple." },
+    { q: "Quel délai pour un événement d'entreprise ?", a: "Au moins 15 jours. Pour un lieu éloigné de notre boutique, plus tôt vous nous contactez, plus l'organisation est simple." },
   ],
   content: `
 Vous préparez un séminaire à Saint-Quentin-en-Yvelines, une soirée de fin de projet sur un site de R&D, ou une réception dans un lieu de caractère à Versailles. Le traiteur est réservé, mais il manque quelque chose : un vrai moment fromager, avec des fromages choisis et affinés par un artisan, pas une assiette de cubes sous film.
@@ -63,7 +63,7 @@ Les étiquettes indiquent le nom, le lait et la mention lait cru. Signalez-nous 
 
 ## Demander votre devis pour les Yvelines
 
-Comptez à titre indicatif **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition et le devis arrivent **sous 48 heures**. Pour un événement d'entreprise, le délai est de **deux semaines** ; pour un lieu éloigné de notre boutique, nous vous conseillons de nous contacter dès que la date est fixée. Une **facture** est établie pour chaque commande.
+Comptez à titre indicatif **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition et le devis arrivent **sous 48 heures**. Pour un événement d'entreprise, le délai est de **au moins 15 jours** ; pour un lieu éloigné de notre boutique, nous vous conseillons de nous contacter dès que la date est fixée. Une **facture** est établie pour chaque commande.
 
 Pour les grands événements, du **personnel de service** pour dresser et réapprovisionner peut être envisagé : à évoquer lors de la demande.
 

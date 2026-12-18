@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Peut-on servir du fromage à la pause du matin d'un séminaire ?", a: "Oui, en petite quantité et avec des fromages doux : une pâte pressée jeune, un chèvre frais, un fromage blanc. Comptez 20 à 30 g par personne en complément des viennoiseries." },
     { q: "Quelle quantité de fromage prévoir pour le déjeuner d'un séminaire ?", a: "Si le fromage est servi en fin de repas après un plat, 80 à 100 g par personne. S'il constitue le cœur du déjeuner avec pain et salades, 150 à 200 g." },
-    { q: "Combien de temps à l'avance commander pour un séminaire ?", a: "Prévoyez deux semaines pour un événement d'entreprise. Nous vous envoyons une proposition et un devis gratuit sous 48 h." },
+    { q: "Combien de temps à l'avance commander pour un séminaire ?", a: "Prévoyez 15 jours pour un événement d'entreprise. Nous vous envoyons une proposition et un devis gratuit sous 48 h." },
     { q: "Peut-on recevoir une seule livraison pour toute la journée ?", a: "C'est possible si le lieu dispose d'un réfrigérateur suffisant pour conserver ce qui sera servi l'après-midi et le soir. Sinon, parlons-en lors du devis : la livraison aux entreprises en Île-de-France se fait sur devis." },
   ],
   content: `
@@ -88,7 +88,7 @@ Avant de passer commande, posez ces questions au responsable du lieu :
 
 Pour vous faire une proposition adaptée, nous avons besoin de quelques informations : la date, l'adresse du lieu, le nombre de participants, les moments où vous souhaitez du fromage et votre budget indicatif. À titre de repère, comptez **9 à 15 € par personne** et par prestation selon la sélection et le format.
 
-Nous livrons les entreprises dans toute l'Île-de-France, sur devis, en caisses isothermes. Le devis est gratuit et vous recevez notre proposition sous 48 h. Prévoyez deux semaines d'anticipation. Une facture est établie pour chaque commande. Vous pouvez nous écrire depuis la page [contact](/contact) ou nous appeler au 06 83 23 63 94. Pour une vue d'ensemble de nos formats, consultez notre présentation du [traiteur fromager pour entreprises](/blog/traiteur-fromager-entreprises-ile-de-france).
+Nous livrons les entreprises dans toute l'Île-de-France, sur devis, en caisses isothermes. Le devis est gratuit et vous recevez notre proposition sous 48 h. Prévoyez 15 jours d'anticipation. Une facture est établie pour chaque commande. Vous pouvez nous écrire depuis la page [contact](/contact) ou nous appeler au 06 83 23 63 94. Pour une vue d'ensemble de nos formats, consultez notre présentation du [traiteur fromager pour entreprises](/blog/traiteur-fromager-entreprises-ile-de-france).
 `,
 };
 

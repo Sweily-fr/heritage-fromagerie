@@ -6,7 +6,7 @@ const article = {
     "Lait cru, affinages longs, saumure secrète, grottes de grès : Appenzeller, Gruyère AOP, Kaltbach, Tête de Moine, Vacherin, Raclette du Valais et Etivaz.",
   date: "2026-08-15",
   category: "Nos fromages",
-  cover: { src: "/images/produits/fromages/tete-de-moine.jpg", alt: "Une Tête de Moine sur sa girolle, prête à être coupée en rosettes" },
+  cover: { src: "/images/produits/fromages/tete-de-moine.jpg", alt: "Une Tête de Moine entière dans son emballage" },
   tags: ["fromage suisse", "Appenzeller", "Kaltbach", "Tête de Moine", "Gruyère", "Etivaz"],
   faq: [
     { q: "Pourquoi les fromages suisses n'ont-ils pas de trous ?", a: "Seul l'Emmental a de grands trous, dus à une bactérie propionique. Le Gruyère, l'Appenzeller ou la Tête de Moine n'en ont pas ou très peu. L'image du « fromage suisse à trous » vient de l'Emmental." },
@@ -41,7 +41,7 @@ Nous en proposons trois : le [Kaltbach](/fromages/kaltbach) classique, le [Kaltb
 
 La [Tête de Moine](/fromages/tete-de-moine) vient de l'abbaye de Bellelay, dans le Jura bernois, où les moines la fabriquaient déjà au XIIe siècle. Petit cylindre de 800 g environ, à pâte mi-dure, elle ne se coupe pas : elle se **racle** avec une girolle, qui produit des rosettes fines comme des pétales. L'astuce n'est pas seulement esthétique : l'aération de la rosette libère des arômes qu'une tranche épaisse garde pour elle.
 
-C'est le fromage de l'effet sur un plateau. Nous prêtons la girolle pour vos réceptions, demandez-le.
+C'est le fromage de l'effet sur un plateau.
 
 ## Le Vacherin suisse
 

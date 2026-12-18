@@ -11,8 +11,8 @@ const article = {
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
     { q: "Pourquoi réserver si tôt un traiteur pour juin ?", a: "Parce que les événements d'entreprise se concentrent sur quelques semaines, et souvent sur les mêmes jeudis et vendredis. Réserver tôt garantit votre date et laisse le temps d'affiner la sélection." },
-    { q: "Quel délai minimum pour un événement d'entreprise ?", a: "Deux semaines pour un événement d'entreprise, 48 heures pour un plateau. Ce sont des minimums : en mai et juin, mieux vaut s'y prendre bien avant." },
-    { q: "Peut-on réserver une date sans connaître l'effectif exact ?", a: "Oui. Donnez-nous une fourchette au moment de la demande ; l'effectif définitif se confirme plus tard, au plus tard deux semaines avant l'événement." },
+    { q: "Quel délai minimum pour un événement d'entreprise ?", a: "Au moins 15 jours pour un événement d'entreprise, 48 heures pour un plateau. Ce sont des minimums : en mai et juin, mieux vaut s'y prendre bien avant." },
+    { q: "Peut-on réserver une date sans connaître l'effectif exact ?", a: "Oui. Donnez-nous une fourchette au moment de la demande ; l'effectif définitif se confirme plus tard, au plus tard 15 jours avant l'événement." },
   ],
   content: `
 Fin mars. Le premier trimestre se clôt, les équipes regardent déjà vers les beaux jours. Dans la plupart des entreprises, la période qui s'ouvre est la plus chargée de l'année en événements : séminaires de printemps, fêtes du personnel, pots de fin d'année scolaire, clôtures de semestre, départs en vacances. Et toutes ces dates tombent à peu près en même temps.
@@ -31,7 +31,7 @@ Chaque entreprise a son rythme, mais on retrouve à peu près toujours le même 
 
 ## Pourquoi réserver maintenant
 
-Notre délai pour un événement d'entreprise est de **deux semaines**. Ce n'est pas ce délai qui pose problème. Ce qui pose problème, c'est la concentration des demandes.
+Notre délai pour un événement d'entreprise est de **au moins 15 jours**. Ce n'est pas ce délai qui pose problème. Ce qui pose problème, c'est la concentration des demandes.
 
 - **Les dates se chevauchent** : plusieurs entreprises veulent le même jeudi de juin, à la même heure.
 - **Les pièces montées se préparent sur place** : chaque pièce montée est montée par nos fromagers le jour J, puis livrée, installée et reprise après l'événement. Le nombre que l'on peut assurer un même soir n'est pas illimité.

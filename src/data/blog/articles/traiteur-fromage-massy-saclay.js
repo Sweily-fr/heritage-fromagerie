@@ -60,7 +60,7 @@ Pour une découverte réussie, une sélection pédagogique fonctionne bien : un 
 
 Les campus et parcs d'activités du secteur sont étendus. Pour une livraison sans accroc, indiquez-nous le bâtiment exact, l'accès pour un véhicule, le contact sur place et l'heure réelle de la pause ou du cocktail. Nos fromages sont montés en boutique le jour J par nos fromagers, livrés en caisses isothermes et installés à l'heure convenue. La livraison vers Massy et le plateau de Saclay est chiffrée sur devis.
 
-Côté calendrier, comptez **deux semaines** pour un événement avec buffet ou pièce montée, et **48 h** pour un plateau. Les colloques se préparent souvent des mois à l'avance : dès que la date et l'effectif sont fixés, nous pouvons établir le devis.
+Côté calendrier, comptez **au moins 15 jours** pour un événement avec buffet ou pièce montée, et **48 h** pour un plateau. Les colloques se préparent souvent des mois à l'avance : dès que la date et l'effectif sont fixés, nous pouvons établir le devis.
 
 ## Demander votre devis
 

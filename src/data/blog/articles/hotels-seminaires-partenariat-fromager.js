@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Travaillez-vous avec des hôtels et des lieux de séminaires ?", a: "Oui, nous étudions chaque demande. Nous pouvons préparer des plateaux, des buffets ou des pièces montées de fromages pour les clients entreprises d'un lieu, avec livraison dans toute l'Île-de-France sur devis." },
     { q: "Peut-on mettre en place des commandes régulières ?", a: "C'est possible à étudier ensemble : parlez-nous de votre volume, de vos formats et de votre calendrier, et nous vous ferons une proposition sur devis." },
-    { q: "Quel délai pour une commande ?", a: "48 h pour un plateau, deux semaines pour un événement d'entreprise. Pour un lieu qui reçoit régulièrement, nous calons ensemble une organisation qui tient compte de vos plannings." },
+    { q: "Quel délai pour une commande ?", a: "48 h pour un plateau, 15 jours pour un événement d'entreprise. Pour un lieu qui reçoit régulièrement, nous calons ensemble une organisation qui tient compte de vos plannings." },
   ],
   content: `
 Vous dirigez un hôtel, un domaine de séminaires, un château ou un centre de congrès en Île-de-France. Vos clients entreprises réservent des salles, des chambres, des déjeuners. Et de plus en plus souvent, ils demandent « quelque chose en plus » : une pause originale, un cocktail de fin de journée qui marque, une touche locale. Votre cuisine fait déjà beaucoup. Un fromager partenaire peut prendre en charge ce moment-là, sans alourdir votre organisation.

@@ -92,7 +92,7 @@ Le 17e touche Levallois-Perret, Neuilly-sur-Seine et Clichy, où l'on trouve ég
 
 ## Votre demande de devis
 
-Indiquez-nous la date, l'horaire, l'adresse précise, la procédure d'accès à l'immeuble, le nombre d'invités, le format et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **deux semaines** pour un événement.
+Indiquez-nous la date, l'horaire, l'adresse précise, la procédure d'accès à l'immeuble, le nombre d'invités, le format et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **au moins 15 jours** pour un événement.
 
 Vous recevez une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
 `,

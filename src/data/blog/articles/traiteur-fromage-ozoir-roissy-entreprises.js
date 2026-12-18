@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Peut-on retirer la commande en boutique plutôt que se faire livrer ?", a: "Oui, les plateaux et plateaux XXL peuvent être retirés à la boutique, 32 avenue Charles Rouxel à Pontault-Combault. C'est souvent la solution la plus souple pour les entreprises des communes voisines." },
     { q: "Travaillez-vous avec les mairies et les associations ?", a: "Oui, nous préparons des devis pour les entreprises, les collectivités et les associations, et une facture est établie pour chaque commande." },
-    { q: "Quel délai pour un buffet à Ozoir ou Roissy ?", a: "Comptez 48 heures pour un plateau et deux semaines pour un événement d'entreprise. La proximité ne change pas le temps de préparation des fromages." },
+    { q: "Quel délai pour un buffet à Ozoir ou Roissy ?", a: "Comptez 48 heures pour un plateau et 15 jours pour un événement d'entreprise. La proximité ne change pas le temps de préparation des fromages." },
   ],
   content: `
 Votre entreprise est installée à Ozoir-la-Ferrière ou à Roissy-en-Brie. Vous êtes à quelques minutes de notre boutique, et c'est un vrai avantage quand on organise un événement : on peut passer goûter, discuter de la sélection en face à face, retirer soi-même un plateau en fin de journée. Nos clients particuliers de ces deux communes nous connaissent déjà ; cet article s'adresse cette fois aux chefs d'entreprise, aux responsables de services municipaux, aux présidents d'associations et à tous ceux qui organisent un moment collectif.
@@ -77,7 +77,7 @@ Pour les vœux et les cérémonies officielles, la pièce montée apporte la tou
 
 ## Préparer votre événement avec nous
 
-Comptez **48 heures** pour un plateau et **deux semaines** pour un événement d'entreprise. Le plus simple : passez nous voir en boutique, au 32 avenue Charles Rouxel à Pontault-Combault, ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi écrire depuis la page [contact](/contact) en précisant la date, le lieu, l'effectif, le format et votre budget. Proposition et devis sous 48 h.
+Comptez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. Le plus simple : passez nous voir en boutique, au 32 avenue Charles Rouxel à Pontault-Combault, ou appelez-nous au **06 83 23 63 94**. Vous pouvez aussi écrire depuis la page [contact](/contact) en précisant la date, le lieu, l'effectif, le format et votre budget. Proposition et devis sous 48 h.
 
 Si vous êtes déjà client à titre personnel, vous connaissez nos articles pour les habitants d'[Ozoir-la-Ferrière](/blog/fromagerie-ozoir-la-ferriere) et de [Roissy-en-Brie](/blog/fromagerie-roissy-en-brie). Tous nos formats pour les entreprises sont sur la page [événements](/evenements).
 `,

@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous à Fontainebleau et dans les communes voisines ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis, y compris Fontainebleau, Avon et les villages de la forêt. Précisez l'adresse exacte et l'accès au lieu." },
     { q: "Peut-on servir le buffet en extérieur lors d'un séminaire au vert ?", a: "Oui, à condition de l'installer à l'ombre, à l'abri du vent, et de limiter la durée d'exposition. Nos fromages tiennent deux à trois heures en salle tempérée, moins en plein air par temps chaud." },
-    { q: "Quel délai pour un séminaire d'entreprise ?", a: "Comptez deux semaines pour un événement d'entreprise. La proposition et le devis gratuit vous parviennent sous 48 h après notre échange." },
+    { q: "Quel délai pour un séminaire d'entreprise ?", a: "Comptez 15 jours pour un événement d'entreprise. La proposition et le devis gratuit vous parviennent sous 48 h après notre échange." },
   ],
   content: `
 Fontainebleau a tout pour accueillir un séminaire : un château classé, une forêt immense qui commence au bout des rues, des hôtels et des domaines habitués à recevoir des groupes, et des établissements d'enseignement supérieur qui font venir des visiteurs du monde entier. Si vous organisez une journée de travail, une soirée de clôture ou une réception dans le secteur, la question de la restauration se pose vite, surtout quand le lieu choisi est un peu à l'écart.
@@ -71,7 +71,7 @@ Nos fromages voyagent en **caisses isothermes avec packs réfrigérants** et son
 
 ## Demander votre devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. La livraison à Fontainebleau et alentour est chiffrée **sur devis**. Prévoyez **deux semaines** d'avance pour un événement d'entreprise. Une **facture** est établie pour chaque commande.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. La livraison à Fontainebleau et alentour est chiffrée **sur devis**. Prévoyez **au moins 15 jours** d'avance pour un événement d'entreprise. Une **facture** est établie pour chaque commande.
 
 Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** avec la date, le nom et l'adresse du lieu, l'effectif, le programme de la journée et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Nos formules sont détaillées sur la page [événements](/evenements).
 `,

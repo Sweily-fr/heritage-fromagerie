@@ -13,7 +13,7 @@ const article = {
     { q: "En combien de temps recevez-vous un devis ?", a: "Nous envoyons une proposition et un devis gratuit sous 48 h après réception d'un brief complet." },
     { q: "Pouvez-vous intervenir en complément d'un autre traiteur ?", a: "Oui, c'est même un cas fréquent : le fromage forme un pôle à part dans l'événement. Indiquez-nous simplement l'horaire de passage des autres prestataires." },
     { q: "Établissez-vous une facture ?", a: "Oui, une facture est établie pour chaque commande. Précisez-nous l'entité à facturer, l'agence ou le client final." },
-    { q: "Quel délai minimum pour un événement ?", a: "Environ deux semaines pour un événement d'entreprise, quarante-huit heures pour un plateau. Pour un appel d'offres, nous pouvons chiffrer plus tôt, sur une base estimative." },
+    { q: "Quel délai minimum pour un événement ?", a: "Environ 15 jours pour un événement d'entreprise, quarante-huit heures pour un plateau. Pour un appel d'offres, nous pouvons chiffrer plus tôt, sur une base estimative." },
   ],
   content: `
 Vous êtes chef de projet dans une agence événementielle. Votre client veut « quelque chose autour du terroir » pour sa convention, ou un moment fort pour la soirée de clôture d'un séminaire. Votre traiteur habituel sait tout faire, mais son plateau de fromages ressemble à tous les autres. Vous cherchez un spécialiste capable de livrer une prestation qui se remarque, dans les délais, sans vous créer de travail supplémentaire.
@@ -53,7 +53,7 @@ Une agence ne peut pas se permettre un prestataire qui arrive en retard ou qui l
 
 Nous livrons les entreprises et les agences dans toute l'Île-de-France, sur devis. Pour les grands événements, du personnel de service pour dresser et réapprovisionner le buffet est possible : à évoquer lors de la demande. Le détail de nos prestations est sur la page [services](/services).
 
-Pour les questions de délai : comptez environ **deux semaines** pour un événement d'entreprise, **48 heures** pour un plateau. Pour une réponse à appel d'offres, nous pouvons chiffrer plus tôt sur une base estimative, puis ajuster quand l'effectif est arrêté.
+Pour les questions de délai : comptez au moins **15 jours** pour un événement d'entreprise, **48 heures** pour un plateau. Pour une réponse à appel d'offres, nous pouvons chiffrer plus tôt sur une base estimative, puis ajuster quand l'effectif est arrêté.
 
 ## La facture et le cadre commercial
 

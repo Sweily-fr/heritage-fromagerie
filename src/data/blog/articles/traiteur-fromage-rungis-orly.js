@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Rungis et d'Orly ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, selon l'adresse, l'horaire et les conditions d'accès au site." },
     { q: "Peut-on organiser un moment fromager pour une équipe de nuit ?", a: "Oui, en choisissant un format qui se conserve au froid jusqu'au moment voulu, comme nos plateaux livrés prêts à servir. Décrivez-nous vos horaires lors de la demande de devis, nous étudions chaque situation." },
-    { q: "Quel délai pour commander ?", a: "48 h pour un plateau, deux semaines pour un événement d'entreprise avec buffet ou pièce montée." },
+    { q: "Quel délai pour commander ?", a: "48 h pour un plateau, 15 jours pour un événement d'entreprise avec buffet ou pièce montée." },
   ],
   content: `
 Autour de Rungis et d'Orly, on ne travaille pas comme dans un quartier de bureaux classique. Entrepôts, plateformes logistiques, métiers de l'aérien, marché de gros, parcs d'activités : une partie des équipes commence avant l'aube, une autre finit tard, et certaines tournent en 3x8. Quand vient le moment de réunir tout le monde pour les vœux, un départ, un record de l'année ou une fin de chantier, la question n'est pas seulement « quoi servir », mais « quand, et comment ».

@@ -91,7 +91,7 @@ Tous les formats sont présentés sur notre page [événements](/evenements).
 
 ## Demander un devis
 
-Comptez **48 h** pour un plateau et **deux semaines** pour un événement d'entreprise plus important. À titre indicatif, **9 à 15 € par personne** selon la sélection. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**, en emballages isothermes, ou vous pouvez retirer votre commande en boutique à Pontault-Combault. Une facture est établie pour chaque commande.
+Comptez **48 h** pour un plateau et **au moins 15 jours** pour un événement d'entreprise plus important. À titre indicatif, **9 à 15 € par personne** selon la sélection. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**, en emballages isothermes, ou vous pouvez retirer votre commande en boutique à Pontault-Combault. Une facture est établie pour chaque commande.
 
 Pour une proposition sous 48 h, écrivez-nous via la page [contact](/contact) avec la date, l'adresse, l'effectif, le format souhaité et votre budget, ou appelez-nous au **06 83 23 63 94**.
 `,

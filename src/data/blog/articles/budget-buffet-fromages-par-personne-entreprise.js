@@ -81,7 +81,7 @@ Pour le détail des quantités et de la logistique le jour J, notre guide du [bu
 
 ## Les délais, qui jouent aussi sur le budget
 
-Commander tard, c'est souvent accepter ce qui reste disponible. Pour un plateau, 48 heures suffisent. Pour un événement d'entreprise, prévoyez **deux semaines** : cela nous laisse le temps de choisir les fromages en cave pour qu'ils soient à point le jour J, plutôt que de compenser par des références plus chères.
+Commander tard, c'est souvent accepter ce qui reste disponible. Pour un plateau, 48 heures suffisent. Pour un événement d'entreprise, prévoyez **au moins 15 jours** : cela nous laisse le temps de choisir les fromages en cave pour qu'ils soient à point le jour J, plutôt que de compenser par des références plus chères.
 
 ## Obtenir votre chiffrage
 

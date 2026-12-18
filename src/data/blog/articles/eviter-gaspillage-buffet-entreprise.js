@@ -88,7 +88,7 @@ Si vous voulez donner, organisez-le **avant** l'événement : contactez une asso
 
 ## Demander votre devis
 
-Pour dimensionner juste, nous avons besoin des bonnes informations. Contactez-nous **deux semaines** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94 avec la date, le lieu, l'effectif attendu (et votre estimation de présents), le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**. À titre indicatif, comptez 9 à 15 € par personne. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Tous nos formats sont présentés sur la page [événements](/evenements).
+Pour dimensionner juste, nous avons besoin des bonnes informations. Contactez-nous **au moins 15 jours** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94 avec la date, le lieu, l'effectif attendu (et votre estimation de présents), le format et votre budget. Vous recevez une proposition et un **devis gratuit sous 48 h**. À titre indicatif, comptez 9 à 15 € par personne. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Tous nos formats sont présentés sur la page [événements](/evenements).
 `,
 };
 

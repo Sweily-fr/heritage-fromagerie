@@ -71,7 +71,7 @@ Autour, un Comté, un chèvre, un brebis et un bleu doux complètent la sélecti
 ## Délais et organisation
 
 - **48 h** pour un plateau, en livraison ou en retrait ;
-- **deux semaines** pour un événement d'entreprise ou une réception ;
+- **au moins 15 jours** pour un événement d'entreprise ou une réception ;
 - en décembre et en juin, prenez contact dès que la date est fixée.
 
 Nous livrons en caisses isothermes et installons à l'heure convenue. Pensez à prévoir un endroit frais si l'événement commence longtemps après la livraison.

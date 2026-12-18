@@ -11,7 +11,7 @@ const article = {
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
     { q: "Le CSE peut-il recevoir une facture pour un buffet de fromages ?", a: "Oui. Nous établissons une facture pour chaque commande, au nom de l'entité que vous nous indiquez au moment du devis." },
-    { q: "Combien de temps à l'avance un CSE doit-il nous contacter ?", a: "Comptez deux semaines pour un événement d'entreprise. Pour un simple plateau, 48 heures suffisent." },
+    { q: "Combien de temps à l'avance un CSE doit-il nous contacter ?", a: "Comptez 15 jours pour un événement d'entreprise. Pour un simple plateau, 48 heures suffisent." },
     { q: "Pouvez-vous adapter la sélection aux salariés qui ne mangent pas certains fromages ?", a: "Oui, à condition de nous signaler les contraintes à l'avance : allergies, lait cru, préférences. Nous composons la sélection en conséquence." },
     { q: "Livrez-vous les sites d'entreprise hors Seine-et-Marne ?", a: "Nous livrons les entreprises dans toute l'Île-de-France, sur devis, selon l'adresse et le format de l'événement." },
   ],
@@ -72,7 +72,7 @@ Une **facture est établie pour chaque commande**, ce qui simplifie la tenue des
 Côté calendrier, retenez deux repères :
 
 - **48 heures** pour un plateau ;
-- **deux semaines** pour un événement d'entreprise (buffet, pièce montée).
+- **au moins 15 jours** pour un événement d'entreprise (buffet, pièce montée).
 
 Le jour J, nos fromagers montent les plateaux en boutique avec des fromages sortis de cave à point, puis nous livrons en caisses isothermes et installons à l'heure convenue. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**. Pour un CSE de Seine-et-Marne, du Val-de-Marne ou de l'Est parisien, nous sommes à proximité immédiate.
 
@@ -84,7 +84,7 @@ Côté sélection, nous construisons généralement autour de quelques valeurs s
 - Sondage envoyé trois semaines avant
 - Effectif estimé (prévoir 10 % de marge sur les inscrits)
 - Contraintes alimentaires recueillies
-- Demande de devis envoyée au moins deux semaines avant
+- Demande de devis envoyée au moins 15 jours avant
 - Devis validé en réunion de CSE
 - Salle, tables, nappes et boissons prévues de votre côté
 - Personne référente sur place pour accueillir la livraison

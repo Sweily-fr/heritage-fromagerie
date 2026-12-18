@@ -78,7 +78,7 @@ La soirée fromagère s'intègre dans un programme plus large. Pour les pauses e
 
 ## Préparer votre demande
 
-Pour un séminaire résidentiel, prévoyez **deux semaines** d'anticipation, davantage si le lieu impose ses propres délais. Envoyez-nous le nom et l'adresse du lieu, les dates, le nombre de participants, le format de soirée envisagé, les conditions du lieu et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection.
+Pour un séminaire résidentiel, prévoyez **au moins 15 jours** d'anticipation, davantage si le lieu impose ses propres délais. Envoyez-nous le nom et l'adresse du lieu, les dates, le nombre de participants, le format de soirée envisagé, les conditions du lieu et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection.
 
 Nous livrons en caisses isothermes et installons à l'heure convenue, sur devis. Vous recevez une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94. Nos formats sont présentés sur la page [événements](/evenements).
 `,

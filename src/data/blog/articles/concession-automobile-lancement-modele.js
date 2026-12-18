@@ -72,7 +72,7 @@ D'autres idées pour les journées ouvertes au public se trouvent dans notre art
 
 ## Le calendrier à respecter
 
-Les lancements de modèles suivent souvent un calendrier national, connu des semaines à l'avance. Profitez-en : contactez-nous **au moins deux semaines** avant la date. Le samedi fait partie de nos jours de livraison habituels ; pour un autre jour, précisez-le dans votre demande.
+Les lancements de modèles suivent souvent un calendrier national, connu des semaines à l'avance. Profitez-en : contactez-nous **au moins 15 jours** avant la date. Le samedi fait partie de nos jours de livraison habituels ; pour un autre jour, précisez-le dans votre demande.
 
 Le jour J, nos fromagers montent les plateaux en boutique avec des fromages sortis de cave à point, puis nous livrons en caisses isothermes et installons à l'heure convenue. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Une facture est établie pour chaque commande, au nom de la concession.
 

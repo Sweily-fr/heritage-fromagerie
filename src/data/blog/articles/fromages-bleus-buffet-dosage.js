@@ -83,7 +83,7 @@ Côté boissons, les vins doux et liquoreux sont les accords classiques des bleu
 
 Le bon dosage dépend de votre public, de l'horaire et du format. C'est ce que nous calons avec vous lors de la demande. Pour la pièce montée (20 à 100 convives) ou le buffet de fromages (30 à 300 convives), nous composons la sélection, étiquettes comprises, et nous l'installons sur place. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**.
 
-À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Comptez **deux semaines** pour un événement d'entreprise. Écrivez-nous depuis la page [contact](/contact) avec la date, le lieu, l'effectif, le format et votre budget, ou appelez le **06 83 23 63 94**. Devis gratuit sous 48 h.
+À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Comptez **au moins 15 jours** pour un événement d'entreprise. Écrivez-nous depuis la page [contact](/contact) avec la date, le lieu, l'effectif, le format et votre budget, ou appelez le **06 83 23 63 94**. Devis gratuit sous 48 h.
 `,
 };
 

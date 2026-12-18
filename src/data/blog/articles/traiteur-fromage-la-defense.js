@@ -13,7 +13,7 @@ const article = {
     { q: "Livrez-vous un buffet de fromages dans une tour de La Défense ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour La Défense, nous calons avec vous l'accès livraison, le contrôle d'accueil et l'heure d'installation au moment du devis." },
     { q: "Quelles informations donner pour une livraison dans une tour ?", a: "L'adresse exacte de livraison (souvent différente de l'adresse postale), le nom et le téléphone de la personne qui réceptionne, l'étage, les consignes de badge et l'heure à laquelle la salle est accessible." },
     { q: "Combien coûte un buffet de fromages pour un cocktail d'entreprise ?", a: "À titre indicatif, 9 à 15 € par personne selon la sélection et le format. La livraison est chiffrée dans le devis, gratuit et envoyé sous 48 h." },
-    { q: "Combien de temps à l'avance faut-il commander ?", a: "Comptez deux semaines pour un événement d'entreprise, et 48 h pour un simple plateau. Pour une tour, plus tôt vous prévenez, plus simple est l'organisation des accès." },
+    { q: "Combien de temps à l'avance faut-il commander ?", a: "Comptez 15 jours pour un événement d'entreprise, et 48 h pour un simple plateau. Pour une tour, plus tôt vous prévenez, plus simple est l'organisation des accès." },
   ],
   content: `
 Vous travaillez dans l'une des tours de La Défense et vous devez organiser le cocktail de la prochaine réunion d'équipe, la réception d'un client ou le pot de lancement d'un projet. Le traiteur habituel de l'immeuble ne vous convient pas, ou vous voulez simplement autre chose que les mini-wraps et les verrines. Un buffet de fromages artisanal change l'ambiance. Encore faut-il qu'il arrive au bon étage, à l'heure, et en bon état.

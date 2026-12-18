@@ -77,7 +77,7 @@ Au Pays basque, le brebis se mange traditionnellement avec de la **confiture de 
 
 Pour un buffet ou une pièce montée, dites-nous si vous souhaitez une place particulière pour les brebis : nous composons la sélection en fonction. Nos formules vont du plateau sur mesure (4 à 25 personnes) au buffet de fromages (30 à 300 convives), en passant par la pièce montée (20 à 100 convives).
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **deux semaines** d'avance pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**, et une **facture** est établie pour chaque commande.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **au moins 15 jours** d'avance pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**, et une **facture** est établie pour chaque commande.
 
 Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, lieu, effectif, format et budget.
 `,

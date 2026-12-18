@@ -59,7 +59,7 @@ Lorsqu'une entreprise nous signale des invités végétariens stricts, voici not
 3. **Nous vous disons ce qui est confirmé**, et ce qui ne l'est pas. Si un doute subsiste, le fromage n'est pas présenté comme adapté.
 4. **Nous étiquetons en conséquence** sur le buffet, avec une mention claire sur les fromages confirmés.
 
-Cette vérification prend un peu de temps : c'est une raison de plus pour respecter le délai de deux semaines que nous conseillons pour un événement d'entreprise.
+Cette vérification prend un peu de temps : c'est une raison de plus pour respecter le délai de 15 jours que nous conseillons pour un événement d'entreprise.
 
 ## Organiser le buffet pour qu'il soit lisible
 

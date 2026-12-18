@@ -80,7 +80,7 @@ Le matin même, sortez les fromages **une heure avant** si possible, ou au moins
 
 ## Demander votre devis
 
-Pour un plateau, comptez **48 h** de délai ; pour un événement d'entreprise plus complet, **deux semaines**. Nous établissons un **devis gratuit sous 48 h** et une **facture** pour chaque commande. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**.
+Pour un plateau, comptez **48 h** de délai ; pour un événement d'entreprise plus complet, **au moins 15 jours**. Nous établissons un **devis gratuit sous 48 h** et une **facture** pour chaque commande. Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**.
 
 Écrivez-nous depuis la page [contact](/contact) en précisant la date, l'heure du petit-déjeuner, l'adresse, le nombre d'invités et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Retrouvez tous nos formats sur la page [événements](/evenements).
 `,

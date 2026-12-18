@@ -80,7 +80,7 @@ Pour les entreprises plus au sud, vers le marché international et l'aéroport, 
 
 Pour un événement à Ivry ou à Vitry, envoyez-nous la date, l'horaire, l'adresse et les conditions d'accès au site, le nombre de personnes, le format souhaité et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format.
 
-Vous recevez une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. Prévoyez **deux semaines** pour un événement, **48 heures** pour un plateau. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
+Vous recevez une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** pour un événement, **48 heures** pour un plateau. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
 `,
 };
 

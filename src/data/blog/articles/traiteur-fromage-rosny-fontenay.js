@@ -67,7 +67,7 @@ Nous montons le buffet en boutique le jour J, le transportons en caisses isother
 
 ## Budget et délais
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une **facture** est établie pour chaque commande, ce qui facilite le travail de vos services achats. Prévoyez **48 heures** pour un plateau et **deux semaines** pour un événement d'entreprise.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une **facture** est établie pour chaque commande, ce qui facilite le travail de vos services achats. Prévoyez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise.
 
 Si vos bureaux sont un peu plus à l'ouest, voyez notre article sur les [événements d'entreprise à Vincennes et Montreuil](/blog/traiteur-fromage-vincennes-montreuil) ; plus au sud-est, celui consacré à [Champigny-sur-Marne](/blog/traiteur-fromage-champigny-entreprises).
 

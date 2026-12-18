@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous Lésigny et Férolles-Attilly ?", a: "Oui, ces deux communes sont dans notre secteur de proximité. Pour les entreprises, la livraison est chiffrée sur devis selon le lieu et l'horaire." },
     { q: "Pouvez-vous livrer dans un golf ou un domaine qui accueille notre séminaire ?", a: "Oui, à condition de nous préciser l'accès, le contact sur place et l'heure du service. Vérifiez aussi auprès du lieu qu'il accepte un prestataire extérieur." },
-    { q: "Quel délai pour commander ?", a: "Deux semaines pour un buffet ou une pièce montée d'entreprise, 48 h pour un plateau." },
+    { q: "Quel délai pour commander ?", a: "Au moins 15 jours pour un buffet ou une pièce montée d'entreprise, 48 h pour un plateau." },
   ],
   content: `
 Lésigny et Férolles-Attilly ont un visage à part dans notre secteur. Ce ne sont pas des quartiers de bureaux, mais des communes résidentielles et rurales au sud de Pontault-Combault, entre bois, champs de la Brie et Francilienne. On y trouve pourtant une vraie vie professionnelle : sièges et établissements installés au calme, PME, artisans, exploitations agricoles, et surtout des lieux qui accueillent des séminaires et des réceptions d'entreprise, golfs, domaines et salles de caractère.

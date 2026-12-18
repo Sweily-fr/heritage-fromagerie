@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Que contient un plateau XXL ?", a: "Une sélection de fromages de plusieurs familles, prêts à servir, avec des accompagnements sucrés et salés. La composition exacte dépend de la saison et de vos préférences." },
     { q: "Peut-on retirer un plateau XXL en boutique ?", a: "Oui. Les plateaux XXL se retirent en boutique à Pontault-Combault ou se livrent. Pour les entreprises, la livraison se fait dans toute l'Île-de-France, sur devis." },
-    { q: "Combien de temps à l'avance commander un plateau XXL ?", a: "48 heures à l'avance pour un plateau. Si plusieurs plateaux s'inscrivent dans un événement plus large, prévoyez deux semaines." },
+    { q: "Combien de temps à l'avance commander un plateau XXL ?", a: "48 heures à l'avance pour un plateau. Si plusieurs plateaux s'inscrivent dans un événement plus large, prévoyez 15 jours." },
   ],
   content: `
 Il y a des moments où l'entreprise n'a besoin ni d'un traiteur complet, ni d'une installation sur place, ni d'un devis de trois pages. Juste de quelque chose de bon, posé sur la table, qui nourrit une équipe sans que personne n'ait à couper, dresser ou ranger. C'est exactement le rôle de nos **plateaux XXL**.

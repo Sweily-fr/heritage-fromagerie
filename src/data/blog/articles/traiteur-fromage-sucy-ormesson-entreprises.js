@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Peut-on retirer la commande en boutique depuis Sucy-en-Brie ?", a: "Oui, les plateaux XXL (10, 20 ou 40 personnes) peuvent être retirés à la boutique de Pontault-Combault, prêts à servir. Pour les buffets et pièces montées, nous livrons et installons sur place." },
     { q: "Livrez-vous les entreprises de Sucy, Ormesson et Noiseau ?", a: "Oui. Ces communes font partie de notre secteur proche. Comme pour toute l'Île-de-France, la livraison aux entreprises se fait sur devis." },
-    { q: "Quel délai pour une commande d'entreprise ?", a: "48 h pour un plateau, deux semaines pour un événement d'entreprise. Proposition et devis gratuit sous 48 h." },
+    { q: "Quel délai pour une commande d'entreprise ?", a: "48 h pour un plateau, 15 jours pour un événement d'entreprise. Proposition et devis gratuit sous 48 h." },
   ],
   content: `
 Vous dirigez une PME à Sucy-en-Brie, un cabinet médical à Ormesson-sur-Marne, une agence à Noiseau, ou vous organisez les événements d'une association du secteur. Le pot de départ d'une collègue approche, ou les vœux, ou l'assemblée générale. Vous cherchez quelque chose de mieux qu'un plateau de supermarché, sans faire venir un traiteur parisien pour trente personnes.
@@ -73,7 +73,7 @@ Côté pain, prévoyez une baguette pour cinq à six personnes en apéritif.
 
 ## Demander votre devis
 
-Pour un plateau, contactez-nous 48 h à l'avance. Pour un événement d'entreprise, **deux semaines**. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'adresse, l'effectif, le format et votre budget, et précisez si vous préférez le retrait en boutique ou la livraison. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. Tous nos formats sont présentés sur la page [événements](/evenements).
+Pour un plateau, contactez-nous 48 h à l'avance. Pour un événement d'entreprise, **au moins 15 jours**. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'adresse, l'effectif, le format et votre budget, et précisez si vous préférez le retrait en boutique ou la livraison. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. Tous nos formats sont présentés sur la page [événements](/evenements).
 `,
 };
 

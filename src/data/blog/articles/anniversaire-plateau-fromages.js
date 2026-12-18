@@ -11,7 +11,7 @@ const article = {
   faq: [
     { q: "Quelle quantité de fromage par personne pour un anniversaire ?", a: "Comptez 80 à 100 g par personne si le fromage arrive après un plat, 150 à 200 g s'il constitue le repas avec du pain et de la charcuterie, et 50 à 60 g pour un simple apéritif." },
     { q: "Peut-on remplacer le gâteau d'anniversaire par une pièce montée de fromages ?", a: "Oui, et cela fonctionne très bien pour les anniversaires d'adultes. La pièce montée de fromages tient le rôle du gâteau au moment des bougies, et l'on garde un petit dessert à côté pour les amateurs de sucré." },
-    { q: "Combien de temps à l'avance commander un plateau d'anniversaire ?", a: "Pour un plateau, 48 heures suffisent. Pour une pièce montée ou un buffet pour une grande tablée, prévenez-nous au moins une semaine avant." },
+    { q: "Combien de temps à l'avance commander un plateau d'anniversaire ?", a: "Pour un plateau, 48 heures suffisent. Pour une pièce montée ou un buffet pour une grande tablée, prévenez-nous au moins 15 jours avant." },
   ],
   content: `
 Un anniversaire, c'est rarement un dîner à quatre. On reçoit la famille, les amis, parfois les collègues, et il faut nourrir tout le monde sans passer la journée en cuisine. Le fromage règle beaucoup de problèmes : il se prépare à l'avance, il plaît à presque tous les âges et il fait une très belle table. Voici comment nous conseillons les clients qui viennent préparer un anniversaire à la boutique de Pontault-Combault.
@@ -85,7 +85,7 @@ Si vous préférez ne vous occuper de rien, nous composons des plateaux sur mesu
 - **Le Raffiné**, pour 8 à 12 personnes ;
 - **Le Prestige**, pour 15 à 25 personnes.
 
-Au-delà, nous travaillons sur mesure, jusqu'à plus de 200 convives. Comptez **48 heures** de délai pour un plateau, et **une semaine** pour une pièce montée ou un grand buffet. Pour un anniversaire avec beaucoup d'invités, nous pouvons aussi prévoir du personnel de service.
+Au-delà, nous travaillons sur mesure, jusqu'à plus de 200 convives. Comptez **48 heures** de délai pour un plateau, et **au moins 15 jours** pour une pièce montée ou un grand buffet. Pour un anniversaire avec beaucoup d'invités, nous pouvons aussi prévoir du personnel de service.
 
 ## Le jour J : timing et température
 

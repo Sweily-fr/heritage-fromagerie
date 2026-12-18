@@ -78,7 +78,7 @@ Pour la salle, vérifiez la présence d'un réfrigérateur et de tables solides 
 
 ## Demander votre devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Pour un événement d'entreprise ou une cérémonie, prévoyez **deux semaines** de délai. Nous livrons dans toute l'Île-de-France, **sur devis**, en caisses isothermes.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Pour un événement d'entreprise ou une cérémonie, prévoyez **au moins 15 jours** de délai. Nous livrons dans toute l'Île-de-France, **sur devis**, en caisses isothermes.
 
 Indiquez-nous la date, l'horaire de fin des discours, le lieu, l'effectif attendu, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez tous nos formats sur la page [événements](/evenements).
 `,

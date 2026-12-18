@@ -72,7 +72,7 @@ Nous livrons en caisses isothermes avec packs réfrigérants et installons à l'
 
 ## Votre devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. La livraison est chiffrée **sur devis**. Prévoyez **deux semaines** pour un événement d'entreprise et **48 heures** pour un plateau. Une **facture** est établie pour chaque commande.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. La livraison est chiffrée **sur devis**. Prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Une **facture** est établie pour chaque commande.
 
 Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : date, adresse, effectif, format, contraintes d'accès et budget. Proposition et **devis gratuit sous 48 h**. Toutes nos formules sont sur la page [événements](/evenements).
 `,

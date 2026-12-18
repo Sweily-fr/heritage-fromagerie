@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises et services de Champigny-sur-Marne ?", a: "Oui. Champigny fait partie de notre secteur de proximité. Pour les entreprises et collectivités, la livraison est chiffrée sur devis selon l'adresse et l'horaire." },
     { q: "Une collectivité ou une association peut-elle commander ?", a: "Oui. Nous établissons un devis gratuit sous 48 h et une facture pour chaque commande." },
-    { q: "Quel délai pour une réception ?", a: "Comptez deux semaines pour un buffet ou une pièce montée, 48 h pour un plateau." },
+    { q: "Quel délai pour une réception ?", a: "Comptez 15 jours pour un buffet ou une pièce montée, 48 h pour un plateau." },
   ],
   content: `
 Champigny-sur-Marne est l'une des plus grandes villes du Val-de-Marne, et son tissu économique ne ressemble pas à celui d'un quartier d'affaires. On y trouve surtout des PME, des artisans du bâtiment et des services, des commerces, des cabinets, des établissements de santé, des écoles et collèges, une mairie et de nombreux services publics, sans oublier un tissu associatif très vivant. Les événements y sont à taille humaine : 15, 40, 80 personnes, rarement 500.

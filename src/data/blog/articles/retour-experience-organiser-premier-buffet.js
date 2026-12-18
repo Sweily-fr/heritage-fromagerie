@@ -84,7 +84,7 @@ Avant le jour J, réglez ces points :
 - **l'accès** décrit : badge, quai, ascenseur, étage ;
 - **l'emplacement du buffet** décidé à l'avance, table dégagée.
 
-Et anticipez le calendrier : **deux semaines** avant pour un événement d'entreprise, **48 h** pour un plateau. Notre [checklist J-7](/blog/checklist-j-7-evenement-entreprise) vous aide à ne rien oublier la dernière semaine.
+Et anticipez le calendrier : **au moins 15 jours** avant pour un événement d'entreprise, **48 h** pour un plateau. Notre [checklist J-7](/blog/checklist-j-7-evenement-entreprise) vous aide à ne rien oublier la dernière semaine.
 
 ## Le bon réflexe : déléguer ce qui peut l'être
 

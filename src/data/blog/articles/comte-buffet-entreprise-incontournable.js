@@ -79,7 +79,7 @@ Notre article sur les [vins pour un buffet d'entreprise](/blog/accords-vins-buff
 
 ## Commander votre buffet
 
-Nous composons buffets (30 à 300 convives), pièces montées (20 à 100), plateaux XXL (10, 20 ou 40 personnes) et plateaux sur mesure, avec le Comté au centre ou en verticale. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délais : 48 heures pour un plateau, deux semaines pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
+Nous composons buffets (30 à 300 convives), pièces montées (20 à 100), plateaux XXL (10, 20 ou 40 personnes) et plateaux sur mesure, avec le Comté au centre ou en verticale. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délais : 48 heures pour un plateau, 15 jours pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
 
 Indiquez la date, le lieu, l'effectif, le format et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94. Tous les formats sont sur la page [événements](/evenements).
 `,

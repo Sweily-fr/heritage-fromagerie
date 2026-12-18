@@ -77,7 +77,7 @@ Le principe du « plein de la semaine » s'y prête bien : en regroupant fromage
 
 ## Pour vos réceptions
 
-Repas de famille, anniversaires, fêtes d'associations : quand on reçoit beaucoup de monde, autant déléguer le fromage. Nous préparons des plateaux sur mesure, de quatre personnes à plus de deux cents convives, et des buffets et pièces montées de fromages pour les [événements](/evenements). Comptez 48h pour un plateau, une semaine pour un grand événement, et demandez-nous un devis gratuit.
+Repas de famille, anniversaires, fêtes d'associations : quand on reçoit beaucoup de monde, autant déléguer le fromage. Nous préparons des plateaux sur mesure, de quatre personnes à plus de deux cents convives, et des buffets et pièces montées de fromages pour les [événements](/evenements). Comptez 48h pour un plateau, au moins 15 jours pour un grand événement, et demandez-nous un devis gratuit.
 
 ## Venir à la boutique
 

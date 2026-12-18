@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Levallois-Perret et Neuilly-sur-Seine ?", a: "Oui. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Indiquez-nous l'adresse précise et les conditions d'accès pour que nous établissions la proposition." },
     { q: "Quel format pour un cocktail de standing de 50 personnes ?", a: "Une pièce montée de fromages (20 à 100 convives) pour le visuel, éventuellement complétée de plateaux, avec une sélection resserrée de fromages d'exception. Le devis est gratuit." },
-    { q: "Combien de temps à l'avance faut-il commander ?", a: "Comptez deux semaines pour un événement d'entreprise. Nous vous envoyons une proposition et un devis sous 48 heures." },
+    { q: "Combien de temps à l'avance faut-il commander ?", a: "Comptez 15 jours pour un événement d'entreprise. Nous vous envoyons une proposition et un devis sous 48 heures." },
   ],
   content: `
 À Levallois-Perret et à Neuilly-sur-Seine, on ne reçoit pas comme ailleurs. Vous organisez peut-être une soirée clients dans les locaux d'un siège social, un cocktail de fin d'année dans un cabinet, ou une réception pour des partenaires dans un salon où chaque détail compte. Le buffet doit être irréprochable, discret, et au niveau de l'image que vous voulez donner.
@@ -68,7 +68,7 @@ Pour une réception importante, vous ne voulez pas que vos équipes passent la s
 
 ## Demander un devis pour Levallois ou Neuilly
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **deux semaines** de délai pour un événement d'entreprise.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** de délai pour un événement d'entreprise.
 
 Pour une demande complète, précisez : la date et l'horaire, l'adresse et les conditions d'accès, l'effectif, le format (cocktail, buffet, pièce montée) et votre budget. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements), et notre article sur le [traiteur fromager pour les entreprises d'Île-de-France](/blog/traiteur-fromager-entreprises-ile-de-france) détaille notre fonctionnement.
 `,

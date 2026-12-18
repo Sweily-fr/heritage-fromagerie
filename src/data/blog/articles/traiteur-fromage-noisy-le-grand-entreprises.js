@@ -70,7 +70,7 @@ Pour le reste de Marne-la-Vallée (Champs-sur-Marne, Noisiel, Torcy et au-delà)
 
 ## Demander votre devis
 
-Envoyez-nous la date, l'adresse, l'effectif, le format (plateau, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Nous vous répondons avec une proposition et un devis gratuit sous 48 h. Comptez deux semaines pour un événement avec buffet ou pièce montée, 48 h pour un plateau. Toutes les formules sont sur la page [événements](/evenements).
+Envoyez-nous la date, l'adresse, l'effectif, le format (plateau, buffet, pièce montée) et votre budget depuis la page [contact](/contact), ou appelez-nous au 06 83 23 63 94. Nous vous répondons avec une proposition et un devis gratuit sous 48 h. Comptez 15 jours pour un événement avec buffet ou pièce montée, 48 h pour un plateau. Toutes les formules sont sur la page [événements](/evenements).
 `,
 };
 

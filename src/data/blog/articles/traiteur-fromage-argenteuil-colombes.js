@@ -11,7 +11,7 @@ const article = {
   about: ["Argenteuil", "Colombes", "Val-d'Oise", "Hauts-de-Seine", "Île-de-France"],
   faq: [
     { q: "Livrez-vous Argenteuil et Colombes depuis Pontault-Combault ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour la boucle nord, le tarif et le créneau dépendent de l'adresse exacte et de l'horaire de l'événement." },
-    { q: "Combien de temps à l'avance faut-il commander ?", a: "Deux semaines pour un buffet ou une pièce montée d'entreprise. Pour un lieu éloigné de notre boutique, plus tôt vous nous contactez, plus il est facile de caler le créneau de livraison." },
+    { q: "Combien de temps à l'avance faut-il commander ?", a: "Au moins 15 jours pour un buffet ou une pièce montée d'entreprise. Pour un lieu éloigné de notre boutique, plus tôt vous nous contactez, plus il est facile de caler le créneau de livraison." },
     { q: "Le présentoir de la pièce montée est-il repris ?", a: "Oui, il est prêté, installé sur place et repris après l'événement. Le créneau de reprise est convenu avec vous lors du devis." },
   ],
   content: `
@@ -36,7 +36,7 @@ Livrer un buffet à quelques minutes de la boutique et le livrer de l'autre côt
 
 D'où quelques règles simples :
 
-- **Contactez-nous tôt.** Nous demandons deux semaines pour un événement d'entreprise ; pour la boucle nord, dès que la date est fixée, c'est mieux. Les créneaux sur les dates chargées (vœux de janvier, fin juin, décembre) partent vite.
+- **Contactez-nous tôt.** Nous demandons 15 jours pour un événement d'entreprise ; pour la boucle nord, dès que la date est fixée, c'est mieux. Les créneaux sur les dates chargées (vœux de janvier, fin juin, décembre) partent vite.
 - **Choisissez un créneau large.** Une livraison entre 14h et 18h pour un événement à 18h30 laisse le temps d'absorber un aléa de circulation. Un créneau serré à 17h45 pour 18h, non.
 - **Prévoyez un froid sur place.** Si le buffet arrive en début d'après-midi, il doit attendre au réfrigérateur. Sortez les fromages une heure avant l'arrivée des invités.
 - **Donnez un contact joignable.** En cas de retard dû au trafic, nous devons pouvoir prévenir quelqu'un.

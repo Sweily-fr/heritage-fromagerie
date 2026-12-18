@@ -11,7 +11,7 @@ const article = {
   about: ["Pontault-Combault", "Île-de-France"],
   faq: [
     { q: "Que veut dire « à point » pour un fromage ?", a: "C'est le moment où un fromage a atteint l'équilibre de texture et de goût recherché. Pour une pâte molle, cela se joue à quelques jours près ; pour une pâte pressée de garde, à quelques semaines." },
-    { q: "Pourquoi commander deux semaines à l'avance pour un événement ?", a: "Pour que nous puissions choisir des fromages qui seront à point le jour J, et non le jour de la commande. Les pâtes molles, en particulier, se planifient." },
+    { q: "Pourquoi commander 15 jours à l'avance pour un événement ?", a: "Pour que nous puissions choisir des fromages qui seront à point le jour J, et non le jour de la commande. Les pâtes molles, en particulier, se planifient." },
     { q: "Un fromage d'événement doit-il être plus ou moins fait qu'à la maison ?", a: "Plutôt un peu moins fait pour les pâtes molles, car il va voyager puis rester deux à trois heures sur un buffet, où il continue de s'assouplir." },
   ],
   content: `
@@ -59,7 +59,7 @@ Pour une pâte pressée, la question est moins critique. Un Comté ou une Tomme 
 
 ## Pourquoi commander tôt, surtout pour les pâtes molles
 
-Nous demandons environ **deux semaines** pour un événement d'entreprise. Ce n'est pas une contrainte administrative. Ce délai nous permet de :
+Nous demandons au moins **15 jours** pour un événement d'entreprise. Ce n'est pas une contrainte administrative. Ce délai nous permet de :
 
 - **réserver les bonnes pièces** : si votre buffet compte trois grands Bries pour 200 personnes, il faut qu'ils soient tous au même stade le jour J ;
 - **anticiper les commandes** auprès de nos fournisseurs pour les fromages qui doivent encore affiner chez nous quelques jours ;
@@ -86,7 +86,7 @@ C'est ce travail invisible qui fait qu'un buffet de 9 à 15 € par personne, à
 
 ## Planifiez votre événement avec nous
 
-Contactez-nous dès que votre date est fixée, idéalement deux semaines avant. Indiquez-nous la date, le lieu, l'heure et la durée du service, l'effectif et le format : nous choisirons des fromages à point pour ce moment-là. Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis.
+Contactez-nous dès que votre date est fixée, idéalement 15 jours avant. Indiquez-nous la date, le lieu, l'heure et la durée du service, l'effectif et le format : nous choisirons des fromages à point pour ce moment-là. Devis gratuit, proposition sous 48 h, livraison des entreprises dans toute l'Île-de-France sur devis.
 
 Nos formules sont sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,

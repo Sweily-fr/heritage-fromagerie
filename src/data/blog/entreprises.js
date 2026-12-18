@@ -115,9 +115,9 @@ import nombreDePainsAccompagnementsBuffet from "./articles/nombre-de-pains-accom
 import traiteurFromageBrieComteRobertEntreprises from "./articles/traiteur-fromage-brie-comte-robert-entreprises"; // 2027-02-25
 import coffretFromagesSalariesTeletravail from "./articles/coffret-fromages-salaries-teletravail"; // 2027-02-26
 import traiteurFromageLognesNoisielEntreprises from "./articles/traiteur-fromage-lognes-noisiel-entreprises"; // 2027-02-26
-import restaurateursFournisseurFromages from "./articles/restaurateurs-fournisseur-fromages"; // 2027-02-27
+import weddingPlannersFromagerMariage from "./articles/wedding-planners-fromager-mariage"; // 2027-02-27
 import traiteurFromageVilliersChampsEntreprises from "./articles/traiteur-fromage-villiers-champs-entreprises"; // 2027-02-27
-import cavistesBarsAVinFromages from "./articles/cavistes-bars-a-vin-fromages"; // 2027-02-28
+import traiteursMariagePieceMonteeFromages from "./articles/traiteurs-mariage-piece-montee-fromages"; // 2027-02-28
 import fromagesEtChampagneCelebrationEntreprise from "./articles/fromages-et-champagne-celebration-entreprise"; // 2027-02-28
 import traiteurFromageGretzTournanEntreprises from "./articles/traiteur-fromage-gretz-tournan-entreprises"; // 2027-03-01
 import checklistJ7EvenementEntreprise from "./articles/checklist-j-7-evenement-entreprise"; // 2027-03-01
@@ -150,7 +150,7 @@ import fromageEtFruitsCompositionBuffet from "./articles/fromage-et-fruits-compo
 import traiteurFromageParis16eTrocadero from "./articles/traiteur-fromage-paris-16e-trocadero"; // 2027-03-15
 import fromagePourInvitesDifficiles from "./articles/fromage-pour-invites-difficiles"; // 2027-03-15
 import traiteurFromageSaintGermainEnLaye from "./articles/traiteur-fromage-saint-germain-en-laye"; // 2027-03-16
-import barsTabacRestaurantsPlancheFromageCarte from "./articles/bars-tabac-restaurants-planche-fromage-carte"; // 2027-03-16
+import domainesSallesReceptionMariageFromages from "./articles/domaines-salles-reception-mariage-fromages"; // 2027-03-16
 import fromageMiJourneeCocktailDejeunatoire from "./articles/fromage-mi-journee-cocktail-dejeunatoire"; // 2027-03-17
 import traiteurFromageCachanVillejuif from "./articles/traiteur-fromage-cachan-villejuif"; // 2027-03-17
 import traiteurFromageIleDeFranceZones from "./articles/traiteur-fromage-ile-de-france-zones"; // 2027-03-18
@@ -297,9 +297,9 @@ const entreprisesArticles = [
   traiteurFromageBrieComteRobertEntreprises,
   coffretFromagesSalariesTeletravail,
   traiteurFromageLognesNoisielEntreprises,
-  restaurateursFournisseurFromages,
+  weddingPlannersFromagerMariage,
   traiteurFromageVilliersChampsEntreprises,
-  cavistesBarsAVinFromages,
+  traiteursMariagePieceMonteeFromages,
   fromagesEtChampagneCelebrationEntreprise,
   traiteurFromageGretzTournanEntreprises,
   checklistJ7EvenementEntreprise,
@@ -332,7 +332,7 @@ const entreprisesArticles = [
   traiteurFromageParis16eTrocadero,
   fromagePourInvitesDifficiles,
   traiteurFromageSaintGermainEnLaye,
-  barsTabacRestaurantsPlancheFromageCarte,
+  domainesSallesReceptionMariageFromages,
   fromageMiJourneeCocktailDejeunatoire,
   traiteurFromageCachanVillejuif,
   traiteurFromageIleDeFranceZones,

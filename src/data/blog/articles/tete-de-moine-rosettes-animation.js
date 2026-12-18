@@ -33,10 +33,10 @@ L'outil qui produit les rosettes s'appelle la **girolle**. Le fromage est fixé 
 
 En événement, la girolle peut être utilisée de deux façons :
 
-- **en coulisses** : les rosettes sont préparées avant le service et dressées sur le buffet. C'est la solution la plus simple, qui ne demande personne sur place ;
-- **devant les invités** : la girolle est posée sur le buffet, et quelqu'un tourne la manivelle à la demande. Les invités voient naître leur rosette, certains veulent essayer. C'est un vrai point d'animation.
+- **en coulisses** : nos fromagers préparent les rosettes au montage, et elles sont dressées sur le buffet. C'est la solution la plus simple, qui ne demande personne sur place ;
+- **devant les invités** : une girolle est posée sur le buffet, et quelqu'un tourne la manivelle à la demande. Les invités voient naître leur rosette, certains veulent essayer. C'est un vrai point d'animation.
 
-Si vous choisissez la seconde option, prévoyez une personne de votre équipe pour s'en occuper, ou évoquez avec nous la présence de personnel de service, possible pour les grands événements. Pour le matériel lui-même, parlez-nous de votre projet lors de la demande de devis : nous étudions chaque demande.
+Pour la seconde option, la girolle est à prévoir de votre côté : nous ne la prêtons pas. Vous pouvez en revanche nous commander la Tête de Moine entière, prête à être fixée. Prévoyez aussi une personne de votre équipe pour tourner la manivelle, ou évoquez avec nous la présence de personnel de service, possible pour les grands événements.
 
 ## Combien de Tête de Moine par personne
 
@@ -78,7 +78,7 @@ Sur un buffet debout, ses rosettes se prennent avec les doigts, sans couteau ni 
 
 La Tête de Moine trouve sa place dans toutes nos formules : en rosettes sur les plateaux XXL, sur un étage de la pièce montée de fromages (20 à 100 convives), ou en point d'animation sur un buffet de fromages (30 à 300 convives). Toutes nos formules sont présentées sur la page [événements](/evenements).
 
-Devis gratuit, proposition sous 48 h, environ deux semaines de délai pour un événement d'entreprise, et livraison dans toute l'Île-de-France sur devis. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+Devis gratuit, proposition sous 48 h, au moins 15 jours de délai pour un événement d'entreprise, et livraison dans toute l'Île-de-France sur devis. Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

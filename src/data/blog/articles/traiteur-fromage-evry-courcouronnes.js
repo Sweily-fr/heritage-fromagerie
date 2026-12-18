@@ -10,7 +10,7 @@ const article = {
   tags: ["Évry-Courcouronnes", "Essonne", "colloque", "buffet de fromages", "biotechnologies"],
   about: ["Évry-Courcouronnes", "Essonne", "Île-de-France"],
   faq: [
-    { q: "Livrez-vous les entreprises et laboratoires d'Évry-Courcouronnes ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour l'Essonne, nous recommandons de nous contacter au moins deux semaines avant l'événement." },
+    { q: "Livrez-vous les entreprises et laboratoires d'Évry-Courcouronnes ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour l'Essonne, nous recommandons de nous contacter au moins 15 jours avant l'événement." },
     { q: "Comment organiser un buffet de fromages lors d'un colloque scientifique ?", a: "Dans un espace dédié, séparé des laboratoires, au moment des pauses ou de la session posters. Le buffet tient deux à trois heures en salle tempérée." },
     { q: "Peut-on prévoir des fromages au lait pasteurisé uniquement ?", a: "Oui, si vous le précisez lors de la demande. Nous composons alors une sélection entièrement pasteurisée, clairement étiquetée." },
   ],
@@ -52,7 +52,7 @@ Pour ces occasions :
 - au-delà, le **buffet de fromages** prend le relais, jusqu'à 300 convives ;
 - une sélection **classique et lisible** : des fromages d'appellation, présentés simplement.
 
-Les administrations travaillent souvent avec des bons de commande et des circuits de validation. Le **devis gratuit** sous 48 h et la **facture établie pour chaque commande** s'insèrent dans ces procédures. Anticipez le temps de validation interne en plus de nos deux semaines habituelles.
+Les administrations travaillent souvent avec des bons de commande et des circuits de validation. Le **devis gratuit** sous 48 h et la **facture établie pour chaque commande** s'insèrent dans ces procédures. Anticipez le temps de validation interne en plus de nos 15 jours habituels.
 
 ![Pièce montée de fromages sur présentoir en bois, posée sur un lit d'eucalyptus, avec raisin blanc, kiwis et carte de la fromagerie L'Héritage](/images/evenements/piece-montee-02.jpg)
 

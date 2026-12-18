@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Meudon, Sèvres et Clamart ?", a: "Oui. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Donnez-nous l'adresse, le point de livraison et l'horaire pour que nous chiffrions." },
     { q: "Quel format pour une pause fromagère dans un centre de R&D ?", a: "Pour 20 à 40 personnes, des plateaux XXL livrés prêts à servir ; au-delà de 30 convives, un buffet de fromages avec plusieurs points de service. Comptez 50 à 60 g par personne." },
-    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Deux semaines pour un événement d'entreprise, 48 heures pour un plateau. La proposition et le devis arrivent sous 48 heures." },
+    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Au moins 15 jours pour un événement d'entreprise, 48 heures pour un plateau. La proposition et le devis arrivent sous 48 heures." },
   ],
   content: `
 Votre entreprise est installée à Meudon-la-Forêt, sur les coteaux de Sèvres ou dans un immeuble de bureaux à Clamart. Vous préparez une réunion plénière, un pot de fin de projet, l'accueil d'une délégation ou une soirée d'équipe. Vous cherchez un buffet qui change des plateaux de mini-sandwichs, et qui reflète le soin que vous mettez dans vos projets.
@@ -70,7 +70,7 @@ Plus vous nous donnez de détails (bâtiment, entrée, contact, monte-charge), p
 
 ## Demander votre devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, avec proposition **sous 48 heures**. Prévoyez **deux semaines** pour un événement d'entreprise. Une **facture** est établie pour chaque commande ; les étapes sont détaillées dans notre article [commander en tant qu'entreprise](/blog/fromagerie-fournisseur-entreprise-facture).
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, avec proposition **sous 48 heures**. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Une **facture** est établie pour chaque commande ; les étapes sont détaillées dans notre article [commander en tant qu'entreprise](/blog/fromagerie-fournisseur-entreprise-facture).
 
 Pour les grands événements, du **personnel de service** pour dresser et réapprovisionner le buffet peut s'envisager : parlez-en lors de la demande.
 

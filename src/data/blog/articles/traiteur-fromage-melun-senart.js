@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Melun et de Sénart ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, et la Seine-et-Marne fait partie de notre secteur de proximité. Indiquez l'adresse exacte et l'heure souhaitée lors de votre demande." },
     { q: "Le Brie de Melun plaît-il à tout le monde ?", a: "C'est un fromage de caractère, plus salé et plus marqué que le Brie de Meaux. Sur un buffet large, nous le proposons en petites parts, à côté d'un Brie de Meaux plus consensuel." },
-    { q: "Quel délai pour un buffet d'entreprise ?", a: "Comptez deux semaines pour un événement d'entreprise et 48 heures pour un plateau. Le devis est gratuit et envoyé sous 48 h." },
+    { q: "Quel délai pour un buffet d'entreprise ?", a: "Comptez 15 jours pour un événement d'entreprise et 48 heures pour un plateau. Le devis est gratuit et envoyé sous 48 h." },
   ],
   content: `
 Vous organisez un événement pour une entreprise ou une administration du sud de la Seine-et-Marne : une cérémonie dans les services de la préfecture, un séminaire dans un parc d'activités de Sénart, une inauguration d'entrepôt ou le pot annuel d'une PME de l'agglomération melunaise. Vous cherchez un buffet qui ait du sens dans ce territoire, et un prestataire capable de s'adapter à vos contraintes de sites. Le fromage s'impose presque naturellement : nous sommes ici au pays du Brie de Melun.
@@ -73,7 +73,7 @@ Repère de quantités : **50 à 60 g par personne** pour un pot ou un apéritif,
 
 ## Demander un devis pour Melun ou Sénart
 
-Notre boutique est à Pontault-Combault, en Seine-et-Marne. Nous livrons les entreprises de Melun, de Sénart et de **toute l'Île-de-France, sur devis**. Comptez **deux semaines** pour un événement d'entreprise, **48 h** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande.
+Notre boutique est à Pontault-Combault, en Seine-et-Marne. Nous livrons les entreprises de Melun, de Sénart et de **toute l'Île-de-France, sur devis**. Comptez **au moins 15 jours** pour un événement d'entreprise, **48 h** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 h, et une facture est établie pour chaque commande.
 
 Écrivez-nous depuis la page [contact](/contact) en précisant la date, l'adresse exacte du site, les conditions d'accès, l'effectif, le format et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**.
 `,

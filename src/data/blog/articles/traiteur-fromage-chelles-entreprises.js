@@ -76,7 +76,7 @@ Dans votre demande, indiquez si un réfrigérateur est disponible sur place et �
 
 ## Délais, budget, facture
 
-Comptez **48 heures** pour un plateau et **deux semaines** pour un événement d'entreprise. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures, et une **facture est établie pour chaque commande**. Si vous travaillez aussi dans le secteur de Marne-la-Vallée, voyez notre article sur les [buffets d'entreprise à Marne-la-Vallée](/blog/traiteur-fromage-marne-la-vallee-entreprises).
+Comptez **48 heures** pour un plateau et **au moins 15 jours** pour un événement d'entreprise. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures, et une **facture est établie pour chaque commande**. Si vous travaillez aussi dans le secteur de Marne-la-Vallée, voyez notre article sur les [buffets d'entreprise à Marne-la-Vallée](/blog/traiteur-fromage-marne-la-vallee-entreprises).
 
 ## Demander un devis
 

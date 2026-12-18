@@ -86,7 +86,7 @@ L'alcool sur le lieu de travail est encadré par le Code du travail et le règle
 
 ## Demander votre devis
 
-Un plateau se commande 48 h à l'avance. Pour un événement d'entreprise, contactez-nous **deux semaines** avant via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, le lieu, l'effectif, le format et votre budget ; mentionnez le champagne prévu si vous le connaissez, nous ajusterons la sélection. Vous recevez une proposition et un **devis gratuit sous 48 h**. À titre indicatif, comptez 9 à 15 € par personne. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Tous nos formats sont sur la page [événements](/evenements).
+Un plateau se commande 48 h à l'avance. Pour un événement d'entreprise, contactez-nous **au moins 15 jours** avant via la page [contact](/contact) ou au 06 83 23 63 94. Précisez la date, le lieu, l'effectif, le format et votre budget ; mentionnez le champagne prévu si vous le connaissez, nous ajusterons la sélection. Vous recevez une proposition et un **devis gratuit sous 48 h**. À titre indicatif, comptez 9 à 15 € par personne. La livraison aux entreprises se fait dans toute l'Île-de-France, sur devis. Tous nos formats sont sur la page [événements](/evenements).
 `,
 };
 

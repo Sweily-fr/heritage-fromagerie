@@ -67,7 +67,7 @@ Certains moments méritent plus qu'un afterwork du jeudi : la **levée de fonds 
 - **La pièce montée de fromages** (20 à 100 convives) : 3 à 5 étages, 12 à 20 fromages de toutes les familles, fruits frais et secs, feuillage d'eucalyptus. Installée sur place, elle crée un moment photo et marque l'événement. Le présentoir en bois est prêté et repris après la soirée.
 - **Le buffet de fromages** (30 à 300 convives) pour une soirée avec clients, investisseurs et partenaires, avec des pièces entières pour le visuel et des fromages pré-coupés pour le service.
 
-Pour ces événements, prévoyez **deux semaines** d'anticipation. Si vous avez des invités extérieurs, c'est aussi le moment de soigner l'étiquetage et la présentation.
+Pour ces événements, prévoyez **au moins 15 jours** d'anticipation. Si vous avez des invités extérieurs, c'est aussi le moment de soigner l'étiquetage et la présentation.
 
 ## Intégrer les nouveaux arrivants
 
@@ -82,7 +82,7 @@ Dans une start-up en croissance, il arrive que plusieurs personnes rejoignent l'
 
 ## Lancer votre rituel fromager
 
-Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour un plateau, comptez **48 heures** de délai ; pour un événement, **deux semaines**. Découvrez nos formats sur la page [événements](/evenements) et nos plateaux sur la page [plateaux de fromages](/plateaux-de-fromages).
+Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour un plateau, comptez **48 heures** de délai ; pour un événement, **au moins 15 jours**. Découvrez nos formats sur la page [événements](/evenements) et nos plateaux sur la page [plateaux de fromages](/plateaux-de-fromages).
 
 Pour un devis gratuit sous 48 heures, écrivez-nous depuis la page [contact](/contact) : date (ou fréquence souhaitée), adresse, effectif, format et budget. Ou appelez-nous au **06 83 23 63 94**.
 `,

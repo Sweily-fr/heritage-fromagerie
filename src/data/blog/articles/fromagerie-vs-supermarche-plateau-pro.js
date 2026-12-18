@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Un plateau de fromagerie coûte-t-il beaucoup plus cher qu'en grande surface ?", a: "Le prix au kilo est plus élevé, mais le coût par personne réellement consommé se rapproche, car il y a moins de perte, une coupe adaptée et des quantités calculées. Chez nous, comptez 9 à 15 € par personne selon la sélection et le format." },
     { q: "Que comprend un plateau d'entreprise de fromagerie ?", a: "Des fromages choisis et sortis de cave à point, coupés pour le service, avec leurs accompagnements (pain, fruits secs, confitures pour les plateaux sur mesure), et une facture pour chaque commande." },
-    { q: "Quel délai pour commander un plateau en fromagerie ?", a: "48 heures pour un plateau, deux semaines pour un événement d'entreprise. Le devis est gratuit et vous recevez une proposition sous 48 heures." },
+    { q: "Quel délai pour commander un plateau en fromagerie ?", a: "48 heures pour un plateau, 15 jours pour un événement d'entreprise. Le devis est gratuit et vous recevez une proposition sous 48 heures." },
   ],
   content: `
 Le pot de service est jeudi. Vous avez un budget, une trentaine de collègues et deux options : passer à l'hypermarché la veille et composer vous-même avec des fromages sous vide, ou commander un plateau à une fromagerie. La première semble plus simple et moins chère. Est-ce vraiment le cas ?
@@ -69,7 +69,7 @@ Pour un petit café d'équipe improvisé le jour même, ou quand le fromage n'es
 
 ## Commander un plateau pour votre entreprise
 
-Nos plateaux sur mesure couvrent de 4 à 25 personnes (L'Essentiel, Le Raffiné, Le Prestige), nos plateaux XXL 10, 20 ou 40 personnes, nos buffets de 30 à 300 convives. Comptez 48 heures pour un plateau et deux semaines pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis.
+Nos plateaux sur mesure couvrent de 4 à 25 personnes (L'Essentiel, Le Raffiné, Le Prestige), nos plateaux XXL 10, 20 ou 40 personnes, nos buffets de 30 à 300 convives. Comptez 48 heures pour un plateau et 15 jours pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis.
 
 Indiquez la date, le lieu, l'effectif, le format et votre budget sur la page [contact](/contact), ou appelez le 06 83 23 63 94. Toutes les formules sont détaillées sur la page [événements](/evenements).
 `,

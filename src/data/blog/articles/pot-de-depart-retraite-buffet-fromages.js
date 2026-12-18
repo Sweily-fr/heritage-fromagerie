@@ -10,7 +10,7 @@ const article = {
   tags: ["pot de départ", "retraite", "buffet de fromages", "pièce montée de fromages", "événement d'entreprise"],
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
-    { q: "Combien de temps à l'avance commander le buffet d'un pot de départ ?", a: "Comptez deux semaines pour un événement d'entreprise avec buffet ou pièce montée. Pour un simple plateau, 48 heures suffisent." },
+    { q: "Combien de temps à l'avance commander le buffet d'un pot de départ ?", a: "Comptez 15 jours pour un événement d'entreprise avec buffet ou pièce montée. Pour un simple plateau, 48 heures suffisent." },
     { q: "Quel budget prévoir pour un pot de départ avec des fromages ?", a: "À titre indicatif, 9 à 15 € par personne selon la sélection et le format. Le devis est gratuit et nous l'envoyons sous 48 h." },
     { q: "Comment justifier la dépense auprès de l'entreprise ou des contributeurs de la cagnotte ?", a: "Nous établissons une facture pour chaque commande. Elle détaille la prestation et sert de justificatif, quel que soit le financeur du pot." },
     { q: "Peut-on choisir les fromages préférés du futur retraité ?", a: "Bien sûr. Dites-nous ce qu'il ou elle aime, sa région d'origine, ses fromages fétiches : nous construisons la sélection autour." },

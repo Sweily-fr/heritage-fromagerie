@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Saint-Ouen et de Clichy ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Le tarif de livraison dépend de l'adresse, de l'horaire et de la prestation." },
     { q: "Pouvez-vous livrer dans une tour ou un immeuble avec contrôle d'accès ?", a: "Oui, à condition de nous transmettre à l'avance l'entrée de livraison, la procédure d'accueil et le nom d'un contact présent sur place." },
-    { q: "Quel délai prévoir pour un événement d'entreprise ?", a: "Environ deux semaines. Pour un simple plateau, 48 heures suffisent. Le devis est gratuit et vous recevez une proposition sous 48 h." },
+    { q: "Quel délai prévoir pour un événement d'entreprise ?", a: "Environ 15 jours. Pour un simple plateau, 48 heures suffisent. Le devis est gratuit et vous recevez une proposition sous 48 h." },
   ],
   content: `
 Vous travaillez dans l'un des immeubles de bureaux qui ont poussé ces dernières années le long de la Seine, entre Saint-Ouen et Clichy. Le siège organise ses vœux, une équipe fête la fin d'un projet, la direction reçoit des clients sur le toit-terrasse. Et vous cherchez autre chose que les petits fours habituels.
@@ -76,7 +76,7 @@ Le processus est le même pour toutes les entreprises que nous servons :
 
 ## Votre événement à Saint-Ouen ou Clichy
 
-Prévoyez environ **deux semaines** pour un événement d'entreprise. Envoyez-nous la date, l'adresse, les conditions d'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [événements](/evenements).
+Prévoyez au moins **15 jours** pour un événement d'entreprise. Envoyez-nous la date, l'adresse, les conditions d'accès, l'effectif, le format et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Toutes nos formules sont présentées sur la page [événements](/evenements).
 `,
 };
 

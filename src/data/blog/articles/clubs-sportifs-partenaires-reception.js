@@ -75,7 +75,7 @@ Une idée simple : à chaque match à domicile, invitez un ou deux prospects aux
 
 ## Demander votre devis
 
-Pour un plateau, comptez 48 h de délai. Pour la soirée des partenaires, contactez-nous **deux semaines** à l'avance. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'heure du match ou de la soirée, le lieu, l'effectif, le format et votre budget. Si vous avez un calendrier de matchs à domicile, envoyez-le : nous pourrons anticiper. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. La livraison aux entreprises et associations se fait dans toute l'Île-de-France, sur devis. Tous nos formats sont sur la page [événements](/evenements).
+Pour un plateau, comptez 48 h de délai. Pour la soirée des partenaires, contactez-nous **au moins 15 jours** à l'avance. Indiquez via la page [contact](/contact) ou au 06 83 23 63 94 la date, l'heure du match ou de la soirée, le lieu, l'effectif, le format et votre budget. Si vous avez un calendrier de matchs à domicile, envoyez-le : nous pourrons anticiper. À titre indicatif, comptez 9 à 15 € par personne selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. La livraison aux entreprises et associations se fait dans toute l'Île-de-France, sur devis. Tous nos formats sont sur la page [événements](/evenements).
 `,
 };
 

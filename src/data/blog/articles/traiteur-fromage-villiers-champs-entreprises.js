@@ -69,7 +69,7 @@ Pour les communes voisines de Marne-la-Vallée, notre article sur les [entrepris
 ## Les délais et le devis
 
 - **48 heures** pour un plateau ;
-- environ **deux semaines** pour un événement d'entreprise, une soutenance avec beaucoup d'invités ou un colloque ;
+- au moins **15 jours** pour un événement d'entreprise, une soutenance avec beaucoup d'invités ou un colloque ;
 - **devis gratuit**, proposition **sous 48 h** ;
 - **facture** établie pour chaque commande, au nom de l'entreprise, du laboratoire ou de l'établissement.
 

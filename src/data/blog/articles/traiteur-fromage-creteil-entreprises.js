@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises et administrations de Créteil ?", a: "Oui. Créteil fait partie de notre secteur de proximité dans le Val-de-Marne. Comme pour toute l'Île-de-France, la livraison aux entreprises est établie sur devis." },
     { q: "Pouvez-vous établir une facture pour un service public ?", a: "Une facture est établie pour chaque commande. Indiquez-nous dès la demande de devis les mentions dont votre service a besoin." },
-    { q: "Quel délai pour un pot de départ ou une réception de service ?", a: "48 heures pour un plateau, deux semaines pour un événement d'entreprise ou une réception plus importante." },
+    { q: "Quel délai pour un pot de départ ou une réception de service ?", a: "48 heures pour un plateau, 15 jours pour un événement d'entreprise ou une réception plus importante." },
   ],
   content: `
 À Créteil, les occasions de se réunir ne manquent pas : un pot de départ en retraite dans un service de l'administration, une cérémonie de vœux dans un établissement de santé, une soutenance suivie d'un cocktail à l'université, l'inauguration de nouveaux bureaux. Et à chaque fois, la même contrainte : un budget encadré, une salle qui n'a pas été pensée pour recevoir, et une personne qui doit tout organiser en plus de son travail.
@@ -75,7 +75,7 @@ Nous livrons en caisses isothermes et installons le buffet à l'heure convenue. 
 
 ## Organiser votre prochain événement à Créteil
 
-Prévoyez **deux semaines** pour un événement d'entreprise, **48 heures** pour un plateau. Les semaines de vœux de janvier et les fins d'année universitaire sont chargées : contactez-nous dès que la date est connue.
+Prévoyez **au moins 15 jours** pour un événement d'entreprise, **48 heures** pour un plateau. Les semaines de vœux de janvier et les fins d'année universitaire sont chargées : contactez-nous dès que la date est connue.
 
 Nos formats sont présentés sur la page [événements](/evenements). Pour une demande de devis, écrivez-nous depuis la page [contact](/contact) avec la date, l'adresse du site, l'effectif, le format souhaité et votre budget. Vous pouvez aussi nous appeler au **06 83 23 63 94**. Si vous êtes de passage dans le secteur, notre boutique de Pontault-Combault vous permet de découvrir nos fromages avant de choisir. Les habitants de communes voisines comme Sucy-en-Brie la connaissent déjà : voyez notre article sur la [fromagerie près de Sucy-en-Brie et Ormesson](/blog/fromagerie-sucy-en-brie-ormesson).
 `,

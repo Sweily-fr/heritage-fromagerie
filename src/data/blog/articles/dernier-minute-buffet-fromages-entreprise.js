@@ -10,8 +10,8 @@ const article = {
   tags: ["dernière minute", "plateau de fromages", "pot d'entreprise", "délais", "retrait en boutique"],
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
-    { q: "Quel est le délai minimum pour commander un plateau de fromages ?", a: "48 heures pour un plateau. Pour un événement d'entreprise avec buffet ou pièce montée, nous demandons deux semaines." },
-    { q: "Et si mon événement a lieu dans moins de deux semaines ?", a: "Appelez-nous directement au 06 83 23 63 94. Selon le planning et le format, nous vous disons honnêtement ce qui est faisable." },
+    { q: "Quel est le délai minimum pour commander un plateau de fromages ?", a: "48 heures pour un plateau. Pour un événement d'entreprise avec buffet ou pièce montée, le devis doit être signé au moins 15 jours avant l'événement." },
+    { q: "Et si mon événement a lieu dans moins de 15 jours ?", a: "Pour un buffet ou une pièce montée, le devis doit être signé au moins 15 jours avant : en deçà, nous vous orientons vers des plateaux XXL ou sur mesure, possibles en 48 h. Appelez-nous au 06 83 23 63 94." },
     { q: "Peut-on récupérer la commande en boutique pour gagner du temps ?", a: "Oui, le retrait en boutique est possible pour les plateaux, à notre adresse du 32 avenue Charles Rouxel à Pontault-Combault." },
   ],
   content: `
@@ -24,7 +24,7 @@ Bonne nouvelle : avec du fromage, on peut souvent faire quelque chose de bien, m
 Commençons par les règles, pour que vous sachiez où vous en êtes :
 
 - **48 heures** pour un plateau de fromages ;
-- **deux semaines** pour un événement d'entreprise (buffet, pièce montée) ;
+- **au moins 15 jours** pour un événement d'entreprise (buffet, pièce montée) ;
 - trois à quatre semaines pour un mariage, pour comparaison.
 
 Pourquoi ces écarts ? Un plateau se compose à partir de ce que nous avons en cave. Un buffet de 150 personnes ou une pièce montée de cinq étages demande de prévoir les volumes, de réserver les fromages à point pour la bonne date, de bloquer le temps de montage et de caler la livraison. Ce n'est pas de la mauvaise volonté : c'est ce qui garantit des fromages à point le jour J.
@@ -39,7 +39,7 @@ Si l'événement est demain, aucun plateau ne pourra être composé sur mesure d
 
 Pour savoir quand passer, notre article sur la [fromagerie ouverte le soir à Pontault-Combault](/blog/fromagerie-ouverte-le-soir-pontault-combault) donne les horaires utiles aux actifs.
 
-## Entre 48 heures et deux semaines : les plateaux sont vos alliés
+## Entre 48 heures et 15 jours : les plateaux sont vos alliés
 
 C'est la zone où la plupart des urgences d'entreprise se règlent bien.
 
@@ -49,7 +49,7 @@ C'est la zone où la plupart des urgences d'entreprise se règlent bien.
 
 **Le retrait en boutique** fait gagner de la souplesse. Si quelqu'un de l'équipe passe par Pontault-Combault, c'est souvent la solution la plus simple.
 
-Pour un buffet ou une pièce montée à moins de deux semaines, ne renoncez pas d'emblée : appelez. Selon le planning de la semaine et l'effectif, nous vous dirons franchement si c'est faisable ou non. Nous préférons un « non » clair à une prestation bâclée.
+Pour un buffet ou une pièce montée, la règle est ferme : le **devis doit être signé au moins 15 jours avant l'événement**. C'est le temps qu'il faut pour réserver les pièces entières et les sortir de cave à point. À moins de 15 jours, nous vous le dirons franchement et nous vous proposerons des plateaux : nous préférons un « non » clair à une prestation bâclée.
 
 ## La bonne méthode : téléphoner, pas écrire
 
@@ -76,7 +76,7 @@ Dans l'urgence, mieux vaut faire simple et bon que compliqué et approximatif.
 
 ## Et la prochaine fois ?
 
-Une urgence bien gérée, c'est bien. Ne plus en avoir, c'est mieux. Si votre entreprise organise régulièrement des pots, des vœux ou des réceptions, notez dès maintenant les dates connues de l'année et contactez-nous deux semaines avant chacune. Vous recevrez une proposition et un devis gratuit sous 48 h, et une facture pour chaque commande.
+Une urgence bien gérée, c'est bien. Ne plus en avoir, c'est mieux. Si votre entreprise organise régulièrement des pots, des vœux ou des réceptions, notez dès maintenant les dates connues de l'année et contactez-nous 15 jours avant chacune. Vous recevrez une proposition et un devis gratuit sous 48 h, et une facture pour chaque commande.
 
 Toutes nos formules pour les entreprises sont sur la page [événements](/evenements). Pour une demande sans urgence, le formulaire de la page [contact](/contact) est le plus pratique. Pour une urgence, le téléphone : **06 83 23 63 94**.
 `,

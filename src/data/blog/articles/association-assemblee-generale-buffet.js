@@ -74,7 +74,7 @@ Le trésorier aura besoin d'une pièce comptable propre. Une **facture est étab
 ## Les délais
 
 - **48 heures** pour un plateau ;
-- **deux semaines** si vous préférez un vrai buffet ou une pièce montée pour une AG anniversaire, un 10e ou 20e anniversaire de l'association par exemple.
+- **au moins 15 jours** si vous préférez un vrai buffet ou une pièce montée pour une AG anniversaire, un 10e ou 20e anniversaire de l'association par exemple.
 
 Nous livrons les entreprises et les associations dans toute l'Île-de-France, sur devis.
 

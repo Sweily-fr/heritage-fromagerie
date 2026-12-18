@@ -94,7 +94,7 @@ Les noms des fromages ne se traduisent pas : un Brie de Meaux reste un Brie de M
 
 ## Demander votre devis
 
-Dites-nous qui sont vos invités : public international, femmes enceintes, allergies connues, préférence pour le terroir. Nous composons la sélection et les étiquettes en conséquence. Contactez-nous **deux semaines** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94, avec la date, le lieu, l'effectif, le format et votre budget. Devis gratuit sous 48 h, facture pour chaque commande, livraison aux entreprises dans toute l'Île-de-France sur devis. Nos formats sont sur la page [événements](/evenements).
+Dites-nous qui sont vos invités : public international, femmes enceintes, allergies connues, préférence pour le terroir. Nous composons la sélection et les étiquettes en conséquence. Contactez-nous **au moins 15 jours** avant l'événement via la page [contact](/contact) ou au 06 83 23 63 94, avec la date, le lieu, l'effectif, le format et votre budget. Devis gratuit sous 48 h, facture pour chaque commande, livraison aux entreprises dans toute l'Île-de-France sur devis. Nos formats sont sur la page [événements](/evenements).
 `,
 };
 

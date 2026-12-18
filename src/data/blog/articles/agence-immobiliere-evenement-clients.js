@@ -73,7 +73,7 @@ Pour une trentaine d'invités en apéritif, comptez 1,5 à 1,8 kg de fromage. Si
 
 Trois points pratiques pour les agences :
 
-- **le délai** : 48 heures pour un plateau, environ deux semaines pour un événement (portes ouvertes, soirée partenaires) ;
+- **le délai** : 48 heures pour un plateau, au moins 15 jours pour un événement (portes ouvertes, soirée partenaires) ;
 - **le budget** : à titre indicatif, 9 à 15 € par personne selon la sélection et le format, devis gratuit ;
 - **la facture** : une facture est établie pour chaque commande, au nom de l'agence ou du promoteur.
 

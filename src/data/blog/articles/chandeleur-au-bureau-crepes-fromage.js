@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Combien de fromage prévoir par personne pour des crêpes salées au bureau ?", a: "Comptez environ 30 à 40 g de fromage par crêpe salée garnie, et deux crêpes salées par personne pour un déjeuner, soit 60 à 80 g de fromage par personne." },
     { q: "Quels fromages fondent le mieux dans une galette ?", a: "Les pâtes pressées comme le Comté, l'Emmental ou les fromages à raclette fondent régulièrement. Le chèvre, le Reblochon ou un brie apportent du caractère en petite quantité." },
-    { q: "Quand commander pour la Chandeleur ?", a: "Pour des fromages en vrac et des plateaux, 48 heures à l'avance suffisent. Si vous voulez faire de la Chandeleur un véritable événement d'entreprise avec buffet, comptez deux semaines." },
+    { q: "Quand commander pour la Chandeleur ?", a: "Pour des fromages en vrac et des plateaux, 48 heures à l'avance suffisent. Si vous voulez faire de la Chandeleur un véritable événement d'entreprise avec buffet, comptez 15 jours." },
   ],
   content: `
 Le 2 février tombe un mardi cette année. Dans beaucoup d'entreprises, c'est l'occasion d'un moment léger : quelqu'un apporte une crêpière, l'équipe se retrouve à la pause de midi ou en fin d'après-midi, et les crêpes au sucre disparaissent en dix minutes. Cette année, vous pouvez faire mieux avec très peu d'effort supplémentaire : une vraie session de crêpes salées au fromage.
@@ -72,7 +72,7 @@ En fin d'après-midi, si la Chandeleur remplace le goûter, divisez par deux.
 
 ## Et si la Chandeleur devenait un vrai moment d'entreprise ?
 
-Certaines entreprises profitent de la Chandeleur pour réunir plusieurs équipes, accueillir des clients ou fêter un résultat. Dans ce cas, plutôt que des bols de garnitures, un **buffet de fromages** à côté du stand de crêpes permet à chacun de grignoter en attendant son tour. Nos formats et nos tarifs indicatifs, de 9 à 15 € par personne, sont présentés sur la page [événements](/evenements). Pour un événement de ce type, contactez-nous deux semaines à l'avance.
+Certaines entreprises profitent de la Chandeleur pour réunir plusieurs équipes, accueillir des clients ou fêter un résultat. Dans ce cas, plutôt que des bols de garnitures, un **buffet de fromages** à côté du stand de crêpes permet à chacun de grignoter en attendant son tour. Nos formats et nos tarifs indicatifs, de 9 à 15 € par personne, sont présentés sur la page [événements](/evenements). Pour un événement de ce type, contactez-nous 15 jours à l'avance.
 
 ## Commander vos garnitures
 

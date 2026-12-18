@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Faut-il un brief écrit pour demander un devis ?", a: "Ce n'est pas obligatoire, un appel suffit pour démarrer. Mais un brief écrit, même court, évite les allers-retours et permet d'obtenir une proposition juste du premier coup." },
     { q: "Que faire si je ne connais pas encore l'effectif exact ?", a: "Donnez une fourchette et la date à laquelle le chiffre sera arrêté. Nous dimensionnons la proposition sur la fourchette et ajustons ensuite." },
-    { q: "En combien de temps recevrai-je une proposition ?", a: "Nous envoyons une proposition et un devis gratuit sous 48 h. Pour un événement d'entreprise, contactez-nous idéalement deux semaines avant la date." },
+    { q: "En combien de temps recevrai-je une proposition ?", a: "Nous envoyons une proposition et un devis gratuit sous 48 h. Pour un événement d'entreprise, contactez-nous idéalement 15 jours avant la date." },
   ],
   content: `
 On vous a confié l'organisation de la soirée annuelle, d'un séminaire ou d'un cocktail clients. Vous avez déjà le lieu, l'heure, peut-être la liste des invités. Avant de demander un devis à un traiteur fromager, il vous reste une étape que beaucoup sautent : le brief.
@@ -89,7 +89,7 @@ Notre façon de travailler est simple :
 3. le jour J, le montage en boutique par nos fromagers, avec des fromages sortis de cave à point ;
 4. la livraison en caisses isothermes et l'installation à l'heure convenue.
 
-Une facture est établie pour chaque commande, ce qui facilite le passage en note de frais ou en comptabilité. Pour un événement d'entreprise, comptez environ **deux semaines** entre la demande et la date : cela laisse le temps d'ajuster et de choisir les fromages au bon stade d'affinage.
+Une facture est établie pour chaque commande, ce qui facilite le passage en note de frais ou en comptabilité. Pour un événement d'entreprise, le devis doit être **signé au moins 15 jours avant la date** : cela laisse le temps d'ajuster et de choisir les fromages au bon stade d'affinage.
 
 ## Envoyez-nous votre brief
 

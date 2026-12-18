@@ -89,7 +89,7 @@ Côté vin, un blanc sec et vif accompagne mieux l'ensemble qu'un rouge puissant
 
 ## Commander sa planche à la fromagerie
 
-Vous pouvez tout composer vous-même avec ces repères, ou nous laisser faire. Dans notre boutique de Pontault-Combault, nous préparons des plateaux de fromages sur mesure, prêts à poser sur la table, avec pain, fruits secs et confitures ; la charcuterie se choisit au même passage dans notre épicerie fine. Comptez **48 heures à l'avance** pour une commande classique, une semaine pour une grande réception.
+Vous pouvez tout composer vous-même avec ces repères, ou nous laisser faire. Dans notre boutique de Pontault-Combault, nous préparons des plateaux de fromages sur mesure, prêts à poser sur la table, avec pain, fruits secs et confitures ; la charcuterie se choisit au même passage dans notre épicerie fine. Comptez **48 heures à l'avance** pour une commande classique, au moins 15 jours pour une grande réception.
 
 Pour une soirée de plus de vingt personnes, regardez nos formules [événements](/evenements) : buffets et pièces montées de fromages, sur devis gratuit. Et si vous ne voulez pas vous déplacer, nous [livrons](/livraison) du mardi au samedi en emballage isotherme. Décrivez-nous votre soirée via le [formulaire de contact](/contact) : nombre d'invités, apéritif simple ou dînatoire, ce que vos convives aiment ou évitent. Nous composons le reste.
 `,

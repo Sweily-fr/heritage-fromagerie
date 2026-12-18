@@ -62,7 +62,7 @@ La livraison se fait en caisses isothermes, avec installation à l'heure convenu
 
 ## Budget, devis, facture
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive **sous 48 h**, et une **facture** est établie pour chaque commande, ce qui simplifie la vie de votre service comptable. Prévoyez **deux semaines** entre votre demande et l'événement ; **48 h** suffisent pour un simple plateau.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive **sous 48 h**, et une **facture** est établie pour chaque commande, ce qui simplifie la vie de votre service comptable. Prévoyez **au moins 15 jours** entre votre demande et l'événement ; **48 h** suffisent pour un simple plateau.
 
 ## Faire votre demande
 

@@ -68,7 +68,7 @@ Chaque fromage est étiqueté (nom, lait, mention lait cru). Si votre équipe co
 
 Les associations et petites agences ont des budgets serrés. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, nous composons dans l'enveloppe que vous indiquez, et une **facture est établie pour chaque commande**, ce qui facilite la comptabilité d'une association comme d'une société.
 
-Côté délais : **48 heures** pour un plateau, **deux semaines** pour un événement d'entreprise. Vous recevez une proposition sous 48 heures.
+Côté délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Vous recevez une proposition sous 48 heures.
 
 ## Demander un devis
 

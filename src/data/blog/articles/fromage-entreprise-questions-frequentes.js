@@ -10,7 +10,7 @@ const article = {
   tags: ["FAQ", "traiteur fromager", "entreprises", "devis", "livraison Île-de-France"],
   about: ["Pontault-Combault", "Seine-et-Marne", "Val-de-Marne", "Île-de-France"],
   faq: [
-    { q: "Combien de temps à l'avance commander pour un événement d'entreprise ?", a: "Deux semaines pour un événement d'entreprise, 48 h pour un plateau. Vous recevez une proposition et un devis gratuit sous 48 h." },
+    { q: "Combien de temps à l'avance commander pour un événement d'entreprise ?", a: "Au moins 15 jours pour un événement d'entreprise, 48 h pour un plateau. Vous recevez une proposition et un devis gratuit sous 48 h." },
     { q: "Quel est le prix d'un buffet de fromages pour une entreprise ?", a: "À titre indicatif, 9 à 15 € par personne selon la sélection et le format. Le devis est gratuit." },
     { q: "Livrez-vous dans toute l'Île-de-France ?", a: "Oui, la livraison aux entreprises se fait dans toute l'Île-de-France, sur devis, en caisses isothermes et à l'heure convenue." },
     { q: "Fournissez-vous une facture ?", a: "Oui, une facture est établie pour chaque commande." },
@@ -24,7 +24,7 @@ Si votre question n'y figure pas, appelez-nous au 06 83 23 63 94 ou écrivez-nou
 ## Commande et délais
 
 **Combien de temps à l'avance faut-il nous contacter ?**
-Pour un événement d'entreprise (buffet, pièce montée), **deux semaines**. Pour un plateau, **48 h** suffisent. En période chargée, notamment en décembre, plus vous nous prévenez tôt, mieux c'est.
+Pour un événement d'entreprise (buffet, pièce montée), **au moins 15 jours**. Pour un plateau, **48 h** suffisent. En période chargée, notamment en décembre, plus vous nous prévenez tôt, mieux c'est.
 
 **Comment se passe une commande ?**
 En quatre étapes. Un échange d'abord, par téléphone, en boutique ou via le formulaire. Puis une proposition et un devis **sous 48 h**. Le jour J, nos fromagers montent le buffet en boutique avec des fromages sortis de cave à point. Enfin, nous livrons en caisses isothermes et installons à l'heure convenue.

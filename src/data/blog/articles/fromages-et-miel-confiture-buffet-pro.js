@@ -75,7 +75,7 @@ Quelques précautions propres au buffet d'entreprise :
 
 Nos **plateaux sur mesure** incluent pain, fruits secs et confitures. Les **plateaux XXL** (10, 20 ou 40 personnes) sont livrés avec leurs accompagnements sucrés et salés. Pour un **buffet** ou une **pièce montée**, les accompagnements font partie de la proposition : dites-nous si vous voulez mettre l'accent sur les accords sucrés, nous composerons en ce sens, avec les produits de notre épicerie fine.
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **deux semaines** pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Prévoyez **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans **toute l'Île-de-France, sur devis**. Pour une proposition et un **devis gratuit sous 48 h**, écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,
 };
 

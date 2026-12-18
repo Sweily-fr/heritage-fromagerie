@@ -74,7 +74,7 @@ Le fromage et les bulles font bon ménage : un crémant ou un champagne brut acc
 La fin de trimestre est une période chargée pour vous comme pour vos collègues : ne laissez pas la commande au dernier moment.
 
 - **Plateaux** : **48 heures** de délai minimum.
-- **Événement d'entreprise** (pièce montée, buffet) : **deux semaines**.
+- **Événement d'entreprise** (pièce montée, buffet) : **au moins 15 jours**.
 - **Devis** : gratuit, avec une proposition **sous 48 heures**.
 - **Facturation** : une **facture** est établie pour chaque commande.
 

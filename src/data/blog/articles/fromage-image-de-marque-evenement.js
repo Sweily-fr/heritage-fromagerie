@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Un buffet de fromages convient-il à une réception haut de gamme ?", a: "Oui, à condition de soigner la sélection et la présentation : fromages affinés, appellations, étiquettes, pièce montée ou meules entières pour le visuel." },
     { q: "Peut-on personnaliser la présentation aux couleurs de l'entreprise ?", a: "Parlez-nous de votre projet lors de la demande de devis : fruits, feuillages, choix des fromages, nous étudions chaque demande. Votre propre signalétique peut aussi être posée à côté du buffet." },
-    { q: "Quel délai pour une réception clients ?", a: "Deux semaines pour un événement d'entreprise avec buffet ou pièce montée. Le devis est gratuit et envoyé sous 48 h." },
+    { q: "Quel délai pour une réception clients ?", a: "Au moins 15 jours pour un événement d'entreprise avec buffet ou pièce montée. Le devis est gratuit et envoyé sous 48 h." },
   ],
   content: `
 Quand vous organisez une soirée clients, un lancement, une inauguration ou des vœux, chaque détail parle de votre entreprise : le lieu, l'accueil, le discours, et ce qu'on sert à boire et à manger. Les invités ne s'en souviendront pas tous consciemment, mais ils repartiront avec une impression. Des petits fours standardisés disent « événement d'entreprise comme les autres ». Un buffet de fromages artisanal, choisi et présenté avec soin, dit autre chose.

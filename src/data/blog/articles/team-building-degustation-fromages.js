@@ -87,7 +87,7 @@ Ces formats sont pensés pour être menés par vous-même, avec un plateau étiq
 
 ## Demander votre devis
 
-Pour un séminaire ou un événement d'équipe, contactez-nous **deux semaines à l'avance**. Pour un simple plateau, 48 h suffisent. Précisez via la page [contact](/contact) la date, le lieu, l'effectif, le format de jeu envisagé et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Par téléphone : 06 83 23 63 94. Nos autres formules sont sur la page [événements](/evenements).
+Pour un séminaire ou un événement d'équipe, contactez-nous **15 jours à l'avance**. Pour un simple plateau, 48 h suffisent. Précisez via la page [contact](/contact) la date, le lieu, l'effectif, le format de jeu envisagé et votre budget. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection. Le devis est gratuit, la proposition vous parvient sous 48 h, et une facture est établie pour chaque commande. La livraison aux entreprises est possible dans toute l'Île-de-France, sur devis. Par téléphone : 06 83 23 63 94. Nos autres formules sont sur la page [événements](/evenements).
 `,
 };
 

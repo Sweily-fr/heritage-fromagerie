@@ -13,7 +13,7 @@ const article = {
     { q: "Livrez-vous les entreprises en dehors de la Seine-et-Marne ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France. Les conditions de livraison dépendent de l'adresse et du format : elles sont précisées dans le devis." },
     { q: "Combien coûte une prestation fromagère pour une entreprise ?", a: "À titre indicatif, comptez 9 à 15 € par personne selon la sélection et le format. Le devis est gratuit et vous le recevez sous 48 h." },
     { q: "Recevons-nous une facture ?", a: "Oui, une facture est établie pour chaque commande, ce qui simplifie la prise en charge par votre service comptable ou votre CSE." },
-    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Comptez deux semaines pour un événement d'entreprise et 48 h pour un plateau. Plus la date est proche d'une période chargée, plus il vaut mieux anticiper." },
+    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Le devis doit être signé au moins 15 jours avant un événement d'entreprise ; 48 h suffisent pour un plateau. Plus la date est proche d'une période chargée, plus il vaut mieux anticiper." },
   ],
   content: `
 Vous organisez des vœux, un séminaire, un afterwork ou une soirée clients, et vous cherchez autre chose que les éternels petits fours. Un buffet de fromages coche beaucoup de cases : il se partage debout, il plaît à des publics variés, il se prépare sans cuisine sur place. Encore faut-il trouver un fromager qui sache travailler pour une entreprise : volumes, horaires, facture, interlocuteur joignable.
@@ -54,7 +54,7 @@ Le parcours est le même pour un pot de 20 personnes que pour une soirée de 250
 3. **Le montage en boutique le jour J** par nos fromagers.
 4. **La livraison en caisses isothermes et l'installation** à l'heure convenue avec vous.
 
-Pour un événement d'entreprise, prévoyez **deux semaines** entre la prise de contact et la date. Pour un simple plateau, **48 h** suffisent.
+Pour un événement d'entreprise, le **devis doit être signé au moins 15 jours avant la date**. Contactez-nous donc un peu plus tôt, le temps d'échanger et de valider la proposition. Pour un simple plateau, **48 h** suffisent.
 
 ## Livraison dans toute l'Île-de-France, sur devis
 

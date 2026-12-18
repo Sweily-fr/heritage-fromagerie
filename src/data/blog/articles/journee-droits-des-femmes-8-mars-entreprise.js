@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Quel format choisir pour un événement du 8 mars en entreprise ?", a: "Une pause d'une heure en milieu d'après-midi ou un afterwork en fin de journée, autour d'une table ronde ou d'un témoignage. Le plateau de fromages accompagne l'échange sans le voler." },
     { q: "Le 8 mars 2027 tombe un lundi : comment faire ?", a: "Beaucoup d'entreprises organisent leur moment le jour même, d'autres le décalent dans la semaine pour réunir plus de monde. L'essentiel est que le sujet soit au centre." },
-    { q: "Combien de temps à l'avance commander ?", a: "48 h pour un plateau, deux semaines pour un événement d'entreprise avec buffet. Pour le 8 mars, contactez-nous dès fin février." },
+    { q: "Combien de temps à l'avance commander ?", a: "48 h pour un plateau, 15 jours pour un événement d'entreprise avec buffet. Pour le 8 mars, contactez-nous dès fin février." },
   ],
   content: `
 Le 8 mars approche, et votre entreprise souhaite marquer la Journée internationale des droits des femmes autrement que par un message sur l'intranet. Peut-être une table ronde sur l'égalité professionnelle, un témoignage, la présentation des résultats de l'index égalité, ou simplement un temps d'échange entre collègues. Vous êtes chargée ou chargé de l'organiser, et vous cherchez le bon ton.
@@ -63,7 +63,7 @@ Cinq fromages, étiquetés avec leur nom et leur lait. Si vous mettez en avant l
 
 Pour un moment le 8 mars ou dans la semaine qui suit, voici le rétroplanning :
 
-- **deux semaines avant** : fixer le format, l'effectif et le contenu ; demander un devis ;
+- **15 jours avant** : fixer le format, l'effectif et le contenu ; demander un devis ;
 - **une semaine avant** : confirmer l'effectif, signaler les allergies et contraintes alimentaires ;
 - **la veille** : vérifier la salle, les tables, les serviettes, les verres et les poubelles ;
 - **le jour J** : sortir les fromages une heure avant le début du moment convivial.

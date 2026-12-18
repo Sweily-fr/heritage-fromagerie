@@ -68,7 +68,7 @@ Pensez au pain (une baguette pour cinq à six personnes en apéritif) et sortez 
 
 ## Calendrier : anticipez
 
-Le Salon de l'agriculture tombe à une période où beaucoup d'entreprises ont la même idée. Pour un événement d'entreprise, prévoyez **deux semaines** entre votre demande et la date. Pour un simple plateau, **48 h**. Vous recevez une proposition et un devis gratuit **sous 48 h**, et une **facture** pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format.
+Le Salon de l'agriculture tombe à une période où beaucoup d'entreprises ont la même idée. Pour un événement d'entreprise, prévoyez **au moins 15 jours** entre votre demande et la date. Pour un simple plateau, **48 h**. Vous recevez une proposition et un devis gratuit **sous 48 h**, et une **facture** pour chaque commande. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format.
 
 ## Demander votre buffet des terroirs
 

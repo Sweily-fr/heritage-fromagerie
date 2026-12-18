@@ -11,7 +11,7 @@ const article = {
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
     { q: "Quelle quantité de fromage prévoir pour une cérémonie des vœux ?", a: "Pour un cocktail de vœux en fin de journée avec d'autres bouchées, comptez 50 à 60 g par personne. Si le fromage est la pièce maîtresse du buffet, montez à 80 à 100 g." },
-    { q: "Quand faut-il commander pour des vœux en janvier ?", a: "Comptez deux semaines pour un événement d'entreprise. Pour des vœux programmés mi-janvier, prenez contact dès que la date est fixée, idéalement avant les fêtes." },
+    { q: "Quand faut-il commander pour des vœux en janvier ?", a: "Comptez 15 jours pour un événement d'entreprise. Pour des vœux programmés mi-janvier, prenez contact dès que la date est fixée, idéalement avant les fêtes." },
     { q: "Livrez-vous les entreprises hors de Seine-et-Marne ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Indiquez l'adresse et l'heure souhaitée lors de votre demande." },
     { q: "Combien coûte un buffet de fromages pour des vœux ?", a: "À titre indicatif, 9 à 15 € par personne selon la sélection et le format. Le devis est gratuit et une facture est établie pour chaque commande." },
   ],
@@ -90,7 +90,7 @@ Pour trinquer, beaucoup d'entreprises choisissent des bulles. Elles s'accordent 
 
 ## Commander pour vos vœux
 
-Pour un événement d'entreprise, comptez **deux semaines** de délai. Pour des vœux de janvier, cela signifie souvent prendre contact en décembre. Le processus est simple : un échange par téléphone, en boutique ou via le formulaire, une proposition et un **devis gratuit sous 48 h**, puis le jour J le montage en boutique par nos fromagers, la livraison en caisses isothermes et l'installation à l'heure convenue. Une **facture** est établie pour chaque commande.
+Pour un événement d'entreprise, comptez **au moins 15 jours** de délai. Pour des vœux de janvier, cela signifie souvent prendre contact en décembre. Le processus est simple : un échange par téléphone, en boutique ou via le formulaire, une proposition et un **devis gratuit sous 48 h**, puis le jour J le montage en boutique par nos fromagers, la livraison en caisses isothermes et l'installation à l'heure convenue. Une **facture** est établie pour chaque commande.
 
 Nous livrons les entreprises **dans toute l'Île-de-France, sur devis**. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format.
 

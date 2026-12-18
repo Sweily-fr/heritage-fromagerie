@@ -78,7 +78,7 @@ Notre article sur les étiquettes de buffet liste ce qu'il faut indiquer. Et pou
 
 ## Organiser votre commande
 
-Prévoyez **deux semaines** de délai pour un événement d'entreprise. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures, une facture est établie pour chaque commande. Livraison dans toute l'Île-de-France, sur devis.
+Prévoyez **au moins 15 jours** de délai pour un événement d'entreprise. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures, une facture est établie pour chaque commande. Livraison dans toute l'Île-de-France, sur devis.
 
 Dans votre demande, indiquez la date, l'adresse, les horaires d'ouverture, le nombre de visiteurs attendus, l'équipement froid disponible et votre budget. Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94. Les formats sont détaillés sur la page [événements](/evenements).
 `,

@@ -58,7 +58,7 @@ C'est pratique pour un plateau apéritif un vendredi soir, ou pour la raclette d
 
 ## Plateaux pour vos événements à Roissy
 
-Mariage à la salle des fêtes, anniversaire, pot de départ dans une entreprise de la zone d'activités : nous composons des [plateaux de fromages sur mesure](/plateaux-de-fromages) de 6 à 60 personnes et plus, avec ou sans accompagnements (pains, fruits secs, confitures, charcuterie). Comptez 48h de délai pour une commande simple, une semaine pour une grande réception.
+Mariage à la salle des fêtes, anniversaire, pot de départ dans une entreprise de la zone d'activités : nous composons des [plateaux de fromages sur mesure](/plateaux-de-fromages) de 6 à 60 personnes et plus, avec ou sans accompagnements (pains, fruits secs, confitures, charcuterie). Comptez 48h de délai pour une commande simple, au moins 15 jours pour une grande réception.
 
 > Notre métier, c'est de vous faire découvrir. Le plus beau compliment qu'on reçoive, c'est un client de Roissy qui revient avec un voisin.
 

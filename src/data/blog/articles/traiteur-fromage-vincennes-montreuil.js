@@ -63,7 +63,7 @@ Vincennes et Montreuil sont des villes denses. Quelques réalités pratiques à 
 - **Les ateliers et les immeubles anciens** n'ont pas toujours d'ascenseur. Si vos locaux sont au troisième sans ascenseur, dites-le dès la demande : nous en tenons compte pour organiser la livraison.
 - **Un contact sur place** joignable par téléphone le jour J évite bien des allers-retours devant une porte fermée à code.
 
-La livraison aux entreprises se fait **sur devis**, en caisses isothermes avec packs réfrigérants. Pour les plateaux, comptez **48 heures** d'anticipation. Pour un événement complet, **deux semaines**.
+La livraison aux entreprises se fait **sur devis**, en caisses isothermes avec packs réfrigérants. Pour les plateaux, comptez **48 heures** d'anticipation. Pour un événement complet, **au moins 15 jours**.
 
 ## Trois idées d'événements adaptés au secteur
 

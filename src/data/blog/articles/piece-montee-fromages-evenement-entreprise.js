@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Pour combien de personnes une pièce montée de fromages ?", a: "Nous la composons pour 20 à 100 convives, sur 3 à 5 étages selon l'effectif. Au-delà, nous vous orientons vers un buffet de fromages, qui peut accueillir jusqu'à 300 personnes." },
     { q: "Faut-il acheter ou louer le présentoir ?", a: "Non. Le présentoir en bois est prêté, installé sur place par nos soins et repris après l'événement." },
-    { q: "Combien de temps à l'avance faut-il commander ?", a: "Pour un événement d'entreprise, comptez deux semaines. Nous vous adressons une proposition et un devis gratuit sous 48 h après notre échange." },
+    { q: "Combien de temps à l'avance faut-il commander ?", a: "Pour un événement d'entreprise, comptez 15 jours. Nous vous adressons une proposition et un devis gratuit sous 48 h après notre échange." },
   ],
   content: `
 Il y a des buffets que l'on oublie avant la fin de la soirée, et d'autres que les collaborateurs prennent en photo avant même d'avoir posé leur manteau. La pièce montée de fromages appartient à la seconde catégorie. Si vous organisez les vœux, une inauguration ou l'anniversaire de votre société et que vous cherchez une pièce centrale qui marque les esprits, voici comment elle fonctionne et quand elle a vraiment du sens.
@@ -80,7 +80,7 @@ Pour les vœux en particulier, notre article sur le [cocktail des vœux d'entrep
 
 ## Budget, délais et demande de devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection de fromages. Prévoyez **deux semaines** d'avance pour un événement d'entreprise : c'est le temps qu'il faut pour choisir en cave des fromages qui seront à point le jour J. Nous livrons dans **toute l'Île-de-France, sur devis**.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection de fromages. Prévoyez **au moins 15 jours** d'avance pour un événement d'entreprise : c'est le temps qu'il faut pour choisir en cave des fromages qui seront à point le jour J. Nous livrons dans **toute l'Île-de-France, sur devis**.
 
 Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** en précisant la date, le lieu, l'effectif, le type d'événement et votre budget. Vous recevrez une proposition et un **devis gratuit sous 48 h**. Toutes nos formules sont présentées sur la page [événements](/evenements).
 `,

@@ -10,7 +10,7 @@ const article = {
   tags: ["fête du personnel", "événement d'été", "rétroplanning", "buffet extérieur", "chaleur"],
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
-    { q: "Quand réserver le traiteur pour une fête du personnel en juin ?", a: "Le délai minimum pour un événement d'entreprise est de deux semaines, mais les fins d'après-midi de juin sont très demandées. Contactez-nous dès que la date est fixée, idéalement au printemps." },
+    { q: "Quand réserver le traiteur pour une fête du personnel en juin ?", a: "Le délai minimum pour un événement d'entreprise est de 15 jours, mais les fins d'après-midi de juin sont très demandées. Contactez-nous dès que la date est fixée, idéalement au printemps." },
     { q: "Peut-on servir du fromage en extérieur par forte chaleur ?", a: "Oui, à l'ombre, sur une durée courte, en privilégiant les pâtes pressées et en gardant une réserve au frais. Au-delà de 28 à 30 °C, mieux vaut un espace couvert et ventilé." },
     { q: "Quels fromages résistent le mieux à la chaleur ?", a: "Les pâtes pressées comme le Comté, le Beaufort ou les tommes de brebis. Les fromages frais, les pâtes molles crémeuses et les bleus supportent mal la chaleur." },
   ],
@@ -39,9 +39,9 @@ Voici le rétroplanning que nous conseillons aux entreprises qui nous confient l
 - Recueillez les contraintes alimentaires : allergies, lait cru (femmes enceintes, jeunes enfants), régimes.
 - Prévoyez un plan B en cas de pluie, ou de canicule.
 
-**Juin, deux semaines avant : la validation finale.**
+**Juin, 15 jours avant : la validation finale.**
 
-- Confirmez l'effectif définitif et le format. Deux semaines, c'est le délai que nous demandons pour un événement d'entreprise.
+- Confirmez l'effectif définitif et le format. Au moins 15 jours, c'est le délai que nous demandons pour un événement d'entreprise.
 - Transmettez l'adresse, l'accès de livraison, l'heure de service et le contact sur place.
 
 ## Choisir le format selon le lieu

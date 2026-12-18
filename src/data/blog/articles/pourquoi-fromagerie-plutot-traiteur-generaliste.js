@@ -76,7 +76,7 @@ Pour que cela fonctionne, trois points à caler :
 
 ## Parlons de votre prochain événement
 
-Pour un événement d'entreprise, prévoyez **deux semaines** d'anticipation ; pour un simple plateau, 48 heures suffisent. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, depuis notre boutique de Pontault-Combault.
+Pour un événement d'entreprise, prévoyez **au moins 15 jours** d'anticipation ; pour un simple plateau, 48 heures suffisent. Nous livrons les entreprises dans toute l'Île-de-France, sur devis, depuis notre boutique de Pontault-Combault.
 
 Découvrez nos formats (pièce montée, buffet, plateaux XXL) sur la page [événements](/evenements), puis envoyez-nous votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Si vous travaillez déjà avec un traiteur, dites-le-nous, nous nous coordonnerons avec lui. Par téléphone : **06 83 23 63 94**.
 `,

@@ -53,7 +53,7 @@ Le devis est une base de discussion. Vous pouvez demander à ajuster la sélecti
 
 Dans beaucoup d'entreprises, la validation passe par plusieurs personnes : votre responsable, le service achats, la direction financière, le bureau du CSE. Anticipez ce circuit :
 
-- **demandez le devis tôt** : pour un événement d'entreprise, nous recommandons **deux semaines** de délai ; un plateau seul se commande **48 heures** à l'avance ;
+- **demandez le devis tôt** : pour un événement d'entreprise, nous recommandons **au moins 15 jours** de délai ; un plateau seul se commande **48 heures** à l'avance ;
 - **identifiez qui signe** et dans quel délai ;
 - **prévenez-nous si un bon de commande** est nécessaire : indiquez-nous sa référence pour qu'elle figure sur la facture.
 

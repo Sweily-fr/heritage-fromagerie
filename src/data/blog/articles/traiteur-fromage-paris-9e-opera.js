@@ -83,7 +83,7 @@ Le 9e touche le 8e, autour de Saint-Lazare et de la Madeleine, autre grand pôle
 
 ## Préparer votre demande
 
-Pour un événement dans le 9e, indiquez-nous dès le départ : la date et l'horaire, l'adresse, l'étage et la configuration d'accès, le nombre d'invités, le format souhaité et votre budget. Prévoyez **deux semaines** d'anticipation pour un événement d'entreprise.
+Pour un événement dans le 9e, indiquez-nous dès le départ : la date et l'horaire, l'adresse, l'étage et la configuration d'accès, le nombre d'invités, le format souhaité et votre budget. Prévoyez **au moins 15 jours** d'anticipation pour un événement d'entreprise.
 
 Vous recevez une proposition et un **devis gratuit sous 48 h**, et une **facture** est établie pour chaque commande. Écrivez-nous depuis la page [contact](/contact) ou appelez le 06 83 23 63 94.
 `,

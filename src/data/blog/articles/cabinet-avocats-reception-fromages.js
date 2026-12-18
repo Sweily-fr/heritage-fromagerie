@@ -70,7 +70,7 @@ Pour la logique de fidélisation, notre article sur la [soirée clients](/blog/s
 
 ## Demander une proposition
 
-Pour un événement d'entreprise, comptez **deux semaines** de délai. Le déroulé est simple : un échange par téléphone, en boutique ou via le formulaire ; une proposition et un **devis gratuit sous 48 h** ; le jour J, le montage en boutique par nos fromagers avec des fromages sortis de cave à point ; puis la livraison en caisses isothermes et l'installation à l'heure convenue. Une **facture** est établie pour chaque commande.
+Pour un événement d'entreprise, comptez **au moins 15 jours** de délai. Le déroulé est simple : un échange par téléphone, en boutique ou via le formulaire ; une proposition et un **devis gratuit sous 48 h** ; le jour J, le montage en boutique par nos fromagers avec des fromages sortis de cave à point ; puis la livraison en caisses isothermes et l'installation à l'heure convenue. Une **facture** est établie pour chaque commande.
 
 Nous livrons **dans toute l'Île-de-France, sur devis**. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format.
 

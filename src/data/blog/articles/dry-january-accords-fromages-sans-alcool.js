@@ -13,7 +13,7 @@ const article = {
     { q: "Peut-on servir un buffet de fromages sans vin ?", a: "Oui. Le fromage s'accorde très bien avec des jus de fruits, des thés et des boissons pétillantes. L'important est de choisir la boisson selon la famille de fromage, comme on le ferait avec un vin." },
     { q: "Quelle boisson sans alcool va avec presque tous les fromages ?", a: "Un jus de pomme artisanal, de préférence un peu acidulé, est la boisson la plus polyvalente. Il accompagne aussi bien un Comté qu'un chèvre ou un brie." },
     { q: "Fournissez-vous les boissons sans alcool ?", a: "Non, nous préparons les fromages et leurs accompagnements. Nous vous indiquons volontiers quelles boissons prévoir de votre côté en fonction de la sélection retenue." },
-    { q: "Combien de temps à l'avance commander un buffet pour janvier ?", a: "Comptez 48 heures pour un plateau et deux semaines pour un événement d'entreprise. Les vœux se concentrent sur les mêmes semaines : contactez-nous dès que la date est fixée." },
+    { q: "Combien de temps à l'avance commander un buffet pour janvier ?", a: "Comptez 48 heures pour un plateau et 15 jours pour un événement d'entreprise. Les vœux se concentrent sur les mêmes semaines : contactez-nous dès que la date est fixée." },
   ],
   content: `
 Janvier, c'est le mois des vœux, des premières réunions d'équipe et des pots de rentrée. C'est aussi, pour une partie de vos collègues, le mois du Dry January : un mois sans alcool, annoncé autour de la machine à café. Résultat, au moment de commander le buffet, la question se pose : que servir à côté du fromage si une bonne moitié de la salle ne boira pas de vin ?

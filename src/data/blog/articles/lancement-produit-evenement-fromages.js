@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Quel format de fromages pour un événement de lancement ?", a: "La pièce montée de fromages, de 20 à 100 convives, est la plus photogénique. Au-delà, un buffet avec meules entières, de 30 à 300 convives, prend le relais tout en gardant un fort impact visuel." },
     { q: "Peut-on adapter les couleurs à notre marque ?", a: "Les fruits et le feuillage peuvent être choisis pour s'accorder à votre univers, dans la limite des produits de saison. Parlez-nous de votre projet, nous étudions chaque demande." },
-    { q: "Quel délai pour un lancement ?", a: "Deux semaines pour un événement d'entreprise. Pour un lancement avec presse, plus tôt vous nous contactez, plus nous pouvons travailler la mise en scène avec vous." },
+    { q: "Quel délai pour un lancement ?", a: "Au moins 15 jours pour un événement d'entreprise. Pour un lancement avec presse, plus tôt vous nous contactez, plus nous pouvons travailler la mise en scène avec vous." },
   ],
   content: `
 Le produit est prêt, la date du lancement est fixée, les invitations sont parties : journalistes, influenceurs, distributeurs, clients fidèles. Votre agence a pensé à tout, sauf peut-être à ce que les invités vont manger et, surtout, à ce qu'ils vont photographier. Car lors d'un lancement, le buffet n'est pas qu'un buffet : c'est un décor, et souvent l'une des images qui circulent le plus le soir même.
@@ -82,7 +82,7 @@ Le jour même, nos fromagers montent la pièce montée en boutique avec des from
 
 ## Demander un devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **deux semaines** de délai pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, **sur devis**.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** de délai pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, **sur devis**.
 
 Indiquez-nous la date, le lieu, l'effectif, le format de l'événement, l'univers de votre marque et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Retrouvez nos formats sur la page [événements](/evenements).
 `,

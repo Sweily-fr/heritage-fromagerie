@@ -11,7 +11,7 @@ const article = {
   about: ["Nanterre", "Rueil-Malmaison", "Hauts-de-Seine", "Île-de-France"],
   faq: [
     { q: "Livrez-vous à Nanterre et Rueil-Malmaison alors que votre boutique est en Seine-et-Marne ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, et l'ouest parisien en fait partie. Les conditions de livraison sont établies sur devis, selon l'adresse, l'horaire et le format." },
-    { q: "Combien de temps à l'avance faut-il réserver ?", a: "Deux semaines pour un événement d'entreprise, 48 heures pour un plateau. Pour une livraison dans l'ouest francilien, plus la demande est précoce, plus nous avons de latitude sur le créneau." },
+    { q: "Combien de temps à l'avance faut-il réserver ?", a: "Au moins 15 jours pour un événement d'entreprise, 48 heures pour un plateau. Pour une livraison dans l'ouest francilien, plus la demande est précoce, plus nous avons de latitude sur le créneau." },
     { q: "Quel format pour un séminaire de direction de 25 personnes ?", a: "Un plateau Le Prestige (15 à 25 personnes) ou un plateau XXL de 20 personnes pour une pause, une pièce montée si vous voulez marquer le moment lors d'un cocktail." },
   ],
   content: `
@@ -71,7 +71,7 @@ Les conditions de livraison dans l'ouest francilien sont **établies sur devis**
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le **devis est gratuit** et vous recevez une proposition **sous 48 heures**. Une **facture** est établie pour chaque commande, ce qui simplifie le rapprochement par vos services achats ou comptables.
 
-Côté délais, prévoyez **deux semaines** pour un événement d'entreprise et **48 heures** pour un plateau. Pour un kick-off en janvier ou une convention de printemps, n'attendez pas la dernière semaine.
+Côté délais, prévoyez **au moins 15 jours** pour un événement d'entreprise et **48 heures** pour un plateau. Pour un kick-off en janvier ou une convention de printemps, n'attendez pas la dernière semaine.
 
 ## Demander un devis pour Nanterre ou Rueil-Malmaison
 

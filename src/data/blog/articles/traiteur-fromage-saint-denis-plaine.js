@@ -70,7 +70,7 @@ Pour les très grands événements, du personnel de service pour dresser et réa
 
 ## Délais et budget
 
-- **Deux semaines** à l'avance pour un événement d'entreprise ; plus si la date tombe un soir de grand match ou de concert.
+- **Au moins 15 jours** à l'avance pour un événement d'entreprise ; plus si la date tombe un soir de grand match ou de concert.
 - **48 heures** pour un simple plateau.
 - À titre indicatif, **9 à 15 € par personne** selon la sélection et le format.
 - **Devis gratuit**, proposition sous 48 heures, **facture** établie pour chaque commande.

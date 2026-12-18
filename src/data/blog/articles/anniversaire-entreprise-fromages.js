@@ -11,7 +11,7 @@ const article = {
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
     { q: "Une pièce montée de fromages peut-elle remplacer le gâteau d'anniversaire ?", a: "Oui, c'est même son rôle le plus naturel. Elle se dévoile au moment du discours, se prête aux photos et se partage ensuite. Elle convient de 20 à 100 convives, sur trois à cinq étages." },
-    { q: "Combien de temps à l'avance commander pour un anniversaire d'entreprise ?", a: "Comptez deux semaines pour un événement d'entreprise. Pour un anniversaire marquant, prévenez-nous plus tôt si vous souhaitez une sélection construite autour d'un thème ou d'une région." },
+    { q: "Combien de temps à l'avance commander pour un anniversaire d'entreprise ?", a: "Comptez 15 jours pour un événement d'entreprise. Pour un anniversaire marquant, prévenez-nous plus tôt si vous souhaitez une sélection construite autour d'un thème ou d'une région." },
     { q: "Peut-on choisir des fromages liés à l'histoire de l'entreprise ?", a: "Oui. Racontez-nous l'origine de l'entreprise, ses implantations ou son année de création : nous cherchons dans notre sélection des fromages qui font écho à ce récit." },
   ],
   content: `
@@ -77,7 +77,7 @@ Pour les grands événements, nous pouvons proposer du personnel de service pour
 
 ## Préparer votre demande
 
-Pour un anniversaire d'entreprise, prévoyez **deux semaines** de délai, davantage si vous souhaitez une sélection thématique. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures et une facture est établie pour chaque commande. Nous livrons dans toute l'Île-de-France, sur devis.
+Pour un anniversaire d'entreprise, prévoyez **au moins 15 jours** de délai, davantage si vous souhaitez une sélection thématique. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Le devis est gratuit, la proposition arrive sous 48 heures et une facture est établie pour chaque commande. Nous livrons dans toute l'Île-de-France, sur devis.
 
 Racontez-nous l'entreprise, son âge, ses origines, et indiquez la date, le lieu, l'effectif et votre budget via la page [contact](/contact), ou par téléphone au 06 83 23 63 94. Les formats sont présentés sur la page [événements](/evenements). Et si c'est un anniversaire personnel que vous préparez, voyez notre article [anniversaire : plateau, buffet ou pièce montée](/blog/anniversaire-plateau-fromages).
 `,

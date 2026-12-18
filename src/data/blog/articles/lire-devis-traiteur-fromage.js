@@ -61,7 +61,7 @@ Points à vérifier :
 - Les allergies et régimes signalés sont-ils pris en compte dans la sélection ?
 - Les fromages sont-ils coupés à l'avance ou présentés entiers ? Un buffet avec meules entières pour le visuel et fromages pré-coupés pour le service ne demande pas le même travail.
 - Une facture sera-t-elle émise ? Chez nous, oui, pour chaque commande.
-- Quel est le délai de commande ? Nous demandons deux semaines pour un événement d'entreprise, 48 h pour un plateau.
+- Quel est le délai de commande ? Nous demandons 15 jours pour un événement d'entreprise, 48 h pour un plateau.
 
 ## Comparer deux devis à périmètre égal
 

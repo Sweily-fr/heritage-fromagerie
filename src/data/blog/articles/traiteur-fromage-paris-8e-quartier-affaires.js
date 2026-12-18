@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises du 8e arrondissement de Paris ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Indiquez-nous l'adresse, l'étage et les conditions d'accès : nous calons l'installation à l'heure convenue." },
     { q: "Quel format choisir pour une réception de standing ?", a: "La pièce montée de fromages (20 à 100 convives) crée un point focal élégant. Au-delà, un buffet avec meules entières pour le visuel et fromages pré-coupés pour le service accueille 30 à 300 convives." },
-    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Deux semaines pour un événement d'entreprise. Nous vous adressons une proposition et un devis gratuit sous 48 h." },
+    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Au moins 15 jours pour un événement d'entreprise. Nous vous adressons une proposition et un devis gratuit sous 48 h." },
     { q: "Recevrons-nous une facture ?", a: "Oui, une facture est établie pour chaque commande." },
   ],
   content: `
@@ -82,7 +82,7 @@ Un conseil d'administration, un déjeuner de travail entre associés, une signat
 
 ## Demander votre devis
 
-Pour un événement d'entreprise, contactez-nous **deux semaines** avant la date. Envoyez-nous depuis la page [contact](/contact) :
+Pour un événement d'entreprise, contactez-nous **au moins 15 jours** avant la date. Envoyez-nous depuis la page [contact](/contact) :
 
 - la date et l'heure de début ;
 - l'adresse, l'étage et les conditions d'accès ;

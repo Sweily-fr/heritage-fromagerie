@@ -85,7 +85,7 @@ La pièce montée de fromages (20 à 100 convives) est spectaculaire en extérie
 
 ## Préparer votre demande
 
-Précisez dans votre demande que l'événement a lieu **dehors**, l'heure, l'exposition prévue et l'équipement disponible (barnum, réfrigérateur). Nous adapterons la sélection et l'organisation. Comptez **deux semaines** pour un événement d'entreprise, **48 heures** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande, livraison dans toute l'Île-de-France sur devis.
+Précisez dans votre demande que l'événement a lieu **dehors**, l'heure, l'exposition prévue et l'équipement disponible (barnum, réfrigérateur). Nous adapterons la sélection et l'organisation. Comptez **au moins 15 jours** pour un événement d'entreprise, **48 heures** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande, livraison dans toute l'Île-de-France sur devis.
 
 Écrivez-nous via la page [contact](/contact) ou appelez le 06 83 23 63 94. Nos formats sont présentés sur la page [événements](/evenements).
 `,

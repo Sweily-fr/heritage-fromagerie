@@ -11,7 +11,7 @@ const article = {
   about: ["Seine-et-Marne", "Pontault-Combault"],
   faq: [
     { q: "Quelle quantité de fromage prévoir pour un mariage ?", a: "Pour un buffet de fromages servi après le plat, comptez 80 à 100 g par personne. Pour un mariage où le fromage remplace le plat (formule brunch ou cocktail dînatoire), prévoyez 150 à 200 g par personne." },
-    { q: "Combien de temps à l'avance commander ?", a: "Idéalement trois à quatre semaines avant la date pour un mariage de plus de 80 personnes, afin de réserver les pièces entières. Deux semaines suffisent pour un mariage plus intime." },
+    { q: "Combien de temps à l'avance commander ?", a: "Idéalement trois à quatre semaines avant la date pour un mariage de plus de 80 personnes, afin de réserver les pièces entières. 15 jours suffisent pour un mariage plus intime." },
     { q: "Livrez-vous sur le lieu de réception ?", a: "Oui, dans un rayon de 30 km autour de Pontault-Combault : domaines et salles de Seine-et-Marne, du Val-de-Marne et de l'Est parisien. Nous livrons prêt à servir, ou nous installons le buffet sur demande." },
   ],
   content: `

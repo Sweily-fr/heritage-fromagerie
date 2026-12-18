@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises à Saint-Germain-en-Laye depuis Pontault-Combault ?", a: "Oui. Nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour l'ouest francilien, nous organisons la tournée en fonction de l'heure d'installation et l'intégrons au devis." },
     { q: "Pouvez-vous installer une pièce montée de fromages dans un domaine des Yvelines ?", a: "Oui, la pièce montée de 20 à 100 convives est installée sur place sur notre présentoir en bois, puis reprise après l'événement. Nous calons avec le lieu l'accès et l'horaire." },
-    { q: "Quel délai prévoir pour un événement dans l'ouest parisien ?", a: "Deux semaines pour un événement d'entreprise, comme ailleurs. Plus vous anticipez, plus il est facile d'organiser une livraison éloignée de notre boutique." },
+    { q: "Quel délai prévoir pour un événement dans l'ouest parisien ?", a: "Au moins 15 jours pour un événement d'entreprise, comme ailleurs. Plus vous anticipez, plus il est facile d'organiser une livraison éloignée de notre boutique." },
   ],
   content: `
 Votre entreprise est installée à Saint-Germain-en-Laye, au Vésinet ou dans la boucle de la Seine, ou bien vous organisez un séminaire dans un domaine des Yvelines. Vous cherchez un buffet de fromages artisanal pour un cocktail, une réception de clients ou la soirée de clôture d'un séminaire. Et vous découvrez que notre fromagerie est à Pontault-Combault, à l'autre bout de l'Île-de-France. Est-ce bien raisonnable ?

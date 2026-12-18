@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Livrez-vous les entreprises de Paris 14e et 15e ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, Paris compris, sur devis. Le tarif dépend de l'adresse, du format et de l'heure de livraison." },
     { q: "Comment se passe la livraison dans une tour de bureaux ?", a: "Indiquez-nous dans votre demande le nom du contact sur place, les modalités d'accès (badge, poste de sécurité, quai) et l'étage. Nous calons l'horaire d'installation en conséquence." },
-    { q: "Quel délai pour un événement d'entreprise à Paris ?", a: "Comptez deux semaines pour un événement d'entreprise et 48 heures pour un plateau. Le devis est gratuit et envoyé sous 48 h." },
+    { q: "Quel délai pour un événement d'entreprise à Paris ?", a: "Comptez 15 jours pour un événement d'entreprise et 48 heures pour un plateau. Le devis est gratuit et envoyé sous 48 h." },
   ],
   content: `
 Votre entreprise occupe un plateau de bureaux près de la gare Montparnasse, un étage d'une tour du Front de Seine ou un immeuble du sud du 15e. Vous préparez un cocktail de lancement, une soirée clients, un pot de départ ou un séminaire, et vous cherchez un buffet qui change des petits fours habituels. Nous sommes une fromagerie artisanale de Seine-et-Marne, et nous livrons les entreprises parisiennes sur devis. Voici ce qu'il faut savoir pour organiser un buffet de fromages dans ces deux arrondissements.
@@ -78,7 +78,7 @@ Le public des entreprises parisiennes est souvent varié, parfois international,
 
 Notre boutique est à Pontault-Combault. Nous livrons les entreprises de Paris 14e et 15e, comme celles de **toute l'Île-de-France, sur devis**. Pour d'autres quartiers d'affaires, voyez aussi nos articles sur [Paris 8e](/blog/traiteur-fromage-paris-8e-quartier-affaires) et [La Défense](/blog/traiteur-fromage-la-defense).
 
-Comptez **deux semaines** pour un événement d'entreprise, **48 h** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande. Pour les grands événements, du personnel de service peut être prévu : parlez-en lors de votre demande.
+Comptez **au moins 15 jours** pour un événement d'entreprise, **48 h** pour un plateau. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande. Pour les grands événements, du personnel de service peut être prévu : parlez-en lors de votre demande.
 
 Écrivez-nous via la page [contact](/contact) avec la date, l'adresse et les conditions d'accès, l'effectif, le format et votre budget, ou appelez-nous au **06 83 23 63 94**. Tous nos formats sont sur la page [événements](/evenements).
 `,

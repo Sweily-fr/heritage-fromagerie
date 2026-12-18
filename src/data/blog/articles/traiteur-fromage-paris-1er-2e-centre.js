@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Pouvez-vous livrer dans une rue piétonne ou un immeuble sans ascenseur ?", a: "Oui, à condition de le savoir à l'avance. Décrivez-nous l'accès dans votre demande : la proposition et le devis en tiennent compte." },
     { q: "Une pièce montée passe-t-elle dans un escalier étroit ?", a: "Elle est préparée en boutique puis installée sur place. Indiquez-nous l'étage, l'escalier ou l'ascenseur et l'endroit où elle sera posée, pour que nous organisions le transport en conséquence." },
-    { q: "Quel délai pour un événement d'agence ?", a: "Deux semaines pour un événement d'entreprise, 48 h pour un plateau. Le devis, gratuit, vous parvient sous 48 h." },
+    { q: "Quel délai pour un événement d'agence ?", a: "Au moins 15 jours pour un événement d'entreprise, 48 h pour un plateau. Le devis, gratuit, vous parvient sous 48 h." },
   ],
   content: `
 Votre agence occupe deux étages d'un immeuble du Sentier, votre cabinet donne sur une cour du quartier de la Bourse, votre showroom est au fond d'une rue du haut Marais. Vous organisez un lancement, une soirée clients, un vernissage ou simplement l'apéritif de rentrée de l'équipe. Au centre de Paris, la question n'est pas seulement « que servir ? », c'est aussi « comment le faire monter jusqu'ici ? ».
@@ -67,7 +67,7 @@ Côté quantités : 50 à 60 g par personne en apéritif, 80 à 100 g si le from
 
 ## Budget et organisation
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une sélection de pièces rares se situe dans le haut de la fourchette. Le devis est gratuit, la proposition arrive **sous 48 h**, et une **facture** est établie pour chaque commande. Prévoyez **deux semaines** avant un événement, **48 h** pour un plateau. Pour les grands événements, du personnel de service pour dresser et réapprovisionner est possible : parlez-en dans votre demande.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Une sélection de pièces rares se situe dans le haut de la fourchette. Le devis est gratuit, la proposition arrive **sous 48 h**, et une **facture** est établie pour chaque commande. Prévoyez **au moins 15 jours** avant un événement, **48 h** pour un plateau. Pour les grands événements, du personnel de service pour dresser et réapprovisionner est possible : parlez-en dans votre demande.
 
 ## Votre demande
 

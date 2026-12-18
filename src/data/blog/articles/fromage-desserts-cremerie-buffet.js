@@ -88,7 +88,7 @@ Pour un buffet bien équilibré du début à la fin, voyez aussi notre article s
 
 Nos formats sont présentés sur la page [événements](/evenements) : pièce montée, buffet, plateaux XXL. À titre indicatif, comptez **9 à 15 € par personne** pour le fromage selon la sélection et le format. Pour les desserts, précisez vos souhaits dans votre demande : nous les intégrons au devis après étude.
 
-Délais : **48 heures** pour un plateau, **deux semaines** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Envoyez-nous votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
+Délais : **48 heures** pour un plateau, **au moins 15 jours** pour un événement d'entreprise. Nous livrons dans toute l'Île-de-France, sur devis. Envoyez-nous votre demande depuis la page [contact](/contact) : date, lieu, effectif, format et budget. Téléphone : **06 83 23 63 94**.
 `,
 };
 

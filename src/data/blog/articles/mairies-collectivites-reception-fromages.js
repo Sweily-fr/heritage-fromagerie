@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Pouvez-vous fournir un devis pour une procédure d'achat de mairie ?", a: "Oui, le devis est gratuit et détaillé, et une facture est établie pour chaque commande. Indiquez-nous dès la demande les mentions ou références que votre service demande de faire figurer." },
     { q: "Quel format pour une cérémonie de vœux de 250 personnes ?", a: "Un buffet de fromages, qui accueille de 30 à 300 convives, éventuellement complété d'une pièce montée pour le visuel. Comptez 50 à 60 g par personne si d'autres bouchées sont servies." },
-    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Deux semaines au minimum pour une réception. Pour les vœux, le plus simple est de nous consulter dès que la date est arrêtée en conseil ou en cabinet." },
+    { q: "Combien de temps à l'avance faut-il nous contacter ?", a: "Au moins 15 jours au minimum pour une réception. Pour les vœux, le plus simple est de nous consulter dès que la date est arrêtée en conseil ou en cabinet." },
   ],
   content: `
 Dans une mairie, une communauté d'agglomération ou un syndicat intercommunal, les réceptions rythment l'année : vœux à la population, vœux au personnel, inaugurations d'équipements, accueil des nouveaux habitants, remise de médailles, jumelages. Le protocole est connu, le public est large, et l'administration impose ses règles d'achat. Vous cherchez un buffet qui fasse honneur à la commune, qui soit adapté à des centaines d'invités debout, et dont la facturation ne pose pas de difficulté au service financier.
@@ -76,7 +76,7 @@ Le jour J, nos fromagers montent le buffet en boutique avec des fromages sortis 
 
 ## Demander un devis pour votre collectivité
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Nous livrons les collectivités dans **toute l'Île-de-France, sur devis**. Pour une réception, prévoyez **deux semaines** d'avance au minimum.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Nous livrons les collectivités dans **toute l'Île-de-France, sur devis**. Pour une réception, prévoyez **au moins 15 jours** d'avance au minimum.
 
 Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94** : type de réception, date, lieu, effectif attendu, budget et contraintes administratives. Nos formules sont présentées sur la page [événements](/evenements).
 `,

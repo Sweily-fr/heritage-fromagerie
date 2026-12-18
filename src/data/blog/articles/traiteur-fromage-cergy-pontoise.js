@@ -10,7 +10,7 @@ const article = {
   tags: ["Cergy-Pontoise", "Val-d'Oise", "buffet de fromages", "entreprises", "livraison sur devis"],
   about: ["Cergy", "Pontoise", "Cergy-Pontoise", "Val-d'Oise", "Île-de-France"],
   faq: [
-    { q: "Livrez-vous à Cergy-Pontoise depuis Pontault-Combault ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour le Val-d'Oise, nous recommandons d'anticiper au maximum, au moins deux semaines pour un événement." },
+    { q: "Livrez-vous à Cergy-Pontoise depuis Pontault-Combault ?", a: "Oui, nous livrons les entreprises dans toute l'Île-de-France, sur devis. Pour le Val-d'Oise, nous recommandons d'anticiper au maximum, au moins 15 jours pour un événement." },
     { q: "Pourquoi faire appel à une fromagerie de Seine-et-Marne à Cergy ?", a: "Pour un buffet entièrement monté par des fromagers, avec des fromages sortis de cave à point le jour même. Le devis vous permet de comparer en toute transparence." },
     { q: "Quel format pour un événement de 150 personnes ?", a: "Un buffet de fromages, prévu pour 30 à 300 convives, éventuellement complété par une pièce montée comme point central." },
   ],
@@ -35,7 +35,7 @@ Ce sont souvent des événements de **50 à 300 personnes**, avec un cahier des 
 
 Pontault-Combault est à l'est, Cergy-Pontoise au nord-ouest. Pour une livraison de cette nature, chaque détail logistique compte : l'heure d'arrivée, l'accès au bâtiment, le contact sur place, le lieu de stockage.
 
-Nos délais habituels sont de **deux semaines pour un événement d'entreprise**. Pour Cergy-Pontoise, nous vous conseillons de prendre contact **dès que la date est fixée**, en particulier si :
+Nos délais habituels sont de **15 jours pour un événement d'entreprise**. Pour Cergy-Pontoise, nous vous conseillons de prendre contact **dès que la date est fixée**, en particulier si :
 
 - l'événement tombe en semaine aux heures de pointe ;
 - il a lieu en décembre, en janvier (période des vœux) ou en juin (fins d'année universitaire) ;

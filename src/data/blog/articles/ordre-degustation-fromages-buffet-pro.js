@@ -79,7 +79,7 @@ Sur nos buffets, les fromages sont pré-coupés pour le service, avec des meules
 
 ## Pour votre buffet
 
-Pour un public large, cinq à sept fromages suffisent, ce qui rend l'ordre facile à suivre. Sortez-les une heure avant, et comptez deux à trois heures de tenue sur buffet. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format ; devis gratuit sous 48 h, facture pour chaque commande, deux semaines de délai pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
+Pour un public large, cinq à sept fromages suffisent, ce qui rend l'ordre facile à suivre. Sortez-les une heure avant, et comptez deux à trois heures de tenue sur buffet. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format ; devis gratuit sous 48 h, facture pour chaque commande, 15 jours de délai pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
 
 Faites votre demande sur la page [contact](/contact) ou au **06 83 23 63 94**. Nos formats, de la pièce montée au buffet de 300 personnes, sont présentés sur la page [événements](/evenements).
 `,

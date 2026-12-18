@@ -85,7 +85,7 @@ Pour les vins, notre article sur les [accords vins et fromages](/blog/accords-vi
 
 ## Demander votre devis
 
-Contactez-nous **deux semaines** avant le salon, idéalement plus si l'événement dure plusieurs jours. Indiquez-nous via la page [contact](/contact) :
+Contactez-nous **au moins 15 jours** avant le salon, idéalement plus si l'événement dure plusieurs jours. Indiquez-nous via la page [contact](/contact) :
 
 - le nom du salon, le lieu, le hall et le numéro de stand ;
 - les dates et horaires d'accès exposants ;

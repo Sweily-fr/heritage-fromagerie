@@ -86,7 +86,7 @@ Pour un déjeuner à 12h30 :
 
 ## Demander un devis
 
-Selon l'effectif, nous proposons un **buffet de fromages** (30 à 300 convives), des **plateaux XXL** (10, 20 ou 40 personnes) ou des **plateaux sur mesure**. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délai : deux semaines pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
+Selon l'effectif, nous proposons un **buffet de fromages** (30 à 300 convives), des **plateaux XXL** (10, 20 ou 40 personnes) ou des **plateaux sur mesure**. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 heures, facture pour chaque commande. Délai : 15 jours pour un événement d'entreprise. Livraison dans toute l'Île-de-France, sur devis.
 
 Indiquez la date, le lieu, l'effectif, l'heure et la durée de la pause, ce qui est servi à côté et votre budget via la page [contact](/contact), ou appelez le 06 83 23 63 94.
 `,

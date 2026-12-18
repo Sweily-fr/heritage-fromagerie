@@ -12,7 +12,7 @@ const article = {
   faq: [
     { q: "Comment prévoir un moment pour les équipes de nuit ?", a: "Commandez des plateaux séparés pour chaque équipe, ou réservez une partie emballée au réfrigérateur pour l'équipe de nuit. Elle profite ainsi de fromages en bon état, et pas des restes de l'après-midi." },
     { q: "Faut-il éviter le lait cru dans un établissement de santé ?", a: "Pour un public de soignants, une sélection mixte clairement étiquetée convient. Prévoyez des fromages au lait pasteurisé, identifiés, pour les personnes enceintes ou qui évitent le lait cru. Ces moments sont destinés aux équipes, pas aux patients." },
-    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour des plateaux, deux semaines pour un événement plus important. Le devis est gratuit et vous est envoyé sous 48 heures." },
+    { q: "Combien de temps à l'avance commander ?", a: "48 heures pour des plateaux, 15 jours pour un événement plus important. Le devis est gratuit et vous est envoyé sous 48 heures." },
   ],
   content: `
 Vous êtes cadre de santé, directrice d'établissement, responsable RH d'une clinique ou membre d'un CSE hospitalier. L'année a été lourde, un service vient de traverser une période difficile, ou vous voulez simplement marquer la fin d'un projet. Vous cherchez un geste concret pour remercier les équipes. Le problème : dans un établissement de santé, il n'y a jamais de moment où tout le monde est disponible en même temps.
@@ -88,7 +88,7 @@ La livraison aux entreprises et établissements se fait dans toute l'Île-de-Fra
 
 ## Demander un devis
 
-À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Un plateau se commande **48 heures** à l'avance ; un événement plus large, **deux semaines**. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande, que la dépense passe par la direction ou par le CSE.
+À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Un plateau se commande **48 heures** à l'avance ; un événement plus large, **au moins 15 jours**. Le **devis est gratuit**, la proposition arrive **sous 48 heures**, et une **facture** est établie pour chaque commande, que la dépense passe par la direction ou par le CSE.
 
 Précisez la date, l'établissement et l'entrée de livraison, le nombre de personnes par équipe, les horaires de relève et votre budget depuis la page [contact](/contact), ou appelez le **06 83 23 63 94**. Nos formats sont présentés sur les pages [plateaux de fromages](/plateaux-de-fromages) et [événements](/evenements).
 `,

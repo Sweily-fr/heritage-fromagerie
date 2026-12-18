@@ -66,7 +66,7 @@ Chaque fromage est étiqueté : nom, lait, mention du lait cru le cas échéant.
 
 ## Calendrier et budget
 
-Pour un événement d'entreprise, prévoyez **deux semaines** entre votre demande et la date. Pour un simple plateau, 48 heures suffisent. Vous recevez une proposition et un devis gratuit sous 48 heures, et une facture est établie pour chaque commande.
+Pour un événement d'entreprise, prévoyez **au moins 15 jours** entre votre demande et la date. Pour un simple plateau, 48 heures suffisent. Vous recevez une proposition et un devis gratuit sous 48 heures, et une facture est établie pour chaque commande.
 
 À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format ; la livraison est chiffrée sur devis selon votre adresse. Pour les grands événements, du personnel de service pour dresser et réapprovisionner le buffet est possible : parlez-en dans votre demande. Pour décomposer un budget poste par poste, voyez notre article sur le budget par personne d'un buffet de fromages. Si vous avez aussi des équipes dans le quartier d'affaires voisin, voyez notre article sur [La Défense](/blog/traiteur-fromage-la-defense).
 

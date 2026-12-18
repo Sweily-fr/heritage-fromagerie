@@ -67,7 +67,7 @@ Dans les deux cas, comptez **50 à 60 g par personne** pour un pot ou un verniss
 
 ## Délais, budget et devis
 
-- **Deux semaines** à l'avance pour un événement d'entreprise ; **48 heures** pour un plateau.
+- **Au moins 15 jours** à l'avance pour un événement d'entreprise ; **48 heures** pour un plateau.
 - À titre indicatif, **9 à 15 € par personne** selon la sélection et le format.
 - **Devis gratuit**, proposition sous 48 heures, **facture** pour chaque commande.
 

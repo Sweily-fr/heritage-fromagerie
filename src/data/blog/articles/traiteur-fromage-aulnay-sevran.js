@@ -80,7 +80,7 @@ Nous livrons en caisses isothermes avec packs réfrigérants, et installons à l
 
 ## Demandez votre devis
 
-Prévoyez environ **deux semaines** pour un événement, **48 heures** pour un plateau. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande.
+Prévoyez au moins **15 jours** pour un événement, **48 heures** pour un plateau. À titre indicatif, comptez **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande.
 
 Donnez-nous la date, l'adresse du site, les horaires des équipes, l'effectif, le format et votre budget. Nos formules sont sur la page [événements](/evenements). Écrivez-nous depuis la page [contact](/contact) ou appelez le **06 83 23 63 94**.
 `,

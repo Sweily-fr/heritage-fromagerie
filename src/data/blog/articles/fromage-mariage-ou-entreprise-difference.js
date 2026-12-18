@@ -11,7 +11,7 @@ const article = {
   about: ["Pontault-Combault", "Seine-et-Marne", "Île-de-France"],
   faq: [
     { q: "Les quantités sont-elles les mêmes pour un mariage et une soirée d'entreprise ?", a: "Rarement. En mariage, le fromage arrive souvent en fin de repas, après un dîner copieux. En entreprise, il est fréquemment servi en apéritif (50 à 60 g par personne) ou comme pilier d'un buffet (80 à 100 g)." },
-    { q: "Quel délai pour commander ?", a: "Deux semaines pour un événement d'entreprise, trois à quatre semaines pour un mariage, et 48 heures pour un plateau." },
+    { q: "Quel délai pour commander ?", a: "Au moins 15 jours pour un événement d'entreprise, trois à quatre semaines pour un mariage, et 48 heures pour un plateau." },
     { q: "La pièce montée de fromages convient-elle aux deux ?", a: "Oui. Elle accueille de 20 à 100 convives, et sa présentation s'adapte au ton de l'événement : plus festive pour un mariage, plus sobre pour une réception professionnelle." },
   ],
   content: `
@@ -76,7 +76,7 @@ Pour **une entreprise**, on privilégie :
 Enfin, le calendrier n'est pas le même :
 
 - **Mariage** : trois à quatre semaines à l'avance, souvent plus, car les dates se concentrent sur les week-ends de la belle saison.
-- **Événement d'entreprise** : deux semaines.
+- **Événement d'entreprise** : 15 jours.
 - **Plateau** : 48 heures.
 
 **Ce qui ne change pas :** dans les deux cas, nos fromagers montent la présentation en boutique le jour J, avec des fromages sortis de cave à point, la livrent en caisses isothermes et l'installent à l'heure convenue. Pour les grands événements, du personnel de service peut dresser et réapprovisionner le buffet, à évoquer lors de la demande de devis. Et dans les deux cas, signalez-nous à l'avance allergies et contraintes alimentaires.

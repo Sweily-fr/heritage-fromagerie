@@ -84,7 +84,7 @@ Notre article sur le [buffet de fromages en extérieur](/blog/fromage-pour-buffe
 
 Notre boutique est à Pontault-Combault, et nos clients particuliers des environs connaissent déjà notre article sur la [fromagerie près de Pontcarré et Ferrières-en-Brie](/blog/fromagerie-pontcarre-ferrieres-en-brie). Pour les entreprises, nous livrons Ferrières, Pontcarré et **toute l'Île-de-France, sur devis**, en caisses isothermes, et nous installons la présentation à l'heure convenue.
 
-Comptez **deux semaines** pour un événement d'entreprise. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande.
+Comptez **au moins 15 jours** pour un événement d'entreprise. À titre indicatif, **9 à 15 € par personne** selon la sélection et le format. Devis gratuit, proposition sous 48 h, facture pour chaque commande.
 
 Écrivez-nous via la page [contact](/contact) avec la date, le nom et l'adresse du lieu, les conditions d'accès, l'effectif, les moments à couvrir et votre budget. Vous pouvez aussi appeler le **06 83 23 63 94**. Tous nos formats sont présentés sur la page [événements](/evenements).
 `,

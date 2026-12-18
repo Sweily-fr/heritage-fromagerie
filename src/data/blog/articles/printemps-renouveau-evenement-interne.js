@@ -70,7 +70,7 @@ Pour une petite équipe, nos [plateaux sur mesure](/plateaux-de-fromages) suffis
 ## Organiser sans effort
 
 - **Fixez la date** : la semaine du 15 ou celle du 22 mars.
-- **Commandez 48 heures à l'avance** pour des plateaux, **deux semaines** si vous préférez un buffet plus complet ou une pièce montée.
+- **Commandez 48 heures à l'avance** pour des plateaux, **au moins 15 jours** si vous préférez un buffet plus complet ou une pièce montée.
 - **Signalez les contraintes** : lait cru, allergies, préférences. Les chèvres frais au lait cru, par exemple, ne conviennent pas aux femmes enceintes ; nous prévoyons des alternatives.
 - **Retrait ou livraison** : les plateaux se retirent en boutique à Pontault-Combault, ou se livrent. Pour les entreprises, nous livrons dans toute l'Île-de-France, sur devis.
 
